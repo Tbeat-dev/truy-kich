@@ -10,28 +10,31 @@ import {PHANTOM_SMG2_VERIFIED} from './game/weapons/phantomSmg2';
 import {getPhantomAssetManifest} from './game/weapons/phantomAssetManifest';
 import {FpsRangeEngine} from './game/range/FpsRangeEngine';
 
-type AppScreen = 'home' | 'range' | 'range_tuning';
+type AppScreen = 'home' | 'boss' | 'range' | 'range_tuning';
 
 export default function App() {
   const [screen, setScreen] = useState<AppScreen>(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
-      if (params.get('autostart') === '1') return 'range';
+      if (params.get('autostart') === '1') return 'boss';
+      if (params.get('mode') === 'range') return 'range';
     }
     return 'home';
   });
 
-  if (screen === 'range' || screen === 'range_tuning') {
+  if (screen === 'boss' || screen === 'range' || screen === 'range_tuning') {
     return (
       <FpsRangeView
         onBackToHome={() => setScreen('home')}
         initialShowTuning={screen === 'range_tuning'}
+        arenaMode={screen === 'range' ? 'range' : 'boss'}
       />
     );
   }
 
   return (
     <HomeLauncher
+      onEnterBoss={() => setScreen('boss')}
       onEnterRange={() => setScreen('range')}
       onOpenTuning={() => setScreen('range_tuning')}
     />
@@ -39,11 +42,12 @@ export default function App() {
 }
 
 interface HomeLauncherProps {
+  onEnterBoss: () => void;
   onEnterRange: () => void;
   onOpenTuning: () => void;
 }
 
-function HomeLauncher({onEnterRange, onOpenTuning}: HomeLauncherProps) {
+function HomeLauncher({onEnterBoss, onEnterRange, onOpenTuning}: HomeLauncherProps) {
   const bgMountRef = useRef<HTMLDivElement | null>(null);
   const manifest = getPhantomAssetManifest();
 
@@ -52,7 +56,7 @@ function HomeLauncher({onEnterRange, onOpenTuning}: HomeLauncherProps) {
     const el = bgMountRef.current;
     if (!el) return;
 
-    const previewEngine = new FpsRangeEngine(el, () => {}, 'title');
+    const previewEngine = new FpsRangeEngine(el, () => {}, 'title', 'boss');
     return () => {
       previewEngine.dispose();
     };
@@ -62,12 +66,12 @@ function HomeLauncher({onEnterRange, onOpenTuning}: HomeLauncherProps) {
     const onKey = (e: KeyboardEvent) => {
       if (e.code === 'Enter' || e.code === 'Space') {
         e.preventDefault();
-        onEnterRange();
+        onEnterBoss();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onEnterRange]);
+  }, [onEnterBoss]);
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#14181e]">
@@ -87,7 +91,7 @@ function HomeLauncher({onEnterRange, onOpenTuning}: HomeLauncherProps) {
       <main className="relative z-10 h-full flex flex-col justify-between px-8 py-9 sm:px-14 sm:py-12 max-w-[680px]">
         {/* Top subtle brand wordmark */}
         <div className="text-sm font-semibold tracking-wider text-[#e8962e]">
-          Phòng Thử Nghiệm Vũ Khí
+          Roguelite 30 Màn · Phantom II
         </div>
 
         {/* Focal lockup + concise verified stats + primary CTA */}
@@ -127,41 +131,29 @@ function HomeLauncher({onEnterRange, onOpenTuning}: HomeLauncherProps) {
             </div>
 
             <p className="text-[15px] leading-relaxed text-[#d4d8de] max-w-[52ch]">
-              Trường bắn thử nghiệm góc nhìn thứ nhất 3D tích hợp module hành vi{' '}
-              <span className="font-mono text-[13px] text-[#f1efe9]">phantomSmg2.ts</span>{' '}
-              và bộ nạp OBJ/texture cho gói{' '}
-              <span className="font-mono text-[13px] text-[#f1efe9]">
-                phantom_smg2_clone
-              </span>
-              .
+              Chinh phục <strong className="text-[#f1efe9]">30 màn đấu trường mở rộng</strong> gồm Quái thường, Tinh anh và 6 đại BOSS. Sau mỗi màn, chọn <strong className="text-[#ffcf66]">Thẻ nâng cấp Roguelite</strong> (Thường → Huyền thoại) để cường hóa Chí mạng, Hút máu, Cầu điện và <strong className="text-[#5ff6ff]">Song súng [E]</strong>.
             </p>
           </div>
 
           {/* Unboxed verified specs strip (zero pill discipline) */}
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#e7e4dc] border-y border-white/15 py-3.5">
             <span className="font-mono tabular-nums">
-              <strong className="text-[#f1efe9] font-semibold">
-                {PHANTOM_SMG2_VERIFIED.magazineSize}
-              </strong>{' '}
-              đạn/băng
+              <strong className="text-[#f1efe9] font-semibold">30</strong> màn
+            </span>
+            <span className="text-white/25" aria-hidden="true">
+              ·
+            </span>
+            <span className="font-mono tabular-nums">
+              <strong className="text-[#f1efe9] font-semibold">22</strong> thẻ nâng cấp
             </span>
             <span className="text-white/25" aria-hidden="true">
               ·
             </span>
             <span className="font-mono tabular-nums">
               <strong className="text-[#f1efe9] font-semibold">
-                {PHANTOM_SMG2_VERIFIED.reserveAmmo}
+                {PHANTOM_SMG2_VERIFIED.magazineSize}/{PHANTOM_SMG2_VERIFIED.reserveAmmo}
               </strong>{' '}
-              dự trữ
-            </span>
-            <span className="text-white/25" aria-hidden="true">
-              ·
-            </span>
-            <span className="font-mono tabular-nums">
-              <strong className="text-[#f1efe9] font-semibold">
-                {PHANTOM_SMG2_VERIFIED.fireIntervalMs} ms
-              </strong>{' '}
-              nhịp bắn
+              đạn · {PHANTOM_SMG2_VERIFIED.fireIntervalMs} ms
             </span>
           </div>
 
@@ -172,32 +164,40 @@ function HomeLauncher({onEnterRange, onOpenTuning}: HomeLauncherProps) {
               : `Chưa có thư mục ${manifest.relativeDir} trong project — đang dùng model SMG II procedural và cho phép nạp file OBJ/texture trực tiếp trong trường bắn.`}
           </p>
 
-          {/* Primary actions (<= 2) */}
+          {/* Primary actions */}
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <button
               type="button"
               data-start="true"
-              onClick={onEnterRange}
+              onClick={onEnterBoss}
               className="flex items-center gap-2 py-3 px-6 rounded bg-[#e8962e] text-[#111418] text-sm font-semibold hover:bg-[#f0a542] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               <Crosshair className="w-4 h-4" />
-              <span>Vào trường thử nghiệm</span>
+              <span>Bắt đầu 30 Màn Roguelite</span>
+            </button>
+            <button
+              type="button"
+              onClick={onEnterRange}
+              className="flex items-center gap-2 py-3 px-5 rounded border border-white/20 text-[#f1efe9] text-sm font-medium hover:border-[#e8962e] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              style={{backgroundColor: 'rgba(17, 20, 24, 0.55)'}}
+            >
+              <span>Trường bắn bia</span>
             </button>
             <button
               type="button"
               onClick={onOpenTuning}
-              className="flex items-center gap-2 py-3 px-5 rounded border border-white/20 text-[#f1efe9] text-sm font-medium hover:border-[#e8962e] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-              style={{backgroundColor: 'rgba(17, 20, 24, 0.5)'}}
+              className="flex items-center gap-2 py-3 px-4 rounded border border-white/15 text-[#d4d8de] text-sm font-medium hover:border-[#e8962e] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              style={{backgroundColor: 'rgba(17, 20, 24, 0.45)'}}
             >
               <SlidersHorizontal className="w-4 h-4" />
-              <span>Thông số & nạp asset</span>
+              <span>Thông số</span>
             </button>
           </div>
         </div>
 
         {/* Quiet bottom control hint */}
         <div className="text-xs text-[#c7ccd4]">
-          WASD di chuyển · Chuột xoay · Trái/F bắn · Phải ngắm · R nạp · B đổi mode · Q/E skill · Tab thông số
+          WASD di chuyển · Space nhảy né · Trái/F bắn · Phải ngắm · E song súng · C xung EMP · 1/2/3 vật phẩm · N Boss mới
         </div>
       </main>
     </div>

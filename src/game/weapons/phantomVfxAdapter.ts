@@ -153,6 +153,25 @@ interface PooledElectricOrb {
   frameIndex: number;
 }
 
+interface PooledElectricDome {
+  group: THREE.Group;
+  domeMesh: THREE.Mesh;
+  domeMat: THREE.ShaderMaterial;
+  coreMesh: THREE.Mesh;
+  coreMat: THREE.MeshBasicMaterial;
+  ringMesh: THREE.Mesh;
+  ringMat: THREE.MeshBasicMaterial;
+  discMesh: THREE.Mesh;
+  discMat: THREE.MeshBasicMaterial;
+  pillarMesh: THREE.Mesh;
+  pillarMat: THREE.MeshBasicMaterial;
+  light: THREE.PointLight;
+  life: number;
+  maxLife: number;
+  targetRadius: number;
+  seed: number;
+}
+
 export interface OrbExplosionHit {
   position: THREE.Vector3;
   radius: number;
@@ -161,7 +180,8 @@ export interface OrbExplosionHit {
 const ELECTRIC_ORB_COOLDOWN_SEC = 1.6;
 const ELECTRIC_ORB_SPEED = 18;
 const ELECTRIC_ORB_MAX_LIFE = 3.2;
-const ELECTRIC_ORB_SPLASH_RADIUS = 4.2;
+const ELECTRIC_ORB_SPLASH_RADIUS = 7.8;
+const ELECTRIC_DOME_DURATION_SEC = 1.18;
 const MUZZLE_FLASH_DURATION = 0.115;
 
 const _dir = new THREE.Vector3();
@@ -384,7 +404,7 @@ function createInitialEffectsRegistry(): VfxEffectStatusItem[] {
     },
     {
       id: 'electric_ball',
-      label: 'Cầu điện phụ [V]',
+      label: 'Cầu điện (Skill E)',
       configRef: 'moveEntity=PHANTOM_SMG_ELECTRIC_BALL · dianqiu',
       assetState: 'png_reconstructed',
       assetNote: 'glow_57_11 + leidian015_1 (tái dựng)',
@@ -491,6 +511,8 @@ export class PhantomVfxAdapter {
   private sparkCursor = 0;
   private orbs: PooledElectricOrb[] = [];
   private orbCursor = 0;
+  private domes: PooledElectricDome[] = [];
+  private domeCursor = 0;
   private orbCooldownSec = 0;
 
   // Skill activation light burst
@@ -542,10 +564,10 @@ export class PhantomVfxAdapter {
       group.visible = false;
       group.frustumCulled = false;
 
-      const ribbonGeoA = new THREE.PlaneGeometry(1, 0.13);
-      setQuadUvFrame(ribbonGeoA, 1, 4, i % 4);
-      const ribbonGeoB = new THREE.PlaneGeometry(1, 0.13);
-      setQuadUvFrame(ribbonGeoB, 1, 4, (i + 1) % 4);
+      const ribbonGeoA = new THREE.PlaneGeometry(1, 0.22);
+      setQuadUvFrame(ribbonGeoA, 1, 4, 0);
+      const ribbonGeoB = new THREE.PlaneGeometry(1, 0.22);
+      setQuadUvFrame(ribbonGeoB, 1, 4, 0);
       this.disposableGeos.push(ribbonGeoA, ribbonGeoB);
 
       const mat = new THREE.MeshBasicMaterial({
@@ -614,7 +636,7 @@ export class PhantomVfxAdapter {
     }
 
     // Pooled target hit electric bursts (leidian015_1.png, 2x2 transparent)
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < 24; i++) {
       const geo = new THREE.PlaneGeometry(1, 1);
       setQuadUvFrame(geo, 2, 2, i % 4);
       this.disposableGeos.push(geo);
@@ -648,7 +670,7 @@ export class PhantomVfxAdapter {
     }
 
     // Pooled shockwave rings (H_kuosan_012_10.png, additive starburst)
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 18; i++) {
       const geo = new THREE.PlaneGeometry(1, 1);
       this.disposableGeos.push(geo);
       const mat = new THREE.MeshBasicMaterial({
@@ -681,7 +703,7 @@ export class PhantomVfxAdapter {
     }
 
     // Pooled gravity sparks (lizi008_6.png, additive)
-    for (let i = 0; i < 56; i++) {
+    for (let i = 0; i < 112; i++) {
       const geo = new THREE.PlaneGeometry(0.11, 0.11);
       this.disposableGeos.push(geo);
       const mat = new THREE.MeshBasicMaterial({
@@ -764,6 +786,179 @@ export class PhantomVfxAdapter {
       });
     }
 
+    // Pooled giant purple electric explosion domes (matches wide AoE blast visual)
+    const domeGeo = new THREE.SphereGeometry(1, 28, 16, 0, Math.PI * 2, 0, Math.PI * 0.56);
+    const coreSphereGeo = new THREE.SphereGeometry(0.32, 14, 10);
+    const groundRingGeo = new THREE.RingGeometry(0.86, 1.0, 48);
+    groundRingGeo.rotateX(-Math.PI / 2);
+    const groundDiscGeo = new THREE.CircleGeometry(0.98, 40);
+    groundDiscGeo.rotateX(-Math.PI / 2);
+    const pillarGeo = new THREE.PlaneGeometry(0.56, 1.1);
+    this.disposableGeos.push(domeGeo, coreSphereGeo, groundRingGeo, groundDiscGeo, pillarGeo);
+
+    const domeVert = `
+      varying vec3 vNormalView;
+      varying vec3 vViewPos;
+      varying vec3 vLocalPos;
+      void main() {
+        vLocalPos = normalize(position);
+        vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+        vViewPos = -mvPos.xyz;
+        vNormalView = normalize(normalMatrix * normal);
+        gl_Position = projectionMatrix * mvPos;
+      }
+    `;
+    const domeFrag = `
+      uniform float uTime;
+      uniform float uAlpha;
+      uniform float uSeed;
+      varying vec3 vNormalView;
+      varying vec3 vViewPos;
+      varying vec3 vLocalPos;
+
+      float arcNoise(vec3 p) {
+        float w1 = sin(p.x * 5.2 + sin(p.y * 6.7 + uTime * 7.5 + uSeed));
+        float w2 = sin(p.z * 5.8 + sin(p.x * 4.9 - uTime * 6.3 + uSeed * 1.7));
+        float w3 = cos(p.y * 7.4 + sin(p.z * 6.1 + uTime * 9.0));
+        return abs(w1 + w2 * 0.72 + w3 * 0.55) / 2.27;
+      }
+
+      void main() {
+        vec3 n = normalize(vNormalView);
+        vec3 v = normalize(vViewPos);
+        float ndotv = abs(dot(n, v));
+        float fresnel = pow(1.0 - ndotv, 2.05);
+
+        // Ground seam glow right where the dome touches the floor
+        float baseBand = pow(clamp(1.0 - vLocalPos.y * 2.4, 0.0, 1.0), 2.2);
+
+        // Dual scrolling crackling lightning veins across the hemisphere
+        vec3 pA = vLocalPos * 2.4 + vec3(uTime * 0.9, -uTime * 1.6, uSeed);
+        vec3 pB = vLocalPos * 3.8 + vec3(-uTime * 1.3, uTime * 2.1, -uSeed);
+        float nA = arcNoise(pA);
+        float nB = arcNoise(pB);
+        float boltA = pow(clamp(1.0 - nA * 2.15, 0.0, 1.0), 6.0);
+        float boltB = pow(clamp(1.0 - nB * 2.05, 0.0, 1.0), 8.0);
+        float lightning = clamp(boltA * 1.35 + boltB * 1.15, 0.0, 1.0);
+
+        // Subtle plasma fill shimmer inside dome shell
+        float fillTint = 0.14 + 0.12 * sin(vLocalPos.y * 8.0 - uTime * 10.0);
+
+        vec3 deepViolet = vec3(0.45, 0.13, 0.94);
+        vec3 brightMagenta = vec3(0.84, 0.36, 1.0);
+        vec3 whiteCore = vec3(1.0, 0.88, 1.0);
+
+        vec3 col = mix(deepViolet, brightMagenta, clamp(fresnel * 1.15 + baseBand * 0.6, 0.0, 1.0));
+        col = mix(col, whiteCore, clamp(lightning * 0.92 + fresnel * 0.42 + baseBand * 0.32, 0.0, 1.0));
+
+        float energyAlpha = fillTint + fresnel * 0.88 + baseBand * 0.58 + lightning * 0.95;
+        // Soft fade at bottom cutoff edge below ground plane
+        float edgeMask = smoothstep(-0.18, 0.03, vLocalPos.y);
+        float finalAlpha = clamp(energyAlpha * edgeMask * uAlpha, 0.0, 1.0);
+        gl_FragColor = vec4(col * (1.1 + lightning * 0.85), finalAlpha);
+      }
+    `;
+
+    for (let i = 0; i < 3; i++) {
+      const group = new THREE.Group();
+      group.visible = false;
+
+      const domeMat = new THREE.ShaderMaterial({
+        vertexShader: domeVert,
+        fragmentShader: domeFrag,
+        uniforms: {
+          uTime: {value: 0},
+          uAlpha: {value: 0},
+          uSeed: {value: i * 11.7 + 2.3},
+        },
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+      });
+      this.disposableMats.push(domeMat);
+      const domeMesh = new THREE.Mesh(domeGeo, domeMat);
+      domeMesh.renderOrder = 6;
+
+      const coreMat = new THREE.MeshBasicMaterial({
+        color: 0xffc8ff,
+        transparent: true,
+        opacity: 0,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+      });
+      this.disposableMats.push(coreMat);
+      const coreMesh = new THREE.Mesh(coreSphereGeo, coreMat);
+      coreMesh.position.y = 0.22;
+      coreMesh.renderOrder = 7;
+
+      const ringMat = new THREE.MeshBasicMaterial({
+        color: 0xe879f9,
+        transparent: true,
+        opacity: 0,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+      });
+      this.disposableMats.push(ringMat);
+      const ringMesh = new THREE.Mesh(groundRingGeo, ringMat);
+      ringMesh.position.y = 0.08;
+      ringMesh.renderOrder = 5;
+
+      const discMat = new THREE.MeshBasicMaterial({
+        map: this.fallbackDotTex,
+        color: 0xb026ff,
+        transparent: true,
+        opacity: 0,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+      });
+      this.disposableMats.push(discMat);
+      const discMesh = new THREE.Mesh(groundDiscGeo, discMat);
+      discMesh.position.y = 0.05;
+      discMesh.renderOrder = 4;
+
+      const pillarMat = new THREE.MeshBasicMaterial({
+        map: this.fallbackDotTex,
+        color: 0xff62f7,
+        transparent: true,
+        opacity: 0,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+      });
+      this.disposableMats.push(pillarMat);
+      const pillarMesh = new THREE.Mesh(pillarGeo, pillarMat);
+      pillarMesh.position.y = 0.42;
+      pillarMesh.renderOrder = 7;
+
+      const light = new THREE.PointLight(0xd946ef, 0, 22);
+      light.position.y = 1.6;
+
+      group.add(discMesh, ringMesh, domeMesh, coreMesh, pillarMesh, light);
+      this.scene.add(group);
+
+      this.domes.push({
+        group,
+        domeMesh,
+        domeMat,
+        coreMesh,
+        coreMat,
+        ringMesh,
+        ringMat,
+        discMesh,
+        discMat,
+        pillarMesh,
+        pillarMat,
+        light,
+        life: 0,
+        maxLife: ELECTRIC_DOME_DURATION_SEC,
+        targetRadius: ELECTRIC_ORB_SPLASH_RADIUS,
+        seed: i * 11.7 + 2.3,
+      });
+    }
+
     this.unityPlayer = new UnityParticlePlayer(this.scene, this.maxAnisotropy, () => {
       if (!this.disposed) this.emitStatus();
     });
@@ -775,7 +970,7 @@ export class PhantomVfxAdapter {
     const anchor = new THREE.Group();
     const mat = new THREE.MeshBasicMaterial({
       map: this.fallbackDotTex,
-      color: 0xffd27a,
+      color: isLeft ? 0xff4288 : 0x5c8aff,
       transparent: true,
       opacity: 0,
       blending: THREE.AdditiveBlending,
@@ -784,7 +979,7 @@ export class PhantomVfxAdapter {
     });
     this.disposableMats.push(mat);
 
-    const muzzleGeo = new THREE.PlaneGeometry(0.28, 0.28);
+    const muzzleGeo = new THREE.PlaneGeometry(0.32, 0.32);
     this.disposableGeos.push(muzzleGeo);
     setQuadUvFrame(muzzleGeo, 2, 2, 0);
 
@@ -798,23 +993,25 @@ export class PhantomVfxAdapter {
     quadB.position.z = -0.05;
     quadB.visible = false;
 
-    const discGeo = new THREE.PlaneGeometry(0.24, 0.24);
+    const discGeo = new THREE.PlaneGeometry(0.28, 0.28);
     this.disposableGeos.push(discGeo);
     setQuadUvFrame(discGeo, 2, 2, 0);
     const disc = new THREE.Mesh(discGeo, mat);
-    disc.position.z = -0.025;
+    disc.position.z = -0.02;
     disc.visible = false;
 
-    const light = new THREE.PointLight(0xffb85c, 0, 3.2);
+    const light = new THREE.PointLight(isLeft ? 0xff2c6a : 0x5678ff, 0, 3.6);
     anchor.add(quadA, quadB, disc, light);
 
     const auraGroup = new THREE.Group();
     const xSign = isLeft ? -1 : 1;
     const auraOffsets: Array<{pos: [number, number, number]; rot: [number, number, number]; scale: [number, number]}> = [
-      {pos: [-0.068 * xSign, 0.01, 0.16], rot: [0, Math.PI / 2, 0.08 * xSign], scale: [0.48, 0.18]},
-      {pos: [0.062 * xSign, 0.015, 0.24], rot: [0, Math.PI / 2, -0.06 * xSign], scale: [0.44, 0.17]},
-      {pos: [0, 0.08, 0.22], rot: [Math.PI / 2.2, 0, Math.PI / 2], scale: [0.44, 0.16]},
-      {pos: [-0.04 * xSign, -0.03, 0.36], rot: [0, Math.PI / 2, 0.14 * xSign], scale: [0.38, 0.15]},
+      {pos: [-0.068 * xSign, 0.01, 0.16], rot: [0, Math.PI / 2, 0.08 * xSign], scale: [0.54, 0.22]},
+      {pos: [0.062 * xSign, 0.015, 0.24], rot: [0, Math.PI / 2, -0.06 * xSign], scale: [0.50, 0.20]},
+      {pos: [0, 0.085, 0.22], rot: [Math.PI / 2.2, 0, Math.PI / 2], scale: [0.50, 0.20]},
+      {pos: [-0.04 * xSign, -0.03, 0.36], rot: [0, Math.PI / 2, 0.14 * xSign], scale: [0.46, 0.19]},
+      {pos: [0.055 * xSign, 0.04, 0.42], rot: [0, Math.PI / 2, -0.1 * xSign], scale: [0.48, 0.20]},
+      {pos: [-0.05 * xSign, 0.03, 0.05], rot: [0, Math.PI / 2, 0.05 * xSign], scale: [0.38, 0.18]},
     ];
     const auraPlanes: MuzzleAssembly['auraPlanes'] = [];
     for (let i = 0; i < auraOffsets.length; i++) {
@@ -824,10 +1021,10 @@ export class PhantomVfxAdapter {
       this.disposableGeos.push(geo);
       const auraMat = new THREE.MeshBasicMaterial({
         map: this.fallbackLineTex,
-        color: isLeft ? 0xff4c91 : 0x6f7dff,
+        color: isLeft ? 0xff458a : 0x5c85ff,
         transparent: true,
-        opacity: 0.78,
-        blending: THREE.AdditiveBlending,
+        opacity: 0.85,
+        blending: THREE.NormalBlending,
         depthWrite: false,
         side: THREE.DoubleSide,
       });
@@ -847,16 +1044,16 @@ export class PhantomVfxAdapter {
 
     const glowDefs: Array<{pos: [number, number, number]; scale: number; color: number; opacity: number}> = isLeft
       ? [
-          {pos: [0, 0.0, 0.0], scale: 0.30, color: 0xff0d4b, opacity: 0.52},
-          {pos: [0.025, 0.015, 0.22], scale: 0.38, color: 0xff1a58, opacity: 0.28},
-          {pos: [-0.01, -0.02, 0.44], scale: 0.40, color: 0xff2f75, opacity: 0.24},
-          {pos: [0.01, -0.06, 0.30], scale: 0.26, color: 0x2de856, opacity: 0.22},
+          {pos: [0, 0.0, 0.0], scale: 0.34, color: 0xff0d4b, opacity: 0.58},
+          {pos: [0.025, 0.015, 0.22], scale: 0.40, color: 0xff1a58, opacity: 0.34},
+          {pos: [-0.01, -0.02, 0.44], scale: 0.40, color: 0xff2f75, opacity: 0.28},
+          {pos: [0.01, -0.06, 0.30], scale: 0.30, color: 0x2de856, opacity: 0.26},
         ]
       : [
-          {pos: [0, 0.0, 0.0], scale: 0.30, color: 0x2944ff, opacity: 0.52},
-          {pos: [-0.025, 0.015, 0.22], scale: 0.40, color: 0x1a38ff, opacity: 0.32},
-          {pos: [0.01, -0.015, 0.44], scale: 0.42, color: 0xb02eff, opacity: 0.30},
-          {pos: [-0.01, -0.055, 0.30], scale: 0.26, color: 0x3258ff, opacity: 0.24},
+          {pos: [0, 0.0, 0.0], scale: 0.34, color: 0x2944ff, opacity: 0.58},
+          {pos: [-0.025, 0.015, 0.22], scale: 0.40, color: 0x1a38ff, opacity: 0.34},
+          {pos: [0.01, -0.015, 0.44], scale: 0.42, color: 0xb02eff, opacity: 0.32},
+          {pos: [-0.01, -0.055, 0.30], scale: 0.30, color: 0x38d8ff, opacity: 0.26},
         ];
 
     const glowMeshes: MuzzleAssembly['glowMeshes'] = [];
@@ -888,26 +1085,36 @@ export class PhantomVfxAdapter {
     }
 
     const finMeshes: MuzzleAssembly['finMeshes'] = [];
-    const finGeo = new THREE.PlaneGeometry(0.056, 0.132);
+    const finGeo = new THREE.PlaneGeometry(0.052, 0.14);
     this.disposableGeos.push(finGeo);
     const finTex = isLeft ? this.leftFinTex : this.rightFinTex;
 
     const finLayout: Array<{pos: [number, number, number]; rot: [number, number, number]; scale: [number, number]; op: number}> = isLeft
       ? [
-          {pos: [0.008, 0.076, 0.105], rot: [0.62, Math.PI / 2, 0], scale: [1.0, 0.96], op: 0.94},
-          {pos: [0.008, 0.080, 0.172], rot: [0.62, Math.PI / 2, 0], scale: [1.06, 1.06], op: 0.96},
-          {pos: [0.008, 0.084, 0.240], rot: [0.62, Math.PI / 2, 0], scale: [1.10, 1.12], op: 0.96},
-          {pos: [0.008, 0.086, 0.308], rot: [0.62, Math.PI / 2, 0], scale: [1.05, 1.06], op: 0.94},
-          {pos: [0.008, 0.082, 0.375], rot: [0.62, Math.PI / 2, 0], scale: [0.96, 0.92], op: 0.90},
-          {pos: [0.012, -0.084, 0.078], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.76, 0.56], op: 0.92},
-          {pos: [0.012, -0.088, 0.130], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.80, 0.62], op: 0.95},
-          {pos: [0.012, -0.090, 0.182], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.84, 0.66], op: 0.96},
-          {pos: [0.012, -0.092, 0.234], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.84, 0.68], op: 0.96},
-          {pos: [0.012, -0.092, 0.286], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.82, 0.64], op: 0.95},
-          {pos: [0.012, -0.090, 0.338], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.78, 0.60], op: 0.92},
-          {pos: [0.012, -0.086, 0.390], rot: [Math.PI - 0.36, Math.PI / 2, 0], scale: [0.72, 0.54], op: 0.88},
+          {pos: [0.008, 0.082, 0.105], rot: [0.52, Math.PI / 2, 0], scale: [1.0, 0.96], op: 0.92},
+          {pos: [0.008, 0.088, 0.172], rot: [0.52, Math.PI / 2, 0], scale: [1.06, 1.06], op: 0.94},
+          {pos: [0.008, 0.092, 0.240], rot: [0.52, Math.PI / 2, 0], scale: [1.10, 1.12], op: 0.94},
+          {pos: [0.008, 0.094, 0.308], rot: [0.52, Math.PI / 2, 0], scale: [1.05, 1.06], op: 0.92},
+          {pos: [0.008, 0.086, 0.375], rot: [0.52, Math.PI / 2, 0], scale: [0.96, 0.92], op: 0.88},
+          {pos: [0.012, -0.090, 0.078], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.76, 0.62], op: 0.88},
+          {pos: [0.012, -0.096, 0.130], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.80, 0.68], op: 0.90},
+          {pos: [0.012, -0.098, 0.182], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.84, 0.72], op: 0.92},
+          {pos: [0.012, -0.100, 0.234], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.84, 0.74], op: 0.92},
+          {pos: [0.012, -0.100, 0.286], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.82, 0.70], op: 0.90},
+          {pos: [0.012, -0.096, 0.338], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.78, 0.64], op: 0.88},
+          {pos: [0.012, -0.090, 0.390], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.72, 0.58], op: 0.84},
         ]
-      : [];
+      : [
+          {pos: [-0.008, 0.084, 0.115], rot: [0.52, Math.PI / 2, 0], scale: [0.98, 0.94], op: 0.86},
+          {pos: [-0.008, 0.090, 0.184], rot: [0.52, Math.PI / 2, 0], scale: [1.05, 1.04], op: 0.90},
+          {pos: [-0.008, 0.094, 0.252], rot: [0.52, Math.PI / 2, 0], scale: [1.10, 1.12], op: 0.92},
+          {pos: [-0.008, 0.096, 0.320], rot: [0.52, Math.PI / 2, 0], scale: [1.05, 1.04], op: 0.88},
+          {pos: [-0.008, 0.088, 0.388], rot: [0.52, Math.PI / 2, 0], scale: [0.94, 0.90], op: 0.84},
+          {pos: [-0.012, -0.090, 0.100], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.74, 0.60], op: 0.82},
+          {pos: [-0.012, -0.096, 0.160], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.80, 0.68], op: 0.86},
+          {pos: [-0.012, -0.098, 0.220], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.82, 0.70], op: 0.88},
+          {pos: [-0.012, -0.096, 0.280], rot: [Math.PI - 0.34, Math.PI / 2, 0], scale: [0.78, 0.64], op: 0.84},
+        ];
 
     for (let i = 0; i < finLayout.length; i++) {
       const f = finLayout[i];
@@ -1120,10 +1327,9 @@ export class PhantomVfxAdapter {
   private applyLoadedTexturesToPools(): void {
     const muzzleTex = this.loadedTextures.get('muzzleFlash');
     if (muzzleTex) {
-      for (const m of [this.rightMuzzle, this.leftMuzzle]) {
-        m.mat.map = muzzleTex;
-        m.mat.color.setHex(0xffffff);
-        m.mat.needsUpdate = true;
+      for (const asm of [this.rightMuzzle, this.leftMuzzle]) {
+        asm.mat.map = muzzleTex;
+        asm.mat.needsUpdate = true;
       }
     }
 
@@ -1135,26 +1341,25 @@ export class PhantomVfxAdapter {
       }
     }
 
-    const pinkAuraTex = this.loadedTextures.get('gunAuraNormal');
-    const blueAuraTex = this.loadedTextures.get('gunAuraBlue');
-    const glowTex = this.loadedTextures.get('softGlow');
-
-    if (blueAuraTex) {
+    const auraRightTex = this.loadedTextures.get('gunAuraBlue');
+    if (auraRightTex) {
       for (const a of this.rightMuzzle.auraPlanes) {
-        a.mat.map = blueAuraTex;
-        a.mat.blending = THREE.NormalBlending;
+        a.mat.map = auraRightTex;
         a.mat.color.setHex(0xffffff);
         a.mat.needsUpdate = true;
       }
     }
-    if (pinkAuraTex) {
+
+    const auraLeftTex = this.loadedTextures.get('gunAuraNormal');
+    if (auraLeftTex) {
       for (const a of this.leftMuzzle.auraPlanes) {
-        a.mat.map = pinkAuraTex;
-        a.mat.blending = THREE.NormalBlending;
+        a.mat.map = auraLeftTex;
         a.mat.color.setHex(0xffffff);
         a.mat.needsUpdate = true;
       }
     }
+
+    const glowTex = this.loadedTextures.get('softGlow');
     if (glowTex) {
       for (const asm of [this.rightMuzzle, this.leftMuzzle]) {
         for (const g of asm.glowMeshes) {
@@ -1201,6 +1406,15 @@ export class PhantomVfxAdapter {
         sp.mat.needsUpdate = true;
       }
     }
+
+    if (glowTex) {
+      for (const dome of this.domes) {
+        dome.discMat.map = glowTex;
+        dome.discMat.needsUpdate = true;
+        dome.pillarMat.map = glowTex;
+        dome.pillarMat.needsUpdate = true;
+      }
+    }
   }
 
   public playMuzzleAndTracer(
@@ -1226,7 +1440,7 @@ export class PhantomVfxAdapter {
     setQuadUvFrame(asm.quadA.geometry, 2, 2, frame);
     setQuadUvFrame(asm.disc.geometry, 2, 2, (frame + 1) % 4);
 
-    const flashScale = (skillActive ? 1.42 : 1.08) * (0.9 + Math.random() * 0.25);
+    const flashScale = (skillActive ? 1.55 : 1.15) * (0.9 + Math.random() * 0.25);
     asm.quadA.scale.setScalar(flashScale);
     asm.quadB.scale.setScalar(flashScale);
     asm.disc.scale.setScalar(flashScale * 0.92);
@@ -1236,16 +1450,34 @@ export class PhantomVfxAdapter {
     asm.disc.visible = true;
 
     const isLeft = hand === 'left';
-    const flashHex = isLeft ? 0xff1e56 : skillActive ? 0x9b3dff : 0x8b4cff;
-    const tracerHex = isLeft ? 0x39ff4d : skillActive ? 0xc83aff : 0x8858ff;
-    const laserHex = isLeft ? 0x26e83d : skillActive ? 0xb632ff : 0x6f5aff;
-    const coreHex = isLeft ? 0x62ff48 : skillActive ? 0xe05aff : 0xa07aff;
+    const tracerHex = isLeft ? 0xff428a : skillActive ? 0x7c8cff : 0x5ca6ff;
+    const laserHex = isLeft ? 0x38ff5c : skillActive ? 0xc04aff : 0x6f5aff;
+    const coreHex = isLeft ? 0xffe46b : skillActive ? 0x8ef7ff : 0xa07aff;
 
-    asm.mat.color.setHex(flashHex);
-    asm.mat.opacity = 0.94;
-    asm.light.color.setHex(isLeft ? 0xff225a : 0x3858ff);
-    asm.light.intensity = skillActive ? 2.2 : 1.7;
-    asm.timer = MUZZLE_FLASH_DURATION;
+    asm.mat.color.setHex(tracerHex);
+    asm.mat.opacity = skillActive ? 0.98 : 0.92;
+    asm.light.color.setHex(isLeft ? 0xff2c6a : skillActive ? 0x7258ff : 0x3858ff);
+    asm.light.intensity = skillActive ? 3.2 : 2.0;
+    asm.timer = skillActive ? MUZZLE_FLASH_DURATION * 1.2 : MUZZLE_FLASH_DURATION;
+
+    if (skillActive) {
+      // Extra kinetic dual-wield muzzle shockwave & flying sparks per shot
+      this.spawnShockwave(
+        from,
+        0.12,
+        0.62,
+        0.16,
+        isLeft ? 0xff3b7a : 0x8d5aff,
+      );
+      this.spawnSparks(from, isLeft ? 0x6dff7e : 0x72efff, 5, 3.6);
+      this.spawnHitElectricBurst(
+        from,
+        0.16,
+        0.48,
+        0.14,
+        isLeft ? 0xff5a8a : 0x9e7bff,
+      );
+    }
 
     const tr = this.tracers[this.tracerCursor];
     this.tracerCursor = (this.tracerCursor + 1) % this.tracers.length;
@@ -1266,20 +1498,21 @@ export class PhantomVfxAdapter {
       _mid.addVectors(from, to).multiplyScalar(0.5);
       tr.group.position.copy(_mid);
       tr.group.quaternion.setFromRotationMatrix(_basisMat);
-      const thickness = skillActive ? 1.45 : 1.15;
+      const thickness = skillActive ? 1.7 : 1.15;
       tr.quadA.scale.set(len, thickness, 1);
       tr.quadB.scale.set(len, thickness, 1);
-      tr.laserPlane.scale.set(len, skillActive ? 1.35 : 1.0, 1);
+      tr.laserPlane.scale.set(len, skillActive ? 1.55 : 1.0, 1);
 
       tr.frameIndex = Math.floor(Math.random() * 4);
       setQuadUvFrame(tr.quadA.geometry, 1, 4, tr.frameIndex);
       setQuadUvFrame(tr.quadB.geometry, 1, 4, (tr.frameIndex + 2) % 4);
+      tr.quadB.rotation.x = Math.PI / 2 + (Math.random() - 0.5) * 0.35;
       tr.frameTimer = 0.032;
       tr.mat.color.setHex(tracerHex);
-      tr.mat.opacity = 0.85;
+      tr.mat.opacity = skillActive ? 0.96 : 0.85;
       tr.laserMat.color.setHex(laserHex);
-      tr.laserMat.opacity = 0.92;
-      tr.maxLife = skillActive ? 0.24 : 0.18;
+      tr.laserMat.opacity = skillActive ? 1.0 : 0.92;
+      tr.maxLife = skillActive ? 0.28 : 0.18;
       tr.life = tr.maxLife;
       tr.group.visible = true;
     }
@@ -1296,14 +1529,14 @@ export class PhantomVfxAdapter {
       isLeft ? 'muzzle_left' : 'muzzle_right',
       from,
       asm.anchor,
-      skillActive ? 1.15 : 1,
+      skillActive ? 1.32 : 1,
     );
     _mid.addVectors(from, to).multiplyScalar(0.5);
     this.unityPlayer.triggerEvent(
       isLeft ? 'tracer_left' : 'tracer_right',
       _mid,
       null,
-      skillActive ? 1.1 : 1,
+      skillActive ? 1.25 : 1,
     );
   }
 
@@ -1418,8 +1651,12 @@ export class PhantomVfxAdapter {
     return this.orbCooldownSec <= 0;
   }
 
-  public triggerElectricBall(origin: THREE.Vector3, direction: THREE.Vector3): boolean {
-    if (this.orbCooldownSec > 0) return false;
+  public triggerElectricBall(
+    origin: THREE.Vector3,
+    direction: THREE.Vector3,
+    ignoreCooldown = false,
+  ): boolean {
+    if (!ignoreCooldown && this.orbCooldownSec > 0) return false;
 
     const orb = this.orbs[this.orbCursor];
     this.orbCursor = (this.orbCursor + 1) % this.orbs.length;
@@ -1433,15 +1670,70 @@ export class PhantomVfxAdapter {
     orb.frameIndex = 0;
     orb.group.position.copy(origin);
     orb.group.visible = true;
-    orb.light.intensity = 3.6;
+    orb.light.intensity = 4.2;
 
-    this.orbCooldownSec = ELECTRIC_ORB_COOLDOWN_SEC;
+    if (!ignoreCooldown) {
+      this.orbCooldownSec = ELECTRIC_ORB_COOLDOWN_SEC;
+    } else {
+      this.orbCooldownSec = 0;
+    }
     this.counters.electricOrbsLaunched += 1;
     this.recordEffectEvent('electric_ball', 'active', true);
-    this.spawnHitElectricBurst(origin, 0.26, 0.85, 0.22, 0x7ef7ff);
-    this.unityPlayer.triggerEvent('electric_ball', origin, null, 1.0);
+    this.spawnShockwave(origin, 0.2, 1.35, 0.34, 0x7ef7ff);
+    this.spawnHitElectricBurst(origin, 0.32, 1.15, 0.28, 0xcff9ff);
+    this.spawnSparks(origin, 0x5ff6ff, 14, 5.2);
+    this.unityPlayer.triggerEvent('electric_ball', origin, null, 1.25);
     this.emitStatus();
     return true;
+  }
+
+  private spawnElectricDome(position: THREE.Vector3, radius: number): void {
+    const dome = this.domes[this.domeCursor];
+    this.domeCursor = (this.domeCursor + 1) % this.domes.length;
+    // Ground the massive dome cleanly on the arena floor right under impact
+    dome.group.position.set(position.x, 0.02, position.z);
+    dome.targetRadius = Math.max(4.5, radius);
+    dome.maxLife = ELECTRIC_DOME_DURATION_SEC;
+    dome.life = ELECTRIC_DOME_DURATION_SEC;
+    dome.domeMat.uniforms.uTime.value = dome.seed;
+    dome.domeMat.uniforms.uAlpha.value = 1.0;
+    dome.domeMesh.scale.setScalar(dome.targetRadius * 0.25);
+    dome.ringMesh.scale.setScalar(dome.targetRadius * 0.25);
+    dome.discMesh.scale.setScalar(dome.targetRadius * 0.25);
+    dome.coreMesh.scale.setScalar(dome.targetRadius * 0.28);
+    dome.pillarMesh.scale.setScalar(dome.targetRadius * 0.35);
+    dome.coreMat.opacity = 1.0;
+    dome.ringMat.opacity = 0.98;
+    dome.discMat.opacity = 0.72;
+    dome.pillarMat.opacity = 0.95;
+    dome.light.intensity = 14;
+    dome.light.distance = dome.targetRadius * 3.2;
+    dome.group.visible = true;
+  }
+
+  public detonateElectricBallAt(
+    position: THREE.Vector3,
+    onOrbExplode?: (hit: OrbExplosionHit) => void,
+    extraRadius = 0,
+  ): void {
+    this.counters.electricOrbsLaunched += 1;
+    this.counters.electricOrbsExploded += 1;
+    this.recordEffectEvent('electric_ball', 'played', true);
+    this.recordEffectEvent('sound_100183', 'played', true);
+
+    const visualRadius = ELECTRIC_ORB_SPLASH_RADIUS + Math.max(0, extraRadius);
+    this.spawnElectricDome(position, visualRadius);
+    this.spawnShockwave(position, 0.9, visualRadius * 1.45, 0.56, 0xd946ef);
+    this.spawnShockwave(position, 0.55, visualRadius * 1.05, 0.42, 0xf5d0fe);
+    this.spawnHitElectricBurst(position, 1.0, visualRadius * 0.95, 0.48, 0xe879f9);
+    this.spawnSparks(position, 0xc084fc, 16, 11.5);
+    this.spawnSparks(position, 0xf472b6, 14, 9.8);
+    this.unityPlayer.triggerEvent('electric_ball', position, null, 2.0);
+    onOrbExplode?.({
+      position: position.clone(),
+      radius: ELECTRIC_ORB_SPLASH_RADIUS,
+    });
+    this.emitStatus();
   }
 
   private spawnHitElectricBurst(
@@ -1522,9 +1814,11 @@ export class PhantomVfxAdapter {
     const eb = this.effectsMap.get('electric_ball');
     if (eb) eb.runtimeState = 'played';
 
-    this.spawnShockwave(orb.pos, 0.45, 3.6, 0.42, 0x8beeff);
-    this.spawnHitElectricBurst(orb.pos, 0.55, 2.5, 0.36, 0xcff9ff);
-    this.spawnSparks(orb.pos, 0x62f2ff, 20, 7.2);
+    this.spawnElectricDome(orb.pos, ELECTRIC_ORB_SPLASH_RADIUS);
+    this.spawnShockwave(orb.pos, 0.9, ELECTRIC_ORB_SPLASH_RADIUS * 1.4, 0.56, 0xd946ef);
+    this.spawnHitElectricBurst(orb.pos, 1.0, ELECTRIC_ORB_SPLASH_RADIUS * 0.95, 0.48, 0xe879f9);
+    this.spawnSparks(orb.pos, 0xc084fc, 16, 11.5);
+    this.spawnSparks(orb.pos, 0xf472b6, 12, 9.8);
     onOrbExplode?.({
       position: orb.pos.clone(),
       radius: ELECTRIC_ORB_SPLASH_RADIUS,
@@ -1571,29 +1865,30 @@ export class PhantomVfxAdapter {
 
     for (const a of asm.auraPlanes) {
       a.frameTimer += dt * (skillActive ? 1.9 : isFiring ? 1.55 : 1.05);
-      if (a.frameTimer >= 0.064) {
+      if (a.frameTimer >= 0.08) {
         a.frameTimer = 0;
         a.frameIndex = (a.frameIndex + 1) % 4;
         setQuadUvFrame(a.mesh.geometry, 1, 4, a.frameIndex);
       }
       const pulse = 0.5 + 0.5 * Math.sin(elapsedSec * (skillActive ? 15 : 8) + a.phase);
-      const baseOp = skillActive ? 0.72 : isFiring ? 0.65 : 0.52;
-      a.mat.opacity = Math.min(1, baseOp + pulse * 0.28);
-      const sPulse = skillActive ? 1.10 + pulse * 0.12 : isFiring ? 1.05 + pulse * 0.1 : 0.98 + pulse * 0.08;
+      const baseOp = skillActive ? 0.78 : isFiring ? 0.68 : 0.55;
+      a.mat.opacity = Math.min(1, baseOp + pulse * 0.25);
+      const sPulse = skillActive ? 1.08 + pulse * 0.10 : isFiring ? 1.04 + pulse * 0.08 : 1.0 + pulse * 0.06;
       a.mesh.scale.setScalar(sPulse);
     }
 
     for (const g of asm.glowMeshes) {
       const pulse = 0.5 + 0.5 * Math.sin(elapsedSec * (skillActive ? 12 : 6) + g.phase);
-      const boost = skillActive ? 1.06 : isFiring ? 0.98 : 0.80;
-      g.mat.opacity = Math.min(0.68, g.baseOpacity * boost * (0.86 + pulse * 0.20));
+      const boost = skillActive ? 1.08 : isFiring ? 1.0 : 0.82;
+      g.mat.opacity = Math.min(0.72, g.baseOpacity * boost * (0.86 + pulse * 0.20));
       g.mesh.scale.setScalar(g.baseScale * boost * (0.95 + pulse * 0.10));
     }
 
     for (const f of asm.finMeshes) {
-      const pulse = 0.5 + 0.5 * Math.sin(elapsedSec * (skillActive ? 9 : 5) + f.phase);
-      f.mat.opacity = Math.min(1, f.baseOpacity * (0.84 + pulse * 0.16));
-      f.mesh.position.y = f.baseY + (pulse - 0.5) * 0.005;
+      const pulse = 0.5 + 0.5 * Math.sin(elapsedSec * (skillActive ? 11 : 5) + f.phase);
+      const finBoost = skillActive ? 1.12 : isFiring ? 0.96 : 0.78;
+      f.mat.opacity = Math.min(1, f.baseOpacity * finBoost * (0.84 + pulse * 0.20));
+      f.mesh.position.y = f.baseY + (pulse - 0.5) * (skillActive ? 0.008 : 0.004);
     }
   }
 
@@ -1637,10 +1932,10 @@ export class PhantomVfxAdapter {
           tr.coreMat.opacity = ratio * 0.98;
           tr.frameTimer -= dt;
           if (tr.frameTimer <= 0) {
-            tr.frameTimer = 0.032;
+            tr.frameTimer = 0.04;
             tr.frameIndex = (tr.frameIndex + 1) % 4;
             setQuadUvFrame(tr.quadA.geometry, 1, 4, tr.frameIndex);
-            setQuadUvFrame(tr.quadB.geometry, 1, 4, (tr.frameIndex + 1) % 4);
+            setQuadUvFrame(tr.quadB.geometry, 1, 4, (tr.frameIndex + 2) % 4);
           }
         }
       }
@@ -1763,6 +2058,53 @@ export class PhantomVfxAdapter {
       }
     }
 
+    for (const dome of this.domes) {
+      if (dome.life <= 0) continue;
+      dome.life -= dt;
+      if (dome.life <= 0) {
+        dome.group.visible = false;
+        dome.light.intensity = 0;
+        continue;
+      }
+      const prog = 1 - dome.life / dome.maxLife;
+      // Explosive rapid expansion (0..0.16), holds huge while crackling, gentle swell while fading
+      const expandT = Math.min(1, prog / 0.16);
+      const easeExpand = 1 - Math.pow(1 - expandT, 3);
+      const radiusNow = dome.targetRadius * (0.28 + easeExpand * 0.72 + prog * 0.08);
+      const fadeAlpha =
+        prog < 0.06
+          ? prog / 0.06
+          : prog < 0.58
+            ? 1 - (prog - 0.06) * 0.22
+            : Math.max(0, (1 - (prog - 0.58) / 0.42) * 0.88);
+      const flicker = 0.88 + Math.sin(elapsedSec * 42 + dome.seed) * 0.12;
+
+      dome.domeMesh.scale.set(radiusNow, radiusNow * (0.94 + Math.sin(elapsedSec * 24 + dome.seed) * 0.03), radiusNow);
+      dome.domeMat.uniforms.uTime.value = elapsedSec * 1.45 + dome.seed;
+      dome.domeMat.uniforms.uAlpha.value = fadeAlpha * flicker;
+
+      dome.ringMesh.scale.setScalar(radiusNow * (1.02 + prog * 0.12));
+      dome.ringMat.opacity = fadeAlpha * 0.92;
+      dome.discMesh.scale.setScalar(radiusNow * 1.0);
+      dome.discMat.opacity = fadeAlpha * 0.52;
+
+      // Blazing white-magenta inner core pulsing at bottom center
+      const corePulse = 0.82 + Math.sin(elapsedSec * 36 + dome.seed) * 0.26;
+      const coreFade = Math.max(0, 1 - prog * 1.25);
+      dome.coreMesh.scale.setScalar(dome.targetRadius * 0.34 * corePulse * (0.85 + easeExpand * 0.25));
+      dome.coreMat.opacity = coreFade * 0.96;
+
+      dome.pillarMesh.quaternion.copy(camera.quaternion);
+      dome.pillarMesh.scale.set(
+        dome.targetRadius * 0.9 * (0.85 + corePulse * 0.2),
+        dome.targetRadius * 0.72 * (0.9 + prog * 0.2),
+        1,
+      );
+      dome.pillarMat.opacity = coreFade * 0.88;
+
+      dome.light.intensity = coreFade * 14.0 * flicker;
+    }
+
     // Keep converted Unity right-gun aura looping gently & advance all pooled particles
     this.unityPlayer.setLoopingSystemActive(
       'w_meiying_qiangshen_lv2_R',
@@ -1786,6 +2128,7 @@ export class PhantomVfxAdapter {
     for (const sw of this.shockwaves) sw.mesh.removeFromParent();
     for (const sp of this.sparks) sp.mesh.removeFromParent();
     for (const orb of this.orbs) orb.group.removeFromParent();
+    for (const dome of this.domes) dome.group.removeFromParent();
 
     for (const g of this.disposableGeos) g.dispose();
     for (const m of this.disposableMats) m.dispose();

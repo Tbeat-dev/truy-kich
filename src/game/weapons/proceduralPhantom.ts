@@ -9,327 +9,142 @@ export interface PhantomViewModelRig {
   skillAccents: THREE.MeshStandardMaterial[];
   reticleMat: THREE.MeshBasicMaterial;
   source: 'procedural' | 'obj_pack';
-  setSkillSkin?: (active: boolean) => void;
   setSkinVariant?: (variant: 'a' | 'b') => void;
+  setSkillSkin?: (active: boolean) => void;
   dispose: () => void;
 }
 
 /**
- * Tạo model SMG II procedural gồm nhiều chi tiết PBR tách biệt để hiển thị ngay
- * khi gói OBJ/texture gốc `public/assets/weapon/phantom_smg2_clone/` chưa có mặt.
+ * Fallback procedural SMG II viewmodel used while OBJ assets load or when no asset pack is available.
  */
-export function buildProceduralPhantomViewModel(
-  maxAnisotropy = 4,
-): PhantomViewModelRig {
+export function buildProceduralPhantomViewModel(_maxAnisotropy: number): PhantomViewModelRig {
   const root = new THREE.Group();
-  root.name = 'phantom_viewmodel_root';
+  root.name = 'phantom_procedural_viewmodel_root';
 
   const gunBody = new THREE.Group();
-  gunBody.name = 'phantom_gun_body';
+  gunBody.name = 'phantom_procedural_body';
+  gunBody.scale.setScalar(1.14);
   root.add(gunBody);
 
-  // Brushed gunmetal micro-texture
-  const brushCanvas = document.createElement('canvas');
-  brushCanvas.width = 256;
-  brushCanvas.height = 256;
-  const bCtx = brushCanvas.getContext('2d')!;
-  bCtx.fillStyle = '#3a414c';
-  bCtx.fillRect(0, 0, 256, 256);
-  for (let y = 0; y < 256; y++) {
-    const shade = 52 + ((Math.sin(y * 1.9) * 0.5 + 0.5) * 20) + ((y * 37) % 11);
-    bCtx.fillStyle = `rgb(${shade}, ${shade + 4}, ${shade + 10})`;
-    bCtx.fillRect(0, y, 256, 1);
-  }
-  const brushTex = new THREE.CanvasTexture(brushCanvas);
-  brushTex.wrapS = THREE.RepeatWrapping;
-  brushTex.wrapT = THREE.RepeatWrapping;
-  brushTex.colorSpace = THREE.SRGBColorSpace;
-  brushTex.anisotropy = maxAnisotropy;
-
-  const gunmetalMat = new THREE.MeshStandardMaterial({
-    color: 0xffffff,
-    map: brushTex,
-    metalness: 0.78,
-    roughness: 0.34,
-  });
-
-  const polymerMat = new THREE.MeshStandardMaterial({
-    color: 0x22262d,
-    metalness: 0.14,
-    roughness: 0.78,
-  });
-
-  const darkSteelMat = new THREE.MeshStandardMaterial({
-    color: 0x1c2026,
-    metalness: 0.85,
-    roughness: 0.28,
-  });
-
-  const amberTrimMat = new THREE.MeshStandardMaterial({
-    color: 0xe8962e,
-    emissive: 0x6b3a08,
-    emissiveIntensity: 0.35,
-    metalness: 0.45,
-    roughness: 0.35,
-  });
-
-  const skillStripMat = new THREE.MeshStandardMaterial({
-    color: 0x3f4c59,
-    emissive: 0x1b6d78,
-    emissiveIntensity: 0.25,
-    metalness: 0.3,
-    roughness: 0.28,
-  });
-
-  const opticGlassMat = new THREE.MeshStandardMaterial({
-    color: 0x8ad8e4,
-    transparent: true,
-    opacity: 0.28,
-    roughness: 0.08,
-    metalness: 0.15,
-    depthWrite: false,
-  });
-
-  const reticleMat = new THREE.MeshBasicMaterial({
-    color: 0x38e2d8,
-    transparent: true,
-    opacity: 0.9,
-    depthWrite: false,
-  });
-
   const geometries: THREE.BufferGeometry[] = [];
-  const track = <T extends THREE.BufferGeometry>(g: T): T => {
+  const materials: THREE.Material[] = [];
+
+  const trackGeo = <T extends THREE.BufferGeometry>(g: T): T => {
     geometries.push(g);
     return g;
   };
+  const trackMat = <T extends THREE.Material>(m: T): T => {
+    materials.push(m);
+    return m;
+  };
 
-  // 1. Upper receiver (beveled profile along -Z)
-  const upperReceiver = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.064, 0.072, 0.36)),
-    gunmetalMat,
+  const receiverMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: 0x262b36,
+      metalness: 0.65,
+      roughness: 0.32,
+    }),
   );
-  upperReceiver.position.set(0, 0.015, -0.05);
-  gunBody.add(upperReceiver);
 
-  // Top bevel rib
-  const topRib = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.044, 0.016, 0.37)),
-    darkSteelMat,
+  const trimMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: 0x3b4154,
+      metalness: 0.72,
+      roughness: 0.28,
+    }),
   );
-  topRib.position.set(0, 0.056, -0.055);
-  gunBody.add(topRib);
 
-  // Picatinny rail teeth
-  for (let i = 0; i < 10; i++) {
-    const tooth = new THREE.Mesh(
-      track(new THREE.BoxGeometry(0.036, 0.008, 0.016)),
-      darkSteelMat,
-    );
-    tooth.position.set(0, 0.066, 0.09 - i * 0.032);
-    gunBody.add(tooth);
-  }
-
-  // 2. Lower receiver
-  const lowerReceiver = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.054, 0.052, 0.24)),
-    polymerMat,
+  const accentMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: 0xe8962e,
+      emissive: 0x523008,
+      emissiveIntensity: 0.28,
+      metalness: 0.45,
+      roughness: 0.25,
+    }),
   );
-  lowerReceiver.position.set(0, -0.034, -0.02);
-  gunBody.add(lowerReceiver);
 
-  // 3. Handguard / perforated shroud
-  const shroud = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.06, 0.062, 0.23)),
-    gunmetalMat,
+  const reticleMat = trackMat(
+    new THREE.MeshBasicMaterial({
+      color: 0xe8962e,
+      transparent: true,
+      opacity: 0.92,
+    }),
   );
-  shroud.position.set(0, 0.01, -0.32);
+
+  // Upper receiver
+  const upper = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.068, 0.082, 0.46)), receiverMat);
+  upper.position.set(0, 0.02, -0.06);
+  gunBody.add(upper);
+
+  // Shroud & barrel
+  const shroud = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.056, 0.062, 0.22)), trimMat);
+  shroud.position.set(0, 0.015, -0.34);
   gunBody.add(shroud);
 
-  // Vent slots (dark recessed strips + accent bars)
-  for (let i = 0; i < 3; i++) {
-    const slotL = new THREE.Mesh(
-      track(new THREE.BoxGeometry(0.006, 0.014, 0.042)),
-      skillStripMat,
-    );
-    slotL.position.set(-0.031, 0.014, -0.25 - i * 0.058);
-    gunBody.add(slotL);
-
-    const slotR = slotL.clone();
-    slotR.position.x = 0.031;
-    gunBody.add(slotR);
-  }
-
-  // Side amber stripe on receiver
-  const stripeL = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.005, 0.009, 0.21)),
-    amberTrimMat,
-  );
-  stripeL.position.set(-0.033, 0.03, -0.04);
-  gunBody.add(stripeL);
-
-  const stripeR = stripeL.clone();
-  stripeR.position.x = 0.033;
-  gunBody.add(stripeR);
-
-  // 4. Suppressed barrel assembly
   const barrel = new THREE.Mesh(
-    track(new THREE.CylinderGeometry(0.018, 0.018, 0.24, 16)),
-    darkSteelMat,
+    trackGeo(new THREE.CylinderGeometry(0.013, 0.015, 0.14, 10)),
+    trimMat,
   );
   barrel.rotation.x = Math.PI / 2;
-  barrel.position.set(0, 0.012, -0.49);
+  barrel.position.set(0, 0.022, -0.47);
   gunBody.add(barrel);
 
-  const suppressorCollar = new THREE.Mesh(
-    track(new THREE.CylinderGeometry(0.023, 0.023, 0.035, 16)),
-    amberTrimMat,
-  );
-  suppressorCollar.rotation.x = Math.PI / 2;
-  suppressorCollar.position.set(0, 0.012, -0.425);
-  gunBody.add(suppressorCollar);
+  // Side accent rails
+  const railLeft = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.008, 0.016, 0.38)), accentMat);
+  railLeft.position.set(-0.036, 0.036, -0.14);
+  gunBody.add(railLeft);
 
-  const muzzleTip = new THREE.Mesh(
-    track(new THREE.CylinderGeometry(0.019, 0.021, 0.032, 16)),
-    gunmetalMat,
-  );
-  muzzleTip.rotation.x = Math.PI / 2;
-  muzzleTip.position.set(0, 0.012, -0.605);
-  gunBody.add(muzzleTip);
+  const railRight = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.008, 0.016, 0.38)), accentMat);
+  railRight.position.set(0.036, 0.036, -0.14);
+  gunBody.add(railRight);
 
-  // 5. Pistol grip
-  const grip = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.038, 0.135, 0.056)),
-    polymerMat,
-  );
-  grip.position.set(0, -0.1, 0.068);
-  grip.rotation.x = -0.32;
-  gunBody.add(grip);
-
-  // Trigger guard
-  const triggerGuard = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.018, 0.01, 0.072)),
-    darkSteelMat,
-  );
-  triggerGuard.position.set(0, -0.072, 0.008);
-  gunBody.add(triggerGuard);
-
-  // 6. Tactical angled foregrip
-  const foregrip = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.034, 0.068, 0.044)),
-    polymerMat,
-  );
-  foregrip.position.set(0, -0.048, -0.31);
-  foregrip.rotation.x = 0.42;
-  gunBody.add(foregrip);
-
-  // 7. Telescoping stock
-  const stockTube = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.032, 0.034, 0.17)),
-    darkSteelMat,
-  );
-  stockTube.position.set(0, 0.008, 0.19);
-  gunBody.add(stockTube);
-
-  const buttPlate = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.044, 0.115, 0.026)),
-    polymerMat,
-  );
-  buttPlate.position.set(0, -0.02, 0.275);
-  gunBody.add(buttPlate);
-
-  // 8. Charging handle (animated backward on fire)
-  const chargingHandle = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.048, 0.018, 0.046)),
-    amberTrimMat,
-  );
-  chargingHandle.position.set(-0.028, 0.042, -0.12);
-  gunBody.add(chargingHandle);
-
-  // 9. Holographic sight frame + lens + glowing reticle dot
-  const opticBase = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.046, 0.018, 0.088)),
-    darkSteelMat,
-  );
-  opticBase.position.set(0, 0.074, 0.01);
+  // Optic housing & reticle dot
+  const opticBase = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.044, 0.024, 0.08)), trimMat);
+  opticBase.position.set(0, 0.072, -0.05);
   gunBody.add(opticBase);
 
-  const opticHoodL = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.007, 0.046, 0.078)),
-    gunmetalMat,
-  );
-  opticHoodL.position.set(-0.021, 0.102, 0.01);
-  gunBody.add(opticHoodL);
+  const opticDot = new THREE.Mesh(trackGeo(new THREE.CircleGeometry(0.006, 12)), reticleMat);
+  opticDot.position.set(0, 0.095, -0.05);
+  gunBody.add(opticDot);
 
-  const opticHoodR = opticHoodL.clone();
-  opticHoodR.position.x = 0.021;
-  gunBody.add(opticHoodR);
+  // Grip
+  const grip = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.042, 0.12, 0.052)), receiverMat);
+  grip.position.set(0, -0.068, 0.08);
+  grip.rotation.x = -0.28;
+  gunBody.add(grip);
 
-  const opticHoodTop = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.049, 0.007, 0.078)),
-    gunmetalMat,
-  );
-  opticHoodTop.position.set(0, 0.125, 0.01);
-  gunBody.add(opticHoodTop);
-
-  const opticLens = new THREE.Mesh(
-    track(new THREE.PlaneGeometry(0.036, 0.038)),
-    opticGlassMat,
-  );
-  opticLens.position.set(0, 0.102, -0.015);
-  gunBody.add(opticLens);
-
-  const reticleDot = new THREE.Mesh(
-    track(new THREE.RingGeometry(0.0018, 0.0044, 16)),
-    reticleMat,
-  );
-  reticleDot.position.set(0, 0.102, -0.014);
-  gunBody.add(reticleDot);
-
-  // 10. Extended curved magazine (detachable animated group)
+  // Animated magazine
   const magazine = new THREE.Group();
-  magazine.name = 'phantom_magazine';
-  magazine.position.set(0, -0.045, -0.105);
-
-  const magUpper = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.032, 0.12, 0.048)),
-    darkSteelMat,
-  );
-  magUpper.position.set(0, -0.055, 0);
-  magazine.add(magUpper);
-
-  const magLower = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.03, 0.11, 0.046)),
-    polymerMat,
-  );
-  magLower.position.set(0, -0.155, -0.018);
-  magLower.rotation.x = 0.24;
-  magazine.add(magLower);
-
-  const magBasePlate = new THREE.Mesh(
-    track(new THREE.BoxGeometry(0.034, 0.018, 0.052)),
-    amberTrimMat,
-  );
-  magBasePlate.position.set(0, -0.205, -0.032);
-  magBasePlate.rotation.x = 0.24;
-  magazine.add(magBasePlate);
-
+  magazine.position.set(0, -0.045, -0.16);
+  const magMesh = new THREE.Mesh(trackGeo(new THREE.BoxGeometry(0.036, 0.15, 0.048)), trimMat);
+  magMesh.position.set(0, -0.04, 0);
+  magMesh.rotation.x = 0.12;
+  magazine.add(magMesh);
   gunBody.add(magazine);
 
-  // 11. Muzzle anchor (world position for flash & tracers)
+  // Animated charging handle
+  const chargingHandle = new THREE.Mesh(
+    trackGeo(new THREE.BoxGeometry(0.092, 0.014, 0.022)),
+    accentMat,
+  );
+  chargingHandle.position.set(0, 0.05, -0.12);
+  gunBody.add(chargingHandle);
+
+  // Muzzle anchor point (-Z forward)
   const muzzlePoint = new THREE.Object3D();
-  muzzlePoint.position.set(0, 0.012, -0.635);
+  muzzlePoint.position.set(0, 0.022, -0.56);
   gunBody.add(muzzlePoint);
 
-  const dispose = () => {
-    geometries.forEach((g) => g.dispose());
-    brushTex.dispose();
-    gunmetalMat.dispose();
-    polymerMat.dispose();
-    darkSteelMat.dispose();
-    amberTrimMat.dispose();
-    skillStripMat.dispose();
-    opticGlassMat.dispose();
-    reticleMat.dispose();
+  let manualSkin: 'a' | 'b' = 'a';
+  const applySkin = (variant: 'a' | 'b') => {
+    if (variant === 'b') {
+      receiverMat.color.setHex(0x3a2029);
+      accentMat.color.setHex(0x6dff5c);
+    } else {
+      receiverMat.color.setHex(0x262b36);
+      accentMat.color.setHex(0xe8962e);
+    }
   };
 
   return {
@@ -338,9 +153,24 @@ export function buildProceduralPhantomViewModel(
     magazine,
     chargingHandle,
     muzzlePoint,
-    skillAccents: [skillStripMat, amberTrimMat],
+    skillAccents: [accentMat],
     reticleMat,
     source: 'procedural',
-    dispose,
+    setSkinVariant: (variant: 'a' | 'b') => {
+      manualSkin = variant;
+      applySkin(variant);
+    },
+    setSkillSkin: (active: boolean) => {
+      if (active) {
+        receiverMat.color.setHex(0x252840);
+        accentMat.color.setHex(0x62f2ff);
+      } else {
+        applySkin(manualSkin);
+      }
+    },
+    dispose: () => {
+      geometries.forEach((g) => g.dispose());
+      materials.forEach((m) => m.dispose());
+    },
   };
 }

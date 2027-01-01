@@ -17,14 +17,23 @@ import {
 } from '../game/weapons/phantomSmg2';
 import {getPhantomAssetManifest} from '../game/weapons/phantomAssetManifest';
 import {createInitialUnityParticleStatus} from '../game/weapons/unityParticlePlayer';
-import {FpsRangeEngine, HudSnapshot} from '../game/range/FpsRangeEngine';
+import {ArenaMode, FpsRangeEngine, HudSnapshot} from '../game/range/FpsRangeEngine';
+import {
+  BossOutcomeOverlay,
+  BossTopBar,
+  FloatingDamageLayer,
+  PlayerHudDock,
+  RogueliteCardDraftOverlay,
+} from './PlayerHud';
 
 interface FpsRangeViewProps {
   onBackToHome: () => void;
   initialShowTuning?: boolean;
+  arenaMode?: ArenaMode;
 }
 
 const INITIAL_HUD: HudSnapshot = {
+  arenaMode: 'boss',
   ammoInMag: PHANTOM_SMG2_VERIFIED.magazineSize,
   magazineSize: PHANTOM_SMG2_VERIFIED.magazineSize,
   reserveAmmo: PHANTOM_SMG2_VERIFIED.reserveAmmo,
@@ -35,6 +44,10 @@ const INITIAL_HUD: HudSnapshot = {
   skillActive: false,
   skillRemainingSec: 0,
   skillCooldownSec: 0,
+  skillOrbShots: 0,
+  skillOrbShotsRequired: DEFAULT_PHANTOM_PROTOTYPE_CONFIG.skillOrbShotsRequired,
+  skillShotsFired: 0,
+  skillAmmoLimit: DEFAULT_PHANTOM_PROTOTYPE_CONFIG.skillAmmoLimit,
   isAiming: false,
   spreadPx: 10,
   pointerLocked: false,
@@ -84,9 +97,16 @@ const INITIAL_HUD: HudSnapshot = {
   hasLeftMesh: false,
   playerX: 0,
   playerZ: 1.6,
+  bossHud: null,
+  rogueliteHud: null,
+  floatingDamages: [],
 };
 
-export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRangeViewProps) {
+export function FpsRangeView({
+  onBackToHome,
+  initialShowTuning = false,
+  arenaMode = 'boss',
+}: FpsRangeViewProps) {
   const mountRef = useRef<HTMLDivElement | null>(null);
   const engineRef = useRef<FpsRangeEngine | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -117,6 +137,7 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
         setHud(snap);
       },
       'playing',
+      arenaMode,
     );
     engineRef.current = engine;
 
@@ -124,7 +145,7 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
       engine.dispose();
       engineRef.current = null;
     };
-  }, []);
+  }, [arenaMode]);
 
   useEffect(() => {
     const engine = engineRef.current;
@@ -188,15 +209,37 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
   const spread = Math.max(4, Math.min(34, hud.spreadPx));
   const hitColor =
     hud.hitMarkerKind === 'kill'
-      ? '#f97316'
-      : hud.hitMarkerKind === 'head'
-        ? '#facc15'
-        : '#f1efe9';
+      ? '#ff4b5c'
+      : hud.hitMarkerKind === 'crit'
+        ? '#ffad28'
+        : hud.hitMarkerKind === 'head'
+          ? '#facc15'
+          : '#f1efe9';
+
+  const hurtAlpha = hud.bossHud
+    ? Math.min(0.45, hud.bossHud.player.hurtFlashSec * 1.4)
+    : 0;
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#111418]">
       {/* Isolated WebGL canvas mount */}
       <div ref={mountRef} className="absolute inset-0 w-full h-full" />
+
+      {/* Red hurt flash vignette */}
+      {hurtAlpha > 0.01 && (
+        <div
+          className="fixed inset-0 pointer-events-none z-10"
+          style={{
+            background: `radial-gradient(circle, transparent 42%, rgba(220,38,38,${hurtAlpha.toFixed(2)}) 100%)`,
+          }}
+          aria-hidden="true"
+        />
+      )}
+
+      {/* Projected 3D floating damage & critical numbers */}
+      {!paused && !tuningOpen && hud.arenaMode === 'boss' && (
+        <FloatingDamageLayer hud={hud} />
+      )}
 
       {/* Center Dynamic Reticle (pointer-events-none) */}
       {!paused && !tuningOpen && (
@@ -266,31 +309,50 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
       )}
 
       {/* Perimeter HUD Wrapper (no backdrop-filter over WebGL!) */}
-      <div className="fixed inset-0 pointer-events-none z-20 flex flex-col justify-between p-4 sm:p-5">
-        {/* Top Row: Compact Range Score (Left) + Utility Icon Controls (Right) */}
-        <div className="flex items-start justify-between gap-4">
-          <div
-            className="px-3.5 py-2 rounded border border-white/15 flex flex-col gap-0.5 min-w-[230px]"
-            style={{backgroundColor: 'rgba(17, 20, 24, 0.86)'}}
-          >
-            <div className="flex items-baseline gap-2.5">
-              <span
-                className="text-2xl font-bold tracking-tight text-[#f1efe9] tabular-nums leading-none"
-                style={{fontFamily: 'var(--font-display)'}}
-                data-testid="range-score"
-              >
-                {hud.stats.score}
-              </span>
-              <span className="text-xs text-[#d6d1c6]">
-                ĐIỂM · {hud.stats.targetsEliminated} hạ · {hud.accuracyPct}% trúng
-              </span>
+      <div className="fixed inset-0 pointer-events-none z-20 flex flex-col justify-between p-3 sm:p-4">
+        {/* Top Row: Compact Combat Stats (Left) + Boss HP Bar (Center) + Utility Controls (Right) */}
+        <div className="flex items-start justify-between gap-3">
+          {hud.arenaMode === 'boss' && hud.bossHud ? (
+            <div
+              className="hidden xl:flex px-3 py-2 rounded border border-white/15 flex-col gap-0.5 min-w-[215px]"
+              style={{backgroundColor: 'rgba(13, 19, 30, 0.88)'}}
+            >
+              <div className="flex items-baseline gap-2 text-xs text-[#d6d1c6] tabular-nums">
+                <strong className="text-base font-bold text-[#ffad28] font-mono">
+                  {hud.bossHud.stats.comboCount > 1 ? `×${hud.bossHud.stats.comboCount}` : '—'}
+                </strong>
+                <span>Combo · Trúng {hud.accuracyPct}%</span>
+              </div>
+              <div className="text-[11px] text-[#aeb6c2] truncate max-w-[240px]">
+                {hud.lastEventLabel}
+              </div>
             </div>
-            <div className="text-[11px] text-[#aeb6c2] truncate max-w-[340px]">
-              {hud.lastEventLabel}
+          ) : (
+            <div
+              className="px-3.5 py-2 rounded border border-white/15 flex flex-col gap-0.5 min-w-[220px]"
+              style={{backgroundColor: 'rgba(17, 20, 24, 0.86)'}}
+            >
+              <div className="flex items-baseline gap-2.5">
+                <span
+                  className="text-2xl font-bold tracking-tight text-[#f1efe9] tabular-nums leading-none"
+                  style={{fontFamily: 'var(--font-display)'}}
+                  data-testid="range-score"
+                >
+                  {hud.stats.score}
+                </span>
+                <span className="text-xs text-[#d6d1c6]">
+                  ĐIỂM · {hud.stats.targetsEliminated} hạ · {hud.accuracyPct}% trúng
+                </span>
+              </div>
+              <div className="text-[11px] text-[#aeb6c2] truncate max-w-[300px]">
+                {hud.lastEventLabel}
+              </div>
             </div>
-          </div>
+          )}
 
-          <div className="flex items-center gap-2 pointer-events-auto">
+          {hud.arenaMode === 'boss' && <BossTopBar hud={hud} />}
+
+          <div className="flex items-center gap-1.5 pointer-events-auto shrink-0">
             <button
               type="button"
               onClick={() => {
@@ -362,125 +424,37 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
           </div>
         </div>
 
-        {/* Bottom Row: Mode & Skill (Left) + Ammo (Right) — keeps center clear for gun & floor */}
-        <div className="flex items-end justify-between gap-4">
-          {/* Bottom-left: Weapon Identity, Fire Mode, Skill & Key hints */}
-          <div
-            className="px-3.5 py-2.5 rounded border border-white/15 flex flex-col gap-1.5 min-w-[235px]"
-            style={{backgroundColor: 'rgba(17, 20, 24, 0.86)'}}
-          >
-            <div className="flex items-baseline justify-between gap-4">
-              <span
-                className="text-sm font-semibold tracking-wide text-[#f1efe9]"
-                style={{fontFamily: 'var(--font-display)'}}
-              >
-                PHANTOM II
-              </span>
-              <span className="text-[11px] font-mono tabular-nums text-[#e8962e]">
-                {hud.effectiveIntervalMs} ms
-              </span>
-            </div>
-
-            <div className="flex items-center gap-3 text-xs text-[#d0d5dc]">
-              <span>
-                Chế độ:{' '}
-                <strong className="text-[#f1efe9] font-medium">
-                  {hud.fireMode === 'auto' ? 'Auto' : 'Burst 3'}
-                </strong>{' '}
-                [B]
-              </span>
-              <span aria-hidden="true">·</span>
-              <span
-                style={{
-                  color: hud.skillActive
-                    ? '#5ff6ff'
-                    : hud.skillCooldownSec > 0
-                      ? '#9aa3af'
-                      : '#e8962e',
-                }}
-              >
-                {hud.skillActive
-                  ? `Dual Wield ${hud.skillRemainingSec.toFixed(1)}s`
-                  : hud.skillCooldownSec > 0
-                    ? `Hồi ${hud.skillCooldownSec.toFixed(1)}s`
-                    : 'Skill [E] · Dual'}
-              </span>
-            </div>
-
-            <div className="flex items-center gap-3 text-[11px] text-[#d0d5dc]">
-              <span
-                style={{
-                  color: hud.vfxStatus.orbCooldownRemainingSec > 0 ? '#9aa3af' : '#5ff6ff',
-                }}
-              >
-                {hud.vfxStatus.orbCooldownRemainingSec > 0
-                  ? `Cầu điện hồi ${hud.vfxStatus.orbCooldownRemainingSec.toFixed(1)}s`
-                  : 'Cầu điện [V]'}
-              </span>
-              <span aria-hidden="true">·</span>
-              <span className={hud.dualWieldActive ? 'text-[#5ff6ff]' : 'text-[#aeb6c2]'}>
-                {hud.dualWieldActive
-                  ? `Đôi (Phải + Trái${hud.hasLeftMesh ? ' OBJ' : ''})`
-                  : 'Đơn (Súng phải)'}
-              </span>
-            </div>
-
-            <div className="text-[11px] text-[#9aa3af] truncate max-w-[270px]">
-              {hud.assetStatus === 'error'
-                ? 'Lỗi tải mesh · Dùng tạm SMG II'
-                : hud.assetStatus === 'loading'
-                  ? 'Đang tải mesh Phantom II...'
-                  : hud.assetSource === 'procedural'
-                    ? 'SMG II procedural (tạm)'
-                    : `${hud.assetPackInfo?.selectedObjName ?? 'Phantom II'} (OBJ thật)`}{' '}
-              · WASD · F/Trái bắn
-            </div>
-            {hud.assetError && (
-              <div className="text-[11px] text-red-300 truncate max-w-[280px]">
-                {hud.assetError}
-              </div>
-            )}
-          </div>
-
-          {/* Bottom-right: Ammo Readout */}
-          <div
-            className="px-4 py-2.5 rounded border border-white/15 flex flex-col items-end min-w-[164px]"
-            style={{backgroundColor: 'rgba(17, 20, 24, 0.86)'}}
-          >
-            <div className="flex items-baseline gap-2 leading-none">
-              <span
-                className="text-4xl font-bold tabular-nums"
-                style={{
-                  fontFamily: 'var(--font-display)',
-                  color: hud.ammoInMag === 0 ? '#ef4444' : hud.ammoInMag <= 10 ? '#f59e0b' : '#f1efe9',
-                }}
-                data-testid="ammo-in-mag"
-              >
-                {hud.ammoInMag}
-              </span>
-              <span className="text-sm font-mono text-[#9aa3af] tabular-nums" data-testid="ammo-reserve">
-                / {hud.reserveAmmo}
-              </span>
-            </div>
-
-            {hud.isReloading ? (
-              <div className="w-full mt-2 flex flex-col gap-1">
-                <div className="w-full h-1 bg-white/15 rounded-sm overflow-hidden">
-                  <div
-                    className="h-full bg-[#e8962e]"
-                    style={{width: `${Math.round(hud.reloadProgress * 100)}%`}}
-                  />
-                </div>
-                <span className="text-[11px] text-[#e8962e] text-right">Đang nạp đạn</span>
-              </div>
-            ) : (
-              <div className="mt-1.5 text-[11px] text-[#9aa3af] tabular-nums">
-                Băng {hud.magazineSize} · [R] nạp
-              </div>
-            )}
-          </div>
-        </div>
+        {/* Bottom Row: Redesigned Player HUD Dock inspired by reference */}
+        <PlayerHudDock
+          hud={hud}
+          onTriggerEmp={() => engineRef.current?.triggerEmpPulse()}
+          onTriggerCritBuff={() => engineRef.current?.triggerCritBuff()}
+          onTriggerMedkit={() => engineRef.current?.triggerMedkit()}
+          onTriggerShieldBoost={() => engineRef.current?.triggerShieldBoost()}
+          onTriggerSkillE={() => engineRef.current?.triggerSkill()}
+          onTriggerReload={() => engineRef.current?.triggerReload()}
+          onNextBoss={(advance) => engineRef.current?.spawnNextBoss(advance)}
+          onBackToHome={onBackToHome}
+        />
       </div>
+
+      {/* Roguelite Card Draft Modal (Stages 1..29 clear) */}
+      {!paused && !tuningOpen && hud.arenaMode === 'boss' && (
+        <RogueliteCardDraftOverlay
+          hud={hud}
+          onPickCard={(cardId) => engineRef.current?.pickUpgradeCard(cardId)}
+          onReroll={() => engineRef.current?.rerollDraftCards()}
+        />
+      )}
+
+      {/* Roguelite Victory (Stage 30) / Defeat Outcome Dialog */}
+      {!paused && !tuningOpen && hud.arenaMode === 'boss' && (
+        <BossOutcomeOverlay
+          hud={hud}
+          onNextBoss={(advance) => engineRef.current?.spawnNextBoss(advance)}
+          onBackToHome={onBackToHome}
+        />
+      )}
 
       {/* Prototype Tuning & Asset Pack Drawer */}
       {tuningOpen && (
@@ -620,6 +594,24 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
                 step={1000}
                 unit="ms"
                 onChange={(v) => updateConfigField('skillCooldownMs', v)}
+              />
+              <SliderField
+                label="Số phát kích cầu điện (Skill E)"
+                value={config.skillOrbShotsRequired}
+                min={4}
+                max={30}
+                step={1}
+                unit="phát"
+                onChange={(v) => updateConfigField('skillOrbShotsRequired', v)}
+              />
+              <SliderField
+                label="Giới hạn đạn Skill E"
+                value={config.skillAmmoLimit}
+                min={100}
+                max={2000}
+                step={50}
+                unit="viên"
+                onChange={(v) => updateConfigField('skillAmmoLimit', v)}
               />
             </section>
 
@@ -817,7 +809,7 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
                 <div>Bắn (P/T): {hud.vfxStatus.counters.muzzleTracers} / {hud.vfxStatus.counters.leftMuzzleTracers}</div>
                 <div>Hit burst: {hud.vfxStatus.counters.hitBursts}</div>
                 <div>
-                  Cầu điện [V]: {hud.vfxStatus.counters.electricOrbsLaunched}/
+                  Cầu điện E: {hud.vfxStatus.counters.electricOrbsLaunched}/
                   {hud.vfxStatus.counters.electricOrbsExploded} nổ
                 </div>
                 <div>Skill [E]: {hud.vfxStatus.counters.skillBursts}</div>
@@ -883,11 +875,11 @@ export function FpsRangeView({onBackToHome, initialShowTuning = false}: FpsRange
                 type="button"
                 onClick={() => {
                   setTuningOpen(false);
-                  window.setTimeout(() => engineRef.current?.triggerSecondaryOrb(), 120);
+                  window.setTimeout(() => engineRef.current?.triggerSecondaryOrb(true, false), 120);
                 }}
                 className="w-full py-1.5 px-3 rounded border border-[#5ff6ff]/40 text-[#5ff6ff] hover:bg-[#5ff6ff]/10 text-[11px] font-medium cursor-pointer"
               >
-                Thử phóng cầu điện (PHANTOM_SMG_ELECTRIC_BALL)
+                Thử nổ cầu điện tại tâm ngắm (Skill E)
               </button>
 
               {hud.vfxStatus.warnings.length > 0 && (

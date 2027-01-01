@@ -74,6 +74,14 @@ export interface PhantomPrototypeConfig {
   skillRecoilMultiplier: number;
   /** Hệ số sát thương khi skill kích hoạt (TẠM ĐẶT). */
   skillDamageMultiplier: number;
+  /** Số phát bắn trong Skill E để kích nổ cầu điện khi chạm vật thể (TẠM ĐẶT). */
+  skillOrbShotsRequired: number;
+  /** Giới hạn số viên bắn miễn phí khi bật Skill E (không tốn đạn băng). */
+  skillAmmoLimit: number;
+  /** Cộng thêm sức chứa băng đạn từ thẻ Roguelite (tùy chọn). */
+  bonusMagSize?: number;
+  /** Hệ số nhịp bắn từ thẻ Roguelite (<1 bắn nhanh hơn, tùy chọn). */
+  bonusFireRateMult?: number;
 }
 
 export const DEFAULT_PHANTOM_PROTOTYPE_CONFIG: PhantomPrototypeConfig = {
@@ -91,6 +99,8 @@ export const DEFAULT_PHANTOM_PROTOTYPE_CONFIG: PhantomPrototypeConfig = {
   skillFireRateMultiplier: 0.8,
   skillRecoilMultiplier: 0.55,
   skillDamageMultiplier: 1.2,
+  skillOrbShotsRequired: 12,
+  skillAmmoLimit: 1000,
 };
 
 export interface PhantomWeaponState {
@@ -106,6 +116,7 @@ export interface PhantomWeaponState {
   skillActive: boolean;
   skillRemainingMs: number;
   skillCooldownRemainingMs: number;
+  skillShotsFired: number;
   dryFireCooldownMs: number;
   shotsFiredTotal: number;
   reloadsCompleted: number;
@@ -125,6 +136,7 @@ export function createPhantomWeaponState(): PhantomWeaponState {
     skillActive: false,
     skillRemainingMs: 0,
     skillCooldownRemainingMs: 0,
+    skillShotsFired: 0,
     dryFireCooldownMs: 0,
     shotsFiredTotal: 0,
     reloadsCompleted: 0,
@@ -135,9 +147,10 @@ export function getEffectiveFireIntervalMs(
   state: PhantomWeaponState,
   config: PhantomPrototypeConfig,
 ): number {
-  const base = PHANTOM_SMG2_VERIFIED.fireIntervalMs;
-  if (!state.skillActive) return base;
-  return Math.max(35, Math.round(base * config.skillFireRateMultiplier));
+  const cardScale = config.bonusFireRateMult ?? 1;
+  const base = PHANTOM_SMG2_VERIFIED.fireIntervalMs * cardScale;
+  if (!state.skillActive) return Math.max(32, Math.round(base));
+  return Math.max(28, Math.round(base * config.skillFireRateMultiplier));
 }
 
 export function computeWeaponSpreadRad(
@@ -160,9 +173,17 @@ export function computeShotDamage(
   return Math.round(isHeadshot ? base * config.headshotMultiplier : base);
 }
 
-export function canStartReload(state: PhantomWeaponState): boolean {
+export function getEffectiveMagazineSize(config?: PhantomPrototypeConfig): number {
+  return PHANTOM_SMG2_VERIFIED.magazineSize + Math.max(0, Math.round(config?.bonusMagSize ?? 0));
+}
+
+export function canStartReload(
+  state: PhantomWeaponState,
+  config?: PhantomPrototypeConfig,
+): boolean {
+  if (state.skillActive) return false;
   if (state.isReloading) return false;
-  if (state.ammoInMag >= PHANTOM_SMG2_VERIFIED.magazineSize) return false;
+  if (state.ammoInMag >= getEffectiveMagazineSize(config)) return false;
   if (state.reserveAmmo <= 0) return false;
   return true;
 }
@@ -172,7 +193,7 @@ export function startReload(
   config: PhantomPrototypeConfig,
   timestampMs = 0,
 ): PhantomWeaponEvent | null {
-  if (!canStartReload(state)) return null;
+  if (!canStartReload(state, config)) return null;
   state.isReloading = true;
   state.reloadRemainingMs = Math.max(200, config.reloadDurationMs);
   state.burstRemainingShots = 0;
@@ -207,9 +228,10 @@ export function cancelReload(
 export function completeReload(
   state: PhantomWeaponState,
   timestampMs = 0,
+  config?: PhantomPrototypeConfig,
 ): PhantomWeaponEvent | null {
   if (!state.isReloading) return null;
-  const needed = PHANTOM_SMG2_VERIFIED.magazineSize - state.ammoInMag;
+  const needed = getEffectiveMagazineSize(config) - state.ammoInMag;
   const loaded = Math.min(needed, state.reserveAmmo);
   state.ammoInMag += loaded;
   state.reserveAmmo -= loaded;
@@ -250,6 +272,11 @@ export function activateSkill(
 ): PhantomWeaponEvent | null {
   if (state.skillActive || state.skillCooldownRemainingMs > 0) return null;
   state.skillActive = true;
+  state.skillShotsFired = 0;
+  state.isReloading = false;
+  state.reloadRemainingMs = 0;
+  state.burstRemainingShots = 0;
+  state.burstDelayMs = 0;
   state.skillRemainingMs = Math.max(500, config.skillDurationMs);
   state.skillCooldownRemainingMs = Math.max(
     state.skillRemainingMs,
@@ -301,7 +328,23 @@ export function fireSingleRound(
   if (state.isReloading) return null;
   if (state.fireCooldownMs > 0) return null;
 
-  if (state.ammoInMag <= 0) {
+  if (state.skillActive) {
+    const limit = Math.max(1, Math.round(config.skillAmmoLimit));
+    if (state.skillShotsFired >= limit) {
+      if (state.dryFireCooldownMs <= 0) {
+        state.dryFireCooldownMs = 260;
+        return {
+          type: 'dry_fire',
+          timestampMs,
+          mode: state.fireMode,
+          ammoInMag: state.ammoInMag,
+          reserveAmmo: state.reserveAmmo,
+          skillActive: true,
+        };
+      }
+      return null;
+    }
+  } else if (state.ammoInMag <= 0) {
     if (state.dryFireCooldownMs <= 0) {
       state.dryFireCooldownMs = 260;
       return {
@@ -310,7 +353,7 @@ export function fireSingleRound(
         mode: state.fireMode,
         ammoInMag: state.ammoInMag,
         reserveAmmo: state.reserveAmmo,
-        skillActive: state.skillActive,
+        skillActive: false,
       };
     }
     return null;
@@ -320,7 +363,11 @@ export function fireSingleRound(
   const recoilScale = state.skillActive ? config.skillRecoilMultiplier : 1;
   const intervalMs = getEffectiveFireIntervalMs(state, config);
 
-  state.ammoInMag -= 1;
+  if (state.skillActive) {
+    state.skillShotsFired += 1;
+  } else {
+    state.ammoInMag -= 1;
+  }
   state.fireCooldownMs = intervalMs;
   state.shotsFiredTotal += 1;
   state.recoilHeat = Math.min(
@@ -371,6 +418,7 @@ export function updatePhantomWeapon(
     state.skillRemainingMs = Math.max(0, state.skillRemainingMs - step);
     if (state.skillRemainingMs <= 0) {
       state.skillActive = false;
+      state.skillShotsFired = 0;
       events.push({
         type: 'skill_end',
         timestampMs,
@@ -386,7 +434,7 @@ export function updatePhantomWeapon(
   if (state.isReloading) {
     state.reloadRemainingMs = Math.max(0, state.reloadRemainingMs - step);
     if (state.reloadRemainingMs <= 0) {
-      const ev = completeReload(state, timestampMs);
+      const ev = completeReload(state, timestampMs, config);
       if (ev) events.push(ev);
     }
     return events;
@@ -401,8 +449,11 @@ export function updatePhantomWeapon(
   } else {
     // Chế độ loạt 3 viên (burst3 prototype)
     if (triggerJustPressed && state.burstRemainingShots === 0 && state.fireCooldownMs <= 0) {
-      if (state.ammoInMag > 0) {
-        state.burstRemainingShots = Math.min(3, state.ammoInMag);
+      const availableRounds = state.skillActive
+        ? Math.max(0, Math.round(config.skillAmmoLimit) - state.skillShotsFired)
+        : state.ammoInMag;
+      if (availableRounds > 0) {
+        state.burstRemainingShots = Math.min(3, availableRounds);
         state.burstDelayMs = 0;
       } else {
         const dry = fireSingleRound(state, config, isAiming, timestampMs);
@@ -418,7 +469,10 @@ export function updatePhantomWeapon(
         if (ev) events.push(ev);
         state.burstRemainingShots -= 1;
         state.burstDelayMs = state.burstRemainingShots > 0 ? 0 : 180;
-        if (state.ammoInMag <= 0) {
+        const remainingRounds = state.skillActive
+          ? Math.max(0, Math.round(config.skillAmmoLimit) - state.skillShotsFired)
+          : state.ammoInMag;
+        if (remainingRounds <= 0) {
           state.burstRemainingShots = 0;
         }
       }

@@ -202,13 +202,13 @@ function normalizePhantomObjToViewModel(
   box.getCenter(center);
 
   const maxDim = Math.max(size.x, size.y, size.z, 0.001);
-  const targetLen = 0.86;
+  const targetLen = 0.98;
   const scale = targetLen / maxDim;
   pivotGroup.scale.setScalar(scale);
   pivotGroup.position.set(
     -center.x * scale,
     -center.y * scale,
-    -center.z * scale - 0.14,
+    -center.z * scale - 0.16,
   );
   gunBody.add(pivotGroup);
 

@@ -133,3 +133,57 @@ test('skill activation scales fire rate, damage, spread, and expires cleanly', (
   updatePhantomWeapon(state, cfg, 3200, false, false, false, 5400);
   assert.equal(activateSkill(state, cfg, 5400)?.type, 'skill_activate');
 });
+
+test('skill E consumes no magazine ammo and enforces 1000-round limit', () => {
+  const state = createPhantomWeaponState();
+  const cfg = {
+    ...DEFAULT_PHANTOM_PROTOTYPE_CONFIG,
+    skillDurationMs: 120000,
+    skillCooldownMs: 120000,
+    skillAmmoLimit: 1000,
+  };
+
+  // Start with empty magazine to confirm Skill E still fires freely
+  state.ammoInMag = 0;
+  state.reserveAmmo = 123;
+
+  const act = activateSkill(state, cfg, 0);
+  assert.equal(act?.type, 'skill_activate');
+  assert.equal(startReload(state, cfg, 10), null);
+
+  let shots = 0;
+  let sawDryFire = false;
+  for (let i = 1; i <= 1005; i++) {
+    const evs = updatePhantomWeapon(state, cfg, 100, true, i === 1, false, i * 100);
+    for (const e of evs) {
+      if (e.type === 'shot') shots += 1;
+      if (e.type === 'dry_fire') sawDryFire = true;
+    }
+  }
+
+  assert.equal(shots, 1000);
+  assert.equal(state.skillShotsFired, 1000);
+  assert.equal(sawDryFire, true);
+  assert.equal(state.ammoInMag, 0);
+  assert.equal(state.reserveAmmo, 123);
+
+  // Verify burst3 during Skill E also fires without consuming magazine ammo
+  state.ammoInMag = 15;
+  state.skillShotsFired = 0;
+  state.fireCooldownMs = 0;
+  toggleFireMode(state, 200000);
+  let burstShots = 0;
+  burstShots += updatePhantomWeapon(state, cfg, 16, false, true, false, 200016).filter((e) => e.type === 'shot').length;
+  burstShots += updatePhantomWeapon(state, cfg, 100, false, false, false, 200116).filter((e) => e.type === 'shot').length;
+  burstShots += updatePhantomWeapon(state, cfg, 100, false, false, false, 200216).filter((e) => e.type === 'shot').length;
+  assert.equal(burstShots, 3);
+  assert.equal(state.ammoInMag, 15);
+  assert.equal(state.skillShotsFired, 3);
+
+  // Expiring Skill E resets skillShotsFired and preserves ammoInMag
+  const endEvs = updatePhantomWeapon(state, cfg, 120000, false, false, false, 320216);
+  assert.ok(endEvs.some((e) => e.type === 'skill_end'));
+  assert.equal(state.skillShotsFired, 0);
+  assert.equal(state.ammoInMag, 15);
+});
+
