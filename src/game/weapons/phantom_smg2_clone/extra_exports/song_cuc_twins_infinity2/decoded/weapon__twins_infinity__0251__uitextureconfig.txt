@@ -1,0 +1,15 @@
+<TextureAtlas>
+  <SubTexture name="activeBg" x="0" y="0" width="210" height="90" imagePath="activeBg.atf" imageWidth="256" imageHeight="128" md5="6f530187bb437895ea71e0e0f5079455"/>
+  <SubTexture name="normalProgress" x="0" y="0" width="132" height="7" imagePath="normalProgress.atf" imageWidth="256" imageHeight="8" md5="a0c977586f9b7cc82986c58fd06865c3"/>
+  <SubTexture name="progress" x="0" y="0" width="105" height="8" imagePath="progress.atf" imageWidth="128" imageHeight="8" md5="0a4ac99a2e477b990809883a8e1041bd"/>
+  <SubTexture name="progressBg" x="0" y="0" width="130" height="21" imagePath="progressBg.atf" imageWidth="256" imageHeight="32" md5="c82e24470062ad424775ea607dbfc6d1"/>
+  <SubTexture name="twins_infinity-2" x="0" y="0" width="175" height="55" imagePath="twins_infinity-2.atf" imageWidth="256" imageHeight="64" md5="59e4a6a221a3ec970a2446966a891660"/>
+  <SubTexture name="twins_infinity" x="0" y="0" width="95" height="63" imagePath="twins_infinity.atf" imageWidth="128" imageHeight="64" md5="fc7ccd53c2bbfb559e8acb46108f7899"/>
+  <SubTexture name="ui_jy_twins_infinity-A-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_twins_infinity-A-P.atf" imageWidth="128" imageHeight="32" md5="5a4da85d7494d31350fd5a6ae309dfd5"/>
+  <SubTexture name="ui_jy_twins_infinity-A" x="0" y="0" width="128" height="32" imagePath="ui_jy_twins_infinity-A.atf" imageWidth="128" imageHeight="32" md5="5a4da85d7494d31350fd5a6ae309dfd5"/>
+  <SubTexture name="ui_jy_twins_infinity-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_twins_infinity-P.atf" imageWidth="128" imageHeight="32" md5="3fd0b115f37766696b85ae57e28c516f"/>
+  <SubTexture name="ui_jy_twins_infinity-S-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_twins_infinity-S-P.atf" imageWidth="128" imageHeight="32" md5="d56ff9a1e0c7d9b174c1607c520eb878"/>
+  <SubTexture name="ui_jy_twins_infinity-S" x="0" y="0" width="128" height="32" imagePath="ui_jy_twins_infinity-S.atf" imageWidth="128" imageHeight="32" md5="d56ff9a1e0c7d9b174c1607c520eb878"/>
+  <SubTexture name="ui_jy_twins_infinity" x="0" y="0" width="128" height="32" imagePath="ui_jy_twins_infinity.atf" imageWidth="128" imageHeight="32" md5="3fd0b115f37766696b85ae57e28c516f"/>
+  <SubTexture name="unactiveBg" x="0" y="0" width="210" height="90" imagePath="unactiveBg.atf" imageWidth="256" imageHeight="128" md5="8bacaebd45f4c2029178bb52c7a26dee"/>
+</TextureAtlas>

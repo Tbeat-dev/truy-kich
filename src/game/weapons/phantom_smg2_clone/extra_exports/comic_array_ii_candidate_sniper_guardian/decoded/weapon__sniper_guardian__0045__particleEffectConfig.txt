@@ -1,0 +1,5 @@
+<particleEffectConfig>
+    <!--event��Ч-->
+	<playerStatusEffect playerStatus="10052" effectName="ak47_legend_11470_liuxue" />
+	
+</particleEffectConfig>

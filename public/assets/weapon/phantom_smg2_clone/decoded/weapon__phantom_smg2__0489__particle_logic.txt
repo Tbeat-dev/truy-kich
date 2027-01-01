@@ -1,0 +1,497 @@
+<paritcleLogic>
+  <logic>
+    <ParticleTitleNode key="-2072022139" Name="weapon_left_particle_effect" IsJoin="true" pos="464,168,-323,-8">
+      <TitlePort conditionNodeKey="-1573477499|1990738821|-15912059|1128246149" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="-1573477499" pos="493,388,113,24" type="View">
+      <TypePort conditionNodeKey="-2022562939" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="1990738821" pos="422,332,-258,-43" type="Third">
+      <TypePort conditionNodeKey="-2022562939" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-15912059" pos="747,336,-264,-23" type="Scene">
+      <TypePort conditionNodeKey="-878404731" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="1128246149" pos="943,334,-362,-25" type="Lobby">
+      <TypePort conditionNodeKey="-804318331" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="-2022562939" satisfy="True" pos="207,567,-358,83" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="2077738373" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="2858117" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-878404731" satisfy="True" pos="650,540,-295,3" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="2077738373" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-804318331" satisfy="True" pos="1426,581,66,15" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="2858117" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleValueNode key="2858117" pos="713,634,-273,-146" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="2077738373" pos="294,701,-208,-77" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="1676468698" Name="weapon_left_particle_fire_effect" IsJoin="true" pos="464,168,-246,27">
+      <TitlePort conditionNodeKey="-1631981350|-487823142|656335066|1800493274" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="-1631981350" pos="493,388,190,59" type="View">
+      <TypePort conditionNodeKey="-1350315814" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-487823142" pos="422,332,-181,-8" type="Third">
+      <TypePort conditionNodeKey="-1350315814" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="656335066" pos="747,336,-187,12" type="Scene">
+      <TypePort conditionNodeKey="-206157606" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="1800493274" pos="943,334,-285,10" type="Lobby">
+      <TypePort conditionNodeKey="-206157606" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="-1350315814" satisfy="True" pos="207,567,-245,72" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="2131767002" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="-1727579942" />
+        </No>
+      </ConditionPort>
+      <Condition type="Judge" method="IsRightFiring" para="" />
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-206157606" satisfy="True" pos="650,540,-306,40" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="-1727579942" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleValueNode key="-1727579942" pos="713,634,-224,-53" expand="True" bindingType="SetFire">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="2131767002" pos="294,701,-83,-58" expand="True" bindingType="SetFire">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="1514750503" Name="weapon_particle_effect" IsJoin="true" pos="464,168,-270,25">
+      <TitlePort conditionNodeKey="-1649315801|-505157593|639000615|1783158823" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="-1649315801" pos="493,388,166,57" type="View">
+      <TypePort conditionNodeKey="-1085984729" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-505157593" pos="422,332,-205,-10" type="Third">
+      <TypePort conditionNodeKey="-223492057" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="639000615" pos="747,336,-211,10" type="Scene">
+      <TypePort conditionNodeKey="-1085984729" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="1783158823" pos="943,334,-309,8" type="Lobby">
+      <TypePort conditionNodeKey="2064824359" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="-223492057" satisfy="True" pos="207,567,-318,86" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="1369543719" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="-705336537" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="2064824359" satisfy="True" pos="650,540,-350,40" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="-705336537" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-1085984729" satisfy="True" pos="325,528,193,7" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="1369543719" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleValueNode key="-705336537" pos="713,634,-253,-142" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="1369543719" pos="294,701,-149,-71" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="-1214095799" Name="weapon_particle_effect1" IsJoin="true" pos="464,168,-323,-8">
+      <TitlePort conditionNodeKey="769978953|1914137161|-1236671927|-92513719" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="769978953" pos="493,388,113,24" type="View">
+      <TypePort conditionNodeKey="-2099164599" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="1914137161" pos="422,332,-258,-43" type="Third">
+      <TypePort conditionNodeKey="-2099164599" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-1236671927" pos="747,336,-264,-23" type="Scene">
+      <TypePort conditionNodeKey="-955006391" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-92513719" pos="943,334,-362,-25" type="Lobby">
+      <TypePort conditionNodeKey="-955006391" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="-2099164599" satisfy="True" pos="207,567,-358,83" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="-1504509367" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="715577673" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)==d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-955006391" satisfy="True" pos="650,540,-383,5" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="-1504509367" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleValueNode key="715577673" pos="713,634,-273,-146" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-1504509367" pos="294,701,-208,-77" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="560814461" Name="weapon_particle_fire_effect" IsJoin="true" pos="464,168,-246,27">
+      <TitlePort conditionNodeKey="1298395773|-1852413315|-708255107|435903101" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="1298395773" pos="493,388,190,59" type="View">
+      <TypePort conditionNodeKey="-2091910531" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-1852413315" pos="422,332,-181,-8" type="Third">
+      <TypePort conditionNodeKey="629758589" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-708255107" pos="747,336,-187,12" type="Scene">
+      <TypePort conditionNodeKey="-947752323" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="435903101" pos="943,334,-285,10" type="Lobby">
+      <TypePort conditionNodeKey="-947752323" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="-2091910531" satisfy="True" pos="207,567,-125,-94" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="-497618307" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="1722468733" />
+        </No>
+      </ConditionPort>
+      <Condition type="Judge" method="IsRightFiring" para="" />
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-947752323" satisfy="True" pos="650,540,-306,40" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="1722468733" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="629758589" satisfy="True" pos="646,497,37,34" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleCondition" key="-2091910531" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="1722468733" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleValueNode key="1722468733" pos="713,634,-317,-213" expand="True" bindingType="SetFire">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-497618307" pos="294,701,108,-178" expand="True" bindingType="SetFire">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="-1407078090" Name="weapon_particle_fire_effect1" IsJoin="true" pos="464,168,-246,27">
+      <TitlePort conditionNodeKey="-426589386|196406070|759737142|1903895350" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="-426589386" pos="493,388,190,59" type="View">
+      <TypePort conditionNodeKey="-1246913738" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="196406070" pos="422,332,-181,-8" type="Third">
+      <TypePort conditionNodeKey="1041402678" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="759737142" pos="747,336,-187,12" type="Scene">
+      <TypePort conditionNodeKey="-102755530" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="1903895350" pos="943,334,-285,10" type="Lobby">
+      <TypePort conditionNodeKey="-102755530" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="-1246913738" satisfy="True" pos="207,567,-125,-94" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="-642824906" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="1577262134" />
+        </No>
+      </ConditionPort>
+      <Condition type="Judge" method="IsRightFiring" para="" />
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-102755530" satisfy="True" pos="650,540,-306,40" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="1577262134" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="1041402678" satisfy="True" pos="646,497,37,34" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleCondition" key="-1246913738" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="1577262134" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)==d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleValueNode key="1577262134" pos="713,634,-317,-213" expand="True" bindingType="SetFire">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-642824906" pos="294,701,108,-178" expand="True" bindingType="SetFire">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="-2029834442" Name="w_meiying_qiangshen_lv2_L" pos="464,168,-234,310">
+      <TitlePort conditionNodeKey="1358278966|-1792530122|-648371914|495786294" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="1358278966" pos="493,388,202,342" type="View">
+      <TypePort conditionNodeKey="1639944502" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-1792530122" pos="422,332,-180,292" type="Third">
+      <TypePort conditionNodeKey="-1510864586" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-648371914" pos="747,336,-175,295" type="Scene">
+      <TypePort conditionNodeKey="1639944502" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="495786294" pos="943,334,-273,293" type="Lobby">
+      <TypePort conditionNodeKey="-1510864586" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="1639944502" satisfy="True" pos="207,567,-259,348" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="45045814" />
+          <Connection type="ParticleValue" key="2119926070" />
+          <Connection type="ParticleValue" key="-501266378" />
+          <Connection type="ParticleValue" key="1389377846" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="-1510864586" satisfy="False" pos="650,540,-465,358" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="1573613878" />
+          <Connection type="ParticleValue" key="-646473162" />
+          <Connection type="ParticleValue" key="1428407094" />
+          <Connection type="ParticleValue" key="1389377846" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="1110339894" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="5" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleValueNode key="45045814" pos="678,639,547,318" expand="True" bindingType="SetScaleX">
+      <Value beforeDataProvider="GetConstData" beforeInput="1" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="2119926070" pos="548,672,431,215" expand="True" bindingType="SetScaleY">
+      <Value beforeDataProvider="GetConstData" beforeInput="1" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-501266378" pos="795,690,665,100" expand="True" bindingType="SetScaleZ">
+      <Value beforeDataProvider="GetConstData" beforeInput="1" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="1573613878" pos="1301,599,570,248" expand="True" bindingType="SetScaleX">
+      <Value beforeDataProvider="GetConstData" beforeInput="0.75" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-646473162" pos="1370,722,607,203" expand="True" bindingType="SetScaleY">
+      <Value beforeDataProvider="GetConstData" beforeInput="0.75" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="1428407094" pos="1639,733,850,86" expand="True" bindingType="SetScaleZ">
+      <Value beforeDataProvider="GetConstData" beforeInput="0.75" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="1110339894" pos="1431,697,-75,116" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="1389377846" pos="1060,768,-87,89" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+  <logic>
+    <ParticleTitleNode key="30780988" Name="w_meiying_qiangshen_lv2_R" pos="464,168,-81,304">
+      <TitlePort conditionNodeKey="-1914118083|-769959875|-1632452547|-488294339" />
+    </ParticleTitleNode>
+    <ParticleTypeNode key="-1914118083" pos="493,388,355,336" type="View">
+      <TypePort conditionNodeKey="655863869" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-769959875" pos="422,332,-27,286" type="Third">
+      <TypePort conditionNodeKey="1800022077" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-1632452547" pos="747,336,-22,289" type="Scene">
+      <TypePort conditionNodeKey="655863869" />
+    </ParticleTypeNode>
+    <ParticleTypeNode key="-488294339" pos="943,334,-120,287" type="Lobby">
+      <TypePort conditionNodeKey="1800022077" />
+    </ParticleTypeNode>
+    <ParticleConditionNode key="655863869" satisfy="True" pos="207,567,-106,342" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="2105661245" />
+          <Connection type="ParticleValue" key="-114425795" />
+          <Connection type="ParticleValue" key="-2001320131" />
+          <Connection type="ParticleValue" key="2067120701" />
+        </Yes>
+        <No />
+      </ConditionPort>
+    </ParticleConditionNode>
+    <ParticleConditionNode key="1800022077" satisfy="False" pos="650,540,-308,355" expand="True">
+      <ConditionPort>
+        <Yes>
+          <Connection type="ParticleValue" key="73560125" />
+          <Connection type="ParticleValue" key="-2146526915" />
+          <Connection type="ParticleValue" key="-71646659" />
+          <Connection type="ParticleValue" key="2067120701" />
+        </Yes>
+        <No>
+          <Connection type="ParticleValue" key="-779314883" />
+        </No>
+      </ConditionPort>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)==d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="5" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+      <Condition type="SelfExpression">
+        <Expression Des="a&amp;(b&lt;&lt;c)&gt;d" DataProviderCount="4">
+          <Value DataProvider="EffectLevel" Input="" Sign="a" />
+          <Value DataProvider="GetConstData" Input="1" Sign="b" />
+          <Value DataProvider="GetConstData" Input="4" Sign="c" />
+          <Value DataProvider="GetConstData" Input="0" Sign="d" />
+        </Expression>
+      </Condition>
+    </ParticleConditionNode>
+    <ParticleValueNode key="2105661245" pos="678,639,700,312" expand="True" bindingType="SetScaleX">
+      <Value beforeDataProvider="GetConstData" beforeInput="1" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-114425795" pos="548,672,584,209" expand="True" bindingType="SetScaleY">
+      <Value beforeDataProvider="GetConstData" beforeInput="1" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-2001320131" pos="795,690,818,94" expand="True" bindingType="SetScaleZ">
+      <Value beforeDataProvider="GetConstData" beforeInput="1" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="73560125" pos="1301,599,723,242" expand="True" bindingType="SetScaleX">
+      <Value beforeDataProvider="GetConstData" beforeInput="0.75" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-2146526915" pos="1370,722,760,197" expand="True" bindingType="SetScaleY">
+      <Value beforeDataProvider="GetConstData" beforeInput="0.75" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-71646659" pos="1639,733,1003,80" expand="True" bindingType="SetScaleZ">
+      <Value beforeDataProvider="GetConstData" beforeInput="0.75" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="-779314883" pos="1424,608,0,0" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+    <ParticleValueNode key="2067120701" pos="1112,647,64,-23" expand="True" bindingType="SetVisiable">
+      <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+    </ParticleValueNode>
+  </logic>
+</paritcleLogic>

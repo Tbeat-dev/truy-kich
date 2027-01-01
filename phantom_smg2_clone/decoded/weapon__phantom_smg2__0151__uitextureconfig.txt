@@ -1,0 +1,15 @@
+<TextureAtlas>
+  <SubTexture name="activeBg" x="0" y="0" width="210" height="90" imagePath="activeBg.atf" imageWidth="256" imageHeight="128" md5="5e0a6da2d353871f75db54b68ab3b918"/>
+  <SubTexture name="normalProgress" x="0" y="0" width="125" height="7" imagePath="normalProgress.atf" imageWidth="128" imageHeight="8" md5="6bf7188d67e3b02bfd454e34fdbe9029"/>
+  <SubTexture name="phantom_smg2-2" x="0" y="0" width="175" height="55" imagePath="phantom_smg2-2.atf" imageWidth="256" imageHeight="64" md5="75aa503942bc2d63d5e9d07ec5b1ae71"/>
+  <SubTexture name="phantom_smg2" x="0" y="0" width="229" height="73" imagePath="phantom_smg2.atf" imageWidth="256" imageHeight="128" md5="13fef18bf5b2acd65ba85043fb77eddc"/>
+  <SubTexture name="ui_jy_phantom_smg2-A-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_phantom_smg2-A-P.atf" imageWidth="128" imageHeight="32" md5="1cee9d047b60ba6747bd783db8f5ea67"/>
+  <SubTexture name="ui_jy_phantom_smg2-A" x="0" y="0" width="128" height="32" imagePath="ui_jy_phantom_smg2-A.atf" imageWidth="128" imageHeight="32" md5="1cee9d047b60ba6747bd783db8f5ea67"/>
+  <SubTexture name="ui_jy_phantom_smg2-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_phantom_smg2-P.atf" imageWidth="128" imageHeight="32" md5="be43cd8a14c5851f576ef43e42393260"/>
+  <SubTexture name="ui_jy_phantom_smg2-S-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_phantom_smg2-S-P.atf" imageWidth="128" imageHeight="32" md5="be43cd8a14c5851f576ef43e42393260"/>
+  <SubTexture name="ui_jy_phantom_smg2-S" x="0" y="0" width="128" height="32" imagePath="ui_jy_phantom_smg2-S.atf" imageWidth="128" imageHeight="32" md5="be43cd8a14c5851f576ef43e42393260"/>
+  <SubTexture name="ui_jy_phantom_smg2" x="0" y="0" width="128" height="32" imagePath="ui_jy_phantom_smg2.atf" imageWidth="128" imageHeight="32" md5="be43cd8a14c5851f576ef43e42393260"/>
+  <SubTexture name="unactiveBg" x="0" y="0" width="210" height="90" imagePath="unactiveBg.atf" imageWidth="256" imageHeight="128" md5="f09c2cd698d575114be4ee0a15981ce5"/>
+  <SubTexture name="normalProgressBg" x="0" y="0" width="285" height="50" imagePath="normalProgressBg.atf" imageWidth="512" imageHeight="64" md5="e0d03cdb8bd5b27e75c91f96bd307958"/>
+  <SubTexture name="progress" x="0" y="0" width="227" height="8" imagePath="progress.atf" imageWidth="256" imageHeight="8" md5="4b40f7693e23a03120aee61fcec7faa8"/>
+</TextureAtlas>

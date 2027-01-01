@@ -1,0 +1,5774 @@
+[
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -9170764838802345425,
+    "type": "Sprite",
+    "name": "xnLightBg"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -9159381394207816521,
+    "type": "Transform",
+    "name": "object_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -9146234144844845905,
+    "type": "Texture2D",
+    "name": "normalProgress",
+    "export": "weapon__core_sniper2__0002__normalProgress.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -9133080289538264288,
+    "type": "Texture2D",
+    "name": "Mask_018a_tex_2",
+    "export": "weapon__core_sniper2__0003__Mask_018a_tex_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -9072431500240474300,
+    "type": "MonoBehaviour",
+    "name": "object_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -9069358941355387582,
+    "type": "Transform",
+    "name": "object_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8916511250774053344,
+    "type": "MonoBehaviour",
+    "name": "object_6"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8911127495357269034,
+    "type": "Transform",
+    "name": "object_7"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8897268883828976330,
+    "type": "Texture2D",
+    "name": "ui_jy_core_sniper2-A",
+    "export": "weapon__core_sniper2__0008__ui_jy_core_sniper2-A.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8892502027905362905,
+    "type": "Texture2D",
+    "name": "Mask_018a_tex_9",
+    "export": "weapon__core_sniper2__0009__Mask_018a_tex_9.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8887062780147047257,
+    "type": "Transform",
+    "name": "object_10"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8842946098441466371,
+    "type": "MonoBehaviour",
+    "name": "object_11"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8779402116207823070,
+    "type": "Transform",
+    "name": "object_12"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8718335556553865762,
+    "type": "Texture2D",
+    "name": "Mask_018c_tex_9",
+    "export": "weapon__core_sniper2__0013__Mask_018c_tex_9.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8609516652505535373,
+    "type": "MonoBehaviour",
+    "name": "object_14"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8582667570342616946,
+    "type": "Sprite",
+    "name": "normalProgress"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8561227026202735521,
+    "type": "GameObject",
+    "name": "Particles"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8540975072981407796,
+    "type": "Transform",
+    "name": "object_17"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8540783184671930886,
+    "type": "Texture2D",
+    "name": "ui_jy_core_sniper2-A-P",
+    "export": "weapon__core_sniper2__0018__ui_jy_core_sniper2-A-P.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8508635860120091785,
+    "type": "Transform",
+    "name": "object_19"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8483383902785993927,
+    "type": "Sprite",
+    "name": "xnDarkBg"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8452137562257716105,
+    "type": "Transform",
+    "name": "object_21"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8424704014547531483,
+    "type": "Texture2D",
+    "name": "ring_00262_1",
+    "export": "weapon__core_sniper2__0022__ring_00262_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8410455006732119879,
+    "type": "MonoScript",
+    "name": "SSJJParticleSystem"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8306240976096464118,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8244523174854001359,
+    "type": "Transform",
+    "name": "object_25"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8236999778384743550,
+    "type": "TextAsset",
+    "name": "uitextureconfig",
+    "export": "weapon__core_sniper2__0026__uitextureconfig.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8087912165292434960,
+    "type": "MonoScript",
+    "name": "GunFirePaticlePrefabInstance"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -8026460231370178568,
+    "type": "Texture2D",
+    "name": "lighting_002_00001_4_stretch",
+    "export": "weapon__core_sniper2__0028__lighting_002_00001_4_stretch.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7973581727583583381,
+    "type": "Transform",
+    "name": "object_29"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7967931469691730355,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7948385438338317141,
+    "type": "MonoBehaviour",
+    "name": "object_31"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7889315718886688094,
+    "type": "Sprite",
+    "name": "core_sniper2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7863925889454796587,
+    "type": "Sprite",
+    "name": "ui_jy_core_sniper2-A-P"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7737295029277152804,
+    "type": "Transform",
+    "name": "object_34"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7724600285676487723,
+    "type": "GameObject",
+    "name": "xingbao"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7706463343667066357,
+    "type": "Transform",
+    "name": "object_36"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7697224784798025432,
+    "type": "MonoBehaviour",
+    "name": "object_37"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7685252977259517348,
+    "type": "Animator",
+    "name": "object_38"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7648396209131701742,
+    "type": "MonoBehaviour",
+    "name": "object_39"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7616256512442838959,
+    "type": "MonoBehaviour",
+    "name": "object_40"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7459322074454013092,
+    "type": "GameObject",
+    "name": "event_100121"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7432339026397073342,
+    "type": "Transform",
+    "name": "object_42"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7405051190383603113,
+    "type": "GameObject",
+    "name": "Particles"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7390336855240033848,
+    "type": "Transform",
+    "name": "object_44"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7342473232204992799,
+    "type": "Transform",
+    "name": "object_45"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7334238961673937440,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7313627659153634196,
+    "type": "Transform",
+    "name": "object_47"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7283294364801957423,
+    "type": "GameObject",
+    "name": "qiangshentx_lv2_ef1"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7208938721118616061,
+    "type": "GameObject",
+    "name": "shuzi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7145345480515053988,
+    "type": "Texture2D",
+    "name": "glow_0021_128a_1",
+    "export": "weapon__core_sniper2__0050__glow_0021_128a_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7083608978622056084,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7079027593199189026,
+    "type": "GameObject",
+    "name": "ring_002"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -7059667592157225645,
+    "type": "MonoBehaviour",
+    "name": "object_53"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6968820292264980656,
+    "type": "GameObject",
+    "name": "smoke"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6891994634335309717,
+    "type": "GameObject",
+    "name": "chengai"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6848121270611605074,
+    "type": "MonoBehaviour",
+    "name": "object_56"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6814082089175463167,
+    "type": "Texture2D",
+    "name": "Glow_00316_8",
+    "export": "weapon__core_sniper2__0057__Glow_00316_8.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6806662843856405768,
+    "type": "GameObject",
+    "name": "smoke_duplicate_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6804400113827410263,
+    "type": "GameObject",
+    "name": "gun"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6763860114205516727,
+    "type": "MonoBehaviour",
+    "name": "object_60"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6746338009584355211,
+    "type": "GameObject",
+    "name": "ring_xi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6732945904431728597,
+    "type": "MonoBehaviour",
+    "name": "object_62"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6649146995517358461,
+    "type": "Texture2D",
+    "name": "Mask_017b_tex_8",
+    "export": "weapon__core_sniper2__0063__Mask_017b_tex_8.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6626557221379961044,
+    "type": "GameObject",
+    "name": "Camera01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6617022506497319690,
+    "type": "GameObject",
+    "name": "xiaoshi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6465917076583703970,
+    "type": "Texture2D",
+    "name": "lighting_002_00003_3_stretch",
+    "export": "weapon__core_sniper2__0066__lighting_002_00003_3_stretch.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6383662795805290581,
+    "type": "Sprite",
+    "name": "ui_jy_core_sniper2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6362552391319099998,
+    "type": "Transform",
+    "name": "object_68"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6338074576548431413,
+    "type": "TextAsset",
+    "name": "ui_logic",
+    "export": "weapon__core_sniper2__0069__ui_logic.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6332155557778399181,
+    "type": "Transform",
+    "name": "object_70"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6286461937792702133,
+    "type": "Texture2D",
+    "name": "xnLightBg",
+    "export": "weapon__core_sniper2__0071__xnLightBg.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6047891281973505126,
+    "type": "MonoBehaviour",
+    "name": "object_72"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6028031349688364553,
+    "type": "Transform",
+    "name": "object_73"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6004838032472605781,
+    "type": "MonoBehaviour",
+    "name": "object_74"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -6004206843395035545,
+    "type": "GameObject",
+    "name": "lizi04"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5971020809780490082,
+    "type": "GameObject",
+    "name": "Bip01_R_Forearm"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5927524656256831459,
+    "type": "GameObject",
+    "name": "glow"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5862456633533473678,
+    "type": "GameObject",
+    "name": "shuangdian"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5846187896422558559,
+    "type": "MonoBehaviour",
+    "name": "object_79"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5820653784049959867,
+    "type": "Transform",
+    "name": "object_80"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5756637462384430025,
+    "type": "MonoBehaviour",
+    "name": "object_81"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5584958191846835464,
+    "type": "MonoBehaviour",
+    "name": "object_82"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5577025784961420245,
+    "type": "Texture2D",
+    "name": "jpg_8_1",
+    "export": "weapon__core_sniper2__0083__jpg_8_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5530874658616201179,
+    "type": "Transform",
+    "name": "object_84"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5454686193347643510,
+    "type": "Transform",
+    "name": "object_85"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5312351694697713890,
+    "type": "MonoBehaviour",
+    "name": "object_86"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5287416980002720710,
+    "type": "MonoBehaviour",
+    "name": "object_87"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5116860925693710783,
+    "type": "Texture2D",
+    "name": "glow_0021_128a_2",
+    "export": "weapon__core_sniper2__0088__glow_0021_128a_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5101183717612211524,
+    "type": "GameObject",
+    "name": "Bone01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5091937772946512307,
+    "type": "Texture2D",
+    "name": "ring_00013_2",
+    "export": "weapon__core_sniper2__0090__ring_00013_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5046031174574641624,
+    "type": "MonoBehaviour",
+    "name": "object_91"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5038378358871082220,
+    "type": "MonoBehaviour",
+    "name": "object_92"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -5017137461637603083,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4967899606480903277,
+    "type": "Transform",
+    "name": "object_94"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4924622559250036681,
+    "type": "Texture2D",
+    "name": "light_00632_3",
+    "export": "weapon__core_sniper2__0095__light_00632_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4921907907402550229,
+    "type": "GameObject",
+    "name": "Plane01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4907089080774571828,
+    "type": "GameObject",
+    "name": "Dummy01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4846096212189835696,
+    "type": "Texture2D",
+    "name": "core_sniper2_cross",
+    "export": "weapon__core_sniper2__0098__core_sniper2_cross.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4797700482744483344,
+    "type": "GameObject",
+    "name": "chengai"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4611773667338827178,
+    "type": "TextAsset",
+    "name": "hand_man.anm",
+    "export": "weapon__core_sniper2__0100__hand_man.anm.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4598152811123908801,
+    "type": "GameObject",
+    "name": "shandian_zhongxin"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4585212717357886678,
+    "type": "Transform",
+    "name": "object_102"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4449136679111916342,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4403936505395829521,
+    "type": "Transform",
+    "name": "object_104"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4403678561909725828,
+    "type": "MonoBehaviour",
+    "name": "object_105"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4403070515728520926,
+    "type": "Sprite",
+    "name": "crossProgress1"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4387276891968429439,
+    "type": "Texture2D",
+    "name": "smoke_001a_10",
+    "export": "weapon__core_sniper2__0107__smoke_001a_10.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4370958412967604888,
+    "type": "Transform",
+    "name": "object_108"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4342579033988144401,
+    "type": "Transform",
+    "name": "object_109"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4341081055481394762,
+    "type": "Texture2D",
+    "name": "chibangxu_lv_1",
+    "export": "weapon__core_sniper2__0110__chibangxu_lv_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4309527644915954981,
+    "type": "MonoScript",
+    "name": "PaticlePrefabInstancecs"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4277860270118412070,
+    "type": "Texture2D",
+    "name": "ui_jy_core_sniper2-S",
+    "export": "weapon__core_sniper2__0112__ui_jy_core_sniper2-S.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4206377678081980442,
+    "type": "MonoBehaviour",
+    "name": "object_113"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4186965480636406740,
+    "type": "Texture2D",
+    "name": "glow_0020_64_6",
+    "export": "weapon__core_sniper2__0114__glow_0020_64_6.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4139674251187059732,
+    "type": "MonoBehaviour",
+    "name": "object_115"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4067580507088685455,
+    "type": "Transform",
+    "name": "object_116"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4056416592701988067,
+    "type": "Texture2D",
+    "name": "core_sniper2",
+    "export": "weapon__core_sniper2__0117__core_sniper2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -4035973022939953691,
+    "type": "GameObject",
+    "name": "PlayerMesh"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3892720399987414929,
+    "type": "Texture2D",
+    "name": "Line_001_11_270",
+    "export": "weapon__core_sniper2__0119__Line_001_11_270.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3864994644274591067,
+    "type": "MonoBehaviour",
+    "name": "object_120"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3852248903800700005,
+    "type": "GameObject",
+    "name": "qiu"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3840670479232992314,
+    "type": "Texture2D",
+    "name": "glow_0022_4",
+    "export": "weapon__core_sniper2__0122__glow_0022_4.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3794702293384218611,
+    "type": "MonoBehaviour",
+    "name": "object_123"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3652409294557921122,
+    "type": "Sprite",
+    "name": "ui_jy_core_sniper2-S"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3645556743065491385,
+    "type": "Transform",
+    "name": "object_125"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3530326304586548338,
+    "type": "MonoBehaviour",
+    "name": "object_126"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3504429074688051379,
+    "type": "Texture2D",
+    "name": "Glow_00316_8_270",
+    "export": "weapon__core_sniper2__0127__Glow_00316_8_270.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3489445224821032686,
+    "type": "GameObject",
+    "name": "ring_xi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3442854837514014012,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3429944585841864038,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3401635868578745755,
+    "type": "Transform",
+    "name": "object_131"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3399620335720256551,
+    "type": "MonoBehaviour",
+    "name": "object_132"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3341721122691968102,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3323580399326026037,
+    "type": "MonoBehaviour",
+    "name": "object_134"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3275454719606046968,
+    "type": "MonoBehaviour",
+    "name": "object_135"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3254468594929415177,
+    "type": "Transform",
+    "name": "object_136"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3244501504362838839,
+    "type": "GameObject",
+    "name": "zhai"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3231572379512293606,
+    "type": "GameObject",
+    "name": "Plane02"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3229946873886640926,
+    "type": "MonoBehaviour",
+    "name": "object_139"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3187673074995835687,
+    "type": "Transform",
+    "name": "object_140"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3179852612598774149,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3178207838781307240,
+    "type": "TextAsset",
+    "name": "particle_logic",
+    "export": "weapon__core_sniper2__0142__particle_logic.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3174661349691819080,
+    "type": "Texture2D",
+    "name": "fx_cloud_201_256_7",
+    "export": "weapon__core_sniper2__0143__fx_cloud_201_256_7.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3172849554359061206,
+    "type": "GameObject",
+    "name": "sanhuan"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3164407982694361832,
+    "type": "GameObject",
+    "name": "shandian_line"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3156575866845126325,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3126927942372734882,
+    "type": "GameObject",
+    "name": "Plane04"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3082023164408412010,
+    "type": "MonoBehaviour",
+    "name": "object_148"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3018654296803622570,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -3012549683020179941,
+    "type": "Texture2D",
+    "name": "lightning_strike_add_blue_2",
+    "export": "weapon__core_sniper2__0150__lightning_strike_add_blue_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2950716789398750140,
+    "type": "Transform",
+    "name": "object_151"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2885325097922416642,
+    "type": "Texture2D",
+    "name": "glow_0021_128_2",
+    "export": "weapon__core_sniper2__0152__glow_0021_128_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2857629835283013604,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2798809950133365617,
+    "type": "Transform",
+    "name": "object_154"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2786786510858505902,
+    "type": "Transform",
+    "name": "object_155"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2730635128954231911,
+    "type": "MonoBehaviour",
+    "name": "object_156"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2675405866805802225,
+    "type": "Transform",
+    "name": "object_157"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2611712773028777050,
+    "type": "Transform",
+    "name": "object_158"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2576297876493666687,
+    "type": "Transform",
+    "name": "object_159"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2550063008949643389,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2526966153221597737,
+    "type": "MonoBehaviour",
+    "name": "object_161"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2495608464804210421,
+    "type": "Transform",
+    "name": "object_162"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2359394697704227365,
+    "type": "Transform",
+    "name": "object_163"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2352015189318465310,
+    "type": "GameObject",
+    "name": "lizi04"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2321566232085748247,
+    "type": "Texture2D",
+    "name": "Ef_Ring_002_N_8",
+    "export": "weapon__core_sniper2__0165__Ef_Ring_002_N_8.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2312102635119129750,
+    "type": "Sprite",
+    "name": "crossProgress1Bg"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2223367129178001403,
+    "type": "MonoBehaviour",
+    "name": "object_167"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2219210808064975643,
+    "type": "Transform",
+    "name": "object_168"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2193881717146999489,
+    "type": "GameObject",
+    "name": "4"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2186947962278515851,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2168120063225961537,
+    "type": "GameObject",
+    "name": "qiangshentx_lv2_ef_putong"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2167079034138005166,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2142925632451201099,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2063013213937278334,
+    "type": "GameObject",
+    "name": "Camera03"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2059068134525541808,
+    "type": "Texture2D",
+    "name": "light_00689_3",
+    "export": "weapon__core_sniper2__0175__light_00689_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2044928568123056394,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -2031371432627582506,
+    "type": "MonoBehaviour",
+    "name": "object_177"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1973787186891111988,
+    "type": "GameObject",
+    "name": "gz"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1917078478640471777,
+    "type": "GameObject",
+    "name": "Plane02"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1767394404624900903,
+    "type": "Texture2D",
+    "name": "light_00632_3",
+    "export": "weapon__core_sniper2__0180__light_00632_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1744841522972914516,
+    "type": "Transform",
+    "name": "object_181"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1738710277023024917,
+    "type": "Transform",
+    "name": "object_182"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1731034747309332096,
+    "type": "Transform",
+    "name": "object_183"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1709080699995315475,
+    "type": "MonoBehaviour",
+    "name": "object_184"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1623979539445824531,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_185"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1622442808912616866,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1607241837515641758,
+    "type": "MonoBehaviour",
+    "name": "object_187"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1600338201328201518,
+    "type": "MonoBehaviour",
+    "name": "object_188"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1529827629609161025,
+    "type": "Transform",
+    "name": "object_189"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1479802549581027581,
+    "type": "MonoBehaviour",
+    "name": "object_190"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1453969896367605514,
+    "type": "Transform",
+    "name": "object_191"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1443210714858284259,
+    "type": "Transform",
+    "name": "object_192"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1437690564035344949,
+    "type": "Transform",
+    "name": "object_193"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1434891438678703513,
+    "type": "MonoBehaviour",
+    "name": "object_194"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1344803498158223897,
+    "type": "Texture2D",
+    "name": "concata_10",
+    "export": "weapon__core_sniper2__0195__concata_10.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1328112817790409966,
+    "type": "GameObject",
+    "name": "chengai"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1289530808204350616,
+    "type": "MonoBehaviour",
+    "name": "object_197"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1252197189053890262,
+    "type": "MonoBehaviour",
+    "name": "object_198"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1240823963046066210,
+    "type": "Texture2D",
+    "name": "05900_4",
+    "export": "weapon__core_sniper2__0199__05900_4.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1144986131908690492,
+    "type": "Texture2D",
+    "name": "Glow_095_1",
+    "export": "weapon__core_sniper2__0200__Glow_095_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1128454691626393245,
+    "type": "Texture2D",
+    "name": "Mask_006_tex128_10",
+    "export": "weapon__core_sniper2__0201__Mask_006_tex128_10.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1111814074700818103,
+    "type": "MonoBehaviour",
+    "name": "object_202"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1089695242520123730,
+    "type": "Transform",
+    "name": "object_203"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1080418979062072417,
+    "type": "Transform",
+    "name": "object_204"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1065383524190314854,
+    "type": "GameObject",
+    "name": "qiangkouhuohua_lv2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1025771094764490288,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_206"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -1017553738123685914,
+    "type": "GameObject",
+    "name": "qiu"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -902176078096176695,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_208"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -872457578062752013,
+    "type": "Transform",
+    "name": "object_209"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -814065361657911121,
+    "type": "GameObject",
+    "name": "yanwu01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -784041782085477463,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_211"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -645156749996556487,
+    "type": "Transform",
+    "name": "object_212"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -643043723661073120,
+    "type": "GameObject",
+    "name": "Bip01_Neck"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -638204577035432640,
+    "type": "MonoBehaviour",
+    "name": "object_214"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -545016691305493238,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -512269277216300462,
+    "type": "MonoBehaviour",
+    "name": "object_216"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -484389609982694332,
+    "type": "Transform",
+    "name": "object_217"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -472165208260639955,
+    "type": "MonoBehaviour",
+    "name": "object_218"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -453518958105623874,
+    "type": "Transform",
+    "name": "object_219"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -430820304573608670,
+    "type": "Texture2D",
+    "name": "ring_00262_4",
+    "export": "weapon__core_sniper2__0220__ring_00262_4.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -369442839004667188,
+    "type": "GameObject",
+    "name": "move_CORE_SNIPER_XING_YU"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -319209782832143113,
+    "type": "Transform",
+    "name": "object_222"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -260065676846522650,
+    "type": "Texture2D",
+    "name": "0_0001_5",
+    "export": "weapon__core_sniper2__0223__0_0001_5.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -175706642281588274,
+    "type": "Transform",
+    "name": "object_224"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -118872505261614921,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -67945179302217293,
+    "type": "Transform",
+    "name": "object_226"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": -40271006361179154,
+    "type": "MonoBehaviour",
+    "name": "object_227"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "weapon/core_sniper2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 48127693048364863,
+    "type": "Transform",
+    "name": "object_229"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 64813432963599252,
+    "type": "GameObject",
+    "name": "Plane04"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 85497630503885587,
+    "type": "GameObject",
+    "name": "ring_xi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 131169728354376854,
+    "type": "Transform",
+    "name": "object_232"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 201784007917571316,
+    "type": "Texture2D",
+    "name": "Line_001_11",
+    "export": "weapon__core_sniper2__0233__Line_001_11.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 206868954006526780,
+    "type": "Texture2D",
+    "name": "ui_jy_core_sniper2-P",
+    "export": "weapon__core_sniper2__0234__ui_jy_core_sniper2-P.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 239842634962471379,
+    "type": "Texture2D",
+    "name": "core_sniper2-2",
+    "export": "weapon__core_sniper2__0235__core_sniper2-2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 246415257905840686,
+    "type": "MonoBehaviour",
+    "name": "object_236"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 339505304642126102,
+    "type": "Sprite",
+    "name": "ui_jy_core_sniper2-A"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 340716461201771775,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 370393205755477097,
+    "type": "Transform",
+    "name": "object_239"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 381728256335522025,
+    "type": "TextAsset",
+    "name": "soundconfig",
+    "export": "weapon__core_sniper2__0240__soundconfig.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 617914785288242528,
+    "type": "MonoBehaviour",
+    "name": "object_241"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 628108461425285535,
+    "type": "Texture2D",
+    "name": "bow_7_3",
+    "export": "weapon__core_sniper2__0242__bow_7_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 705845451301385683,
+    "type": "Transform",
+    "name": "object_243"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 714068122446517746,
+    "type": "MonoBehaviour",
+    "name": "object_244"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 728858231318488803,
+    "type": "Transform",
+    "name": "object_245"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 881969179626365564,
+    "type": "Transform",
+    "name": "object_246"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 893032529179461023,
+    "type": "Texture2D",
+    "name": "concata_1",
+    "export": "weapon__core_sniper2__0247__concata_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 902147446304271904,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_248"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 910474404968368650,
+    "type": "MonoBehaviour",
+    "name": "object_249"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1022835370934061333,
+    "type": "MonoBehaviour",
+    "name": "object_250"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1073921833056619493,
+    "type": "Texture2D",
+    "name": "ring_00013_2",
+    "export": "weapon__core_sniper2__0251__ring_00013_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1153130126691047658,
+    "type": "Transform",
+    "name": "object_252"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1168116823336903829,
+    "type": "Transform",
+    "name": "object_253"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1209454877754242804,
+    "type": "MonoBehaviour",
+    "name": "object_254"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1274640944176772149,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1299964623862516844,
+    "type": "Transform",
+    "name": "object_256"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1337602782825182465,
+    "type": "Transform",
+    "name": "object_257"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1375518317152621694,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1517418059346517570,
+    "type": "GameObject",
+    "name": "glow"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1523725223800700594,
+    "type": "Texture2D",
+    "name": "crossProgress2",
+    "export": "weapon__core_sniper2__0260__crossProgress2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1535398594669160862,
+    "type": "Texture2D",
+    "name": "ui_jy_core_sniper2-S-P",
+    "export": "weapon__core_sniper2__0261__ui_jy_core_sniper2-S-P.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1570134830108821484,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1583016685653779447,
+    "type": "Transform",
+    "name": "object_263"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1592169498501309567,
+    "type": "GameObject",
+    "name": "line"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1649384785259757496,
+    "type": "Transform",
+    "name": "object_265"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1649565388234927185,
+    "type": "MonoBehaviour",
+    "name": "object_266"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1666825692464892013,
+    "type": "TextAsset",
+    "name": "ui_layout",
+    "export": "weapon__core_sniper2__0267__ui_layout.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1675810890780751743,
+    "type": "Transform",
+    "name": "object_268"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1700254643294897918,
+    "type": "GameObject",
+    "name": "shandian_zhongxin"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1703001741457046395,
+    "type": "GameObject",
+    "name": "qiangshentx_lv2_ef_gaoneng"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1708988721457649617,
+    "type": "Texture2D",
+    "name": "concata_1",
+    "export": "weapon__core_sniper2__0271__concata_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1709589843735874362,
+    "type": "Texture2D",
+    "name": "xnDarkBg",
+    "export": "weapon__core_sniper2__0272__xnDarkBg.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1713150396114141726,
+    "type": "MonoBehaviour",
+    "name": "object_273"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1803566866014149823,
+    "type": "Sprite",
+    "name": "crossProgress2Bg"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1846813103011751896,
+    "type": "Transform",
+    "name": "object_275"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1869365470868206779,
+    "type": "Transform",
+    "name": "object_276"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1888937595367952433,
+    "type": "GameObject",
+    "name": "lingyu_zi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1891012134653911146,
+    "type": "Animator",
+    "name": "object_278"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1901769599269427639,
+    "type": "GameObject",
+    "name": "Plane01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1961740802227427059,
+    "type": "MonoBehaviour",
+    "name": "object_280"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 1979962637472550255,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2010026031518801648,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_282"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2061802497154992082,
+    "type": "MonoBehaviour",
+    "name": "object_283"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2146410125514724094,
+    "type": "Texture2D",
+    "name": "glow_0020_64_5",
+    "export": "weapon__core_sniper2__0284__glow_0020_64_5.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2206473207883878756,
+    "type": "Texture2D",
+    "name": "EF_Glow_001_00_9",
+    "export": "weapon__core_sniper2__0285__EF_Glow_001_00_9.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2207034310806097510,
+    "type": "GameObject",
+    "name": "Camera02"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2250450167178264909,
+    "type": "Texture2D",
+    "name": "Lightningblue1x5_4",
+    "export": "weapon__core_sniper2__0287__Lightningblue1x5_4.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2305215223326835236,
+    "type": "GameObject",
+    "name": "w_bumiexinghe"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2323962650375115334,
+    "type": "Texture2D",
+    "name": "ui_jy_core_sniper2",
+    "export": "weapon__core_sniper2__0289__ui_jy_core_sniper2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2359401046267307634,
+    "type": "Transform",
+    "name": "object_290"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2361720368587805674,
+    "type": "Texture2D",
+    "name": "guanquan_0019_3",
+    "export": "weapon__core_sniper2__0291__guanquan_0019_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2377529805481333163,
+    "type": "Transform",
+    "name": "object_292"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2442846710975923125,
+    "type": "Transform",
+    "name": "object_293"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2442901102354337892,
+    "type": "Texture2D",
+    "name": "concata_2",
+    "export": "weapon__core_sniper2__0294__concata_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2469287901604106322,
+    "type": "MonoBehaviour",
+    "name": "object_295"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2471767209806696761,
+    "type": "Transform",
+    "name": "object_296"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2486863689274972046,
+    "type": "Transform",
+    "name": "object_297"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2524874907014543855,
+    "type": "GameObject",
+    "name": "S_ring_001"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2544785734378197342,
+    "type": "Transform",
+    "name": "object_299"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2596979833634188475,
+    "type": "Transform",
+    "name": "object_300"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2648924435429009269,
+    "type": "Texture2D",
+    "name": "noise_00123a_5",
+    "export": "weapon__core_sniper2__0301__noise_00123a_5.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2695720995187554473,
+    "type": "Texture2D",
+    "name": "Mask_014_tex_2",
+    "export": "weapon__core_sniper2__0302__Mask_014_tex_2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2741125714734560880,
+    "type": "Texture2D",
+    "name": "qiu_001_7",
+    "export": "weapon__core_sniper2__0303__qiu_001_7.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2758930547363655255,
+    "type": "Transform",
+    "name": "object_304"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2763968323814800879,
+    "type": "TextAsset",
+    "name": "effectConfig",
+    "export": "weapon__core_sniper2__0305__effectConfig.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2764342341303615631,
+    "type": "Texture2D",
+    "name": "Glow_00316_8_270",
+    "export": "weapon__core_sniper2__0306__Glow_00316_8_270.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2770751434296150731,
+    "type": "GameObject",
+    "name": "Plane03"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2771152466088039758,
+    "type": "Transform",
+    "name": "object_308"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2789476085288570355,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2840307728818006900,
+    "type": "Sprite",
+    "name": "core_sniper2_cross"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2858652359091446942,
+    "type": "Transform",
+    "name": "object_311"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2902165789691766605,
+    "type": "Transform",
+    "name": "object_312"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2931331038845336834,
+    "type": "TextAsset",
+    "name": "particleEffectConfig",
+    "export": "weapon__core_sniper2__0313__particleEffectConfig.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2977397498892467104,
+    "type": "Transform",
+    "name": "object_314"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 2997854468039922431,
+    "type": "Transform",
+    "name": "object_315"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3014349320575796096,
+    "type": "GameObject",
+    "name": "qiu"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3084691535315182990,
+    "type": "GameObject",
+    "name": "Bip01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3086099591863022870,
+    "type": "GameObject",
+    "name": "lingyu_lan"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3119471711916336664,
+    "type": "Transform",
+    "name": "object_319"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3135238720371950459,
+    "type": "Transform",
+    "name": "object_320"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3263631831282590357,
+    "type": "Transform",
+    "name": "object_321"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3271336049668884441,
+    "type": "GameObject",
+    "name": "Bip01_R_Clavicle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3278892922954506596,
+    "type": "TextAsset",
+    "name": "particle_relative",
+    "export": "weapon__core_sniper2__0323__particle_relative.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3450368459334917550,
+    "type": "Transform",
+    "name": "object_324"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3476620755892771817,
+    "type": "MonoBehaviour",
+    "name": "object_325"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3482908942995097147,
+    "type": "GameObject",
+    "name": "bing"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3595000574409502261,
+    "type": "Texture2D",
+    "name": "fx_cloud_201_256_8",
+    "export": "weapon__core_sniper2__0327__fx_cloud_201_256_8.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3623673818709487346,
+    "type": "MonoBehaviour",
+    "name": "object_328"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3629771636437888452,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3646613532176121260,
+    "type": "Transform",
+    "name": "object_330"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3666475454922616252,
+    "type": "Transform",
+    "name": "object_331"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3789722200210697476,
+    "type": "Transform",
+    "name": "object_332"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3829206030961916936,
+    "type": "Texture2D",
+    "name": "crossProgress1",
+    "export": "weapon__core_sniper2__0333__crossProgress1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3867970008783747894,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_334"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3926633446424424106,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3957048034154106428,
+    "type": "GameObject",
+    "name": "Plane03"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3981138257058670027,
+    "type": "Transform",
+    "name": "object_337"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3985461494435217917,
+    "type": "Transform",
+    "name": "object_338"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 3993333398986780933,
+    "type": "TextAsset",
+    "name": "UserNewParticle",
+    "export": "weapon__core_sniper2__0339__UserNewParticle.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4008159331608944151,
+    "type": "Sprite",
+    "name": "crossProgress2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4108740167544645514,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4137185672508699739,
+    "type": "GameObject",
+    "name": "Bip01_Pelvis"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4204404979862055420,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4224851392140242555,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_344"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4234068996856390962,
+    "type": "MonoBehaviour",
+    "name": "object_345"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4238165188069595344,
+    "type": "Transform",
+    "name": "object_346"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4310978312086324764,
+    "type": "Transform",
+    "name": "object_347"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4478933803593834263,
+    "type": "Transform",
+    "name": "object_348"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4564757596076852963,
+    "type": "GameObject",
+    "name": "Plane01"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4567200263367782347,
+    "type": "Transform",
+    "name": "object_350"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4586381914826017909,
+    "type": "Sprite",
+    "name": "ui_jy_core_sniper2-P"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4589049288313098199,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_352"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4624926374007532946,
+    "type": "TextAsset",
+    "name": "camera_man",
+    "export": "weapon__core_sniper2__0353__camera_man.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4711744860606220471,
+    "type": "MonoBehaviour",
+    "name": "object_354"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4717260700350562429,
+    "type": "MonoBehaviour",
+    "name": "object_355"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4773545390082062456,
+    "type": "Transform",
+    "name": "object_356"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4793531820364015653,
+    "type": "GameObject",
+    "name": "ring_xi"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4825845042837637933,
+    "type": "MonoBehaviour",
+    "name": "object_358"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4877356405846382930,
+    "type": "MonoBehaviour",
+    "name": "object_359"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4921109346459943513,
+    "type": "GameObject",
+    "name": "shandian_line"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4924831151607525127,
+    "type": "Transform",
+    "name": "object_361"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4952176998043456623,
+    "type": "Texture2D",
+    "name": "Ef_Fire_036_4x4_5",
+    "export": "weapon__core_sniper2__0362__Ef_Fire_036_4x4_5.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4988059950001285582,
+    "type": "MonoBehaviour",
+    "name": "object_363"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 4988643961032720671,
+    "type": "TextAsset",
+    "name": "hand.DAE.action",
+    "export": "weapon__core_sniper2__0364__hand.DAE.action.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5037096015810855013,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_365"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5051773187263401560,
+    "type": "Transform",
+    "name": "object_366"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5091371804560969387,
+    "type": "MonoBehaviour",
+    "name": "object_367"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5143573337378152690,
+    "type": "Transform",
+    "name": "object_368"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5178708442568959393,
+    "type": "GameObject",
+    "name": "ring"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5303902192327759036,
+    "type": "Texture2D",
+    "name": "lighting_002_00001_4",
+    "export": "weapon__core_sniper2__0370__lighting_002_00001_4.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5395801137852416565,
+    "type": "Transform",
+    "name": "object_371"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5444022930347655343,
+    "type": "Texture2D",
+    "name": "fx_cloud_201_256_7",
+    "export": "weapon__core_sniper2__0372__fx_cloud_201_256_7.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5525358629857803667,
+    "type": "Transform",
+    "name": "object_373"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5638881681850995997,
+    "type": "Transform",
+    "name": "object_374"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5753361674298741736,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5806243292427282861,
+    "type": "GameObject",
+    "name": "Plane03"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5828799936154419715,
+    "type": "Transform",
+    "name": "object_377"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5878484750330130899,
+    "type": "MonoBehaviour",
+    "name": "object_378"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5886385324201349915,
+    "type": "Texture2D",
+    "name": "jpg_LightningBallblue3x2副本_6",
+    "export": "weapon__core_sniper2__0379__jpg_LightningBallblue3x2副本_6.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5911525250036993176,
+    "type": "MonoBehaviour",
+    "name": "object_380"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 5982416961303323747,
+    "type": "MonoBehaviour",
+    "name": "object_381"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6073113999898475283,
+    "type": "Texture2D",
+    "name": "S_Smoke_6_3_6",
+    "export": "weapon__core_sniper2__0382__S_Smoke_6_3_6.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6092405310979702384,
+    "type": "Sprite",
+    "name": "ui_jy_core_sniper2-S-P"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6142096229983940118,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6195887862234035657,
+    "type": "MonoScript",
+    "name": "SSJJParticle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6224413987961819885,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6286715483327124289,
+    "type": "Transform",
+    "name": "object_387"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6302178018106923362,
+    "type": "Transform",
+    "name": "object_388"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6353444163188833958,
+    "type": "Texture2D",
+    "name": "crossProgress2Bg",
+    "export": "weapon__core_sniper2__0389__crossProgress2Bg.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6421887815993588587,
+    "type": "MonoBehaviour",
+    "name": "object_390"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6601050353988581013,
+    "type": "Texture2D",
+    "name": "xulie_10071_6",
+    "export": "weapon__core_sniper2__0391__xulie_10071_6.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6640785324214923809,
+    "type": "GameObject",
+    "name": "ring_001"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6671748561729702368,
+    "type": "Transform",
+    "name": "object_393"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6732107135299499720,
+    "type": "Transform",
+    "name": "object_394"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6737118183751726787,
+    "type": "Texture2D",
+    "name": "light_00689_3_270",
+    "export": "weapon__core_sniper2__0395__light_00689_3_270.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6754430247361604709,
+    "type": "Animator",
+    "name": "object_396"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6768055622753417116,
+    "type": "MonoBehaviour",
+    "name": "object_397"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6827374670831337134,
+    "type": "GameObject",
+    "name": "w_bumiexinghe_dm"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 6852848597227715352,
+    "type": "Texture2D",
+    "name": "Glow_095_64_3",
+    "export": "weapon__core_sniper2__0399__Glow_095_64_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7078555222277381324,
+    "type": "GameObject",
+    "name": "Bip01_R_Hand"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7181666870044045988,
+    "type": "Transform",
+    "name": "object_401"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7221285639553487054,
+    "type": "GameObject",
+    "name": "Particles"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7276958728880316166,
+    "type": "Transform",
+    "name": "object_403"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7292361235319819455,
+    "type": "GameObject",
+    "name": "glow"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7295390319055202754,
+    "type": "Transform",
+    "name": "object_405"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7318956190126300701,
+    "type": "MonoBehaviour",
+    "name": "object_406"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7340876519348257621,
+    "type": "GameObject",
+    "name": "move_CORE_SNIPER_XING_YU_PURPLE"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7359249066276053237,
+    "type": "Texture2D",
+    "name": "guanquan_0019_4",
+    "export": "weapon__core_sniper2__0408__guanquan_0019_4.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7397588246980689831,
+    "type": "GameObject",
+    "name": "shuang"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7461344463157508706,
+    "type": "MonoBehaviour",
+    "name": "object_410"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7483041270764567668,
+    "type": "Transform",
+    "name": "object_411"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7551682098294376778,
+    "type": "GameObject",
+    "name": "Bip01_Spine"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7557775531646026224,
+    "type": "MonoBehaviour",
+    "name": "object_413"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7579398162359151856,
+    "type": "GameObject",
+    "name": "baozha"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7594547708357787797,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_415"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7603542763733180048,
+    "type": "MonoBehaviour",
+    "name": "object_416"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7669216294577772299,
+    "type": "MonoBehaviour",
+    "name": "object_417"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7708128980416540580,
+    "type": "Transform",
+    "name": "object_418"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7727925200324771637,
+    "type": "Texture2D",
+    "name": "ring_00001_7",
+    "export": "weapon__core_sniper2__0419__ring_00001_7.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7777787604684790541,
+    "type": "Transform",
+    "name": "object_420"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7780283792049967742,
+    "type": "GameObject",
+    "name": "qiangshentx_lv2_ef2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7882037757952694203,
+    "type": "Texture2D",
+    "name": "jpg_LightningBallblue3x2副本_7",
+    "export": "weapon__core_sniper2__0422__jpg_LightningBallblue3x2副本_7.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7985894963947654425,
+    "type": "Texture2D",
+    "name": "liudong108_6",
+    "export": "weapon__core_sniper2__0423__liudong108_6.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 7999522647042283674,
+    "type": "MonoBehaviour",
+    "name": "object_424"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8069980376763857468,
+    "type": "MonoBehaviour",
+    "name": "object_425"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8138571802096803258,
+    "type": "MonoBehaviour",
+    "name": "object_426"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8187826433394657908,
+    "type": "MonoBehaviour",
+    "name": "object_427"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8188783292122385726,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8201937995985171214,
+    "type": "GameObject",
+    "name": "w_bumiexinghe_p3"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8206693764060758077,
+    "type": "Texture2D",
+    "name": "jpg_LightningBallblue3x2副本_5",
+    "export": "weapon__core_sniper2__0430__jpg_LightningBallblue3x2副本_5.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8213272267749176609,
+    "type": "TextAsset",
+    "name": "gun.anm",
+    "export": "weapon__core_sniper2__0431__gun.anm.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8238052583156758599,
+    "type": "Texture2D",
+    "name": "Mask_017b_tex_10",
+    "export": "weapon__core_sniper2__0432__Mask_017b_tex_10.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8299436114260076840,
+    "type": "MonoBehaviour",
+    "name": "object_433"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8402400131533331476,
+    "type": "Texture2D",
+    "name": "lighting_002_00003_3",
+    "export": "weapon__core_sniper2__0434__lighting_002_00003_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8421054246741148829,
+    "type": "GameObject",
+    "name": "shoubing"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8512452533787422858,
+    "type": "GameObject",
+    "name": "Bip01_R_UpperArm"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8517013117240060323,
+    "type": "Texture2D",
+    "name": "skin_m4a1_silence_bramble_502_9",
+    "export": "weapon__core_sniper2__0437__skin_m4a1_silence_bramble_502_9.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8521254496080388270,
+    "type": "TextAsset",
+    "name": "weaponconfig",
+    "export": "weapon__core_sniper2__0438__weaponconfig.txt"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8589925052992697487,
+    "type": "Texture2D",
+    "name": "lightning_strike_add_blue_1",
+    "export": "weapon__core_sniper2__0439__lightning_strike_add_blue_1.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8628787067192618708,
+    "type": "Transform",
+    "name": "object_440"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8652446918362707548,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_441"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8722924580899060377,
+    "type": "GameObject",
+    "name": "Plane04"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8744169600081348291,
+    "type": "Transform",
+    "name": "object_443"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8750004344391070404,
+    "type": "MonoBehaviour",
+    "name": "object_444"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8808632628905240725,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_445"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8846037254788185178,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_446"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8887555736983454402,
+    "type": "Texture2D",
+    "name": "jpg_8_3",
+    "export": "weapon__core_sniper2__0447__jpg_8_3.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8950473703914556850,
+    "type": "Sprite",
+    "name": "core_sniper2-2"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8959502906022029658,
+    "type": "GameObject",
+    "name": "shuangdian"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 8996675607353559359,
+    "type": "GameObject",
+    "name": "shandian_zhongxin"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 9004564444979647825,
+    "type": "Texture2D",
+    "name": "core_sniper2",
+    "export": "weapon__core_sniper2__0451__core_sniper2.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 9155576587670635312,
+    "type": "Texture2D",
+    "name": "Glow_00316_8",
+    "export": "weapon__core_sniper2__0452__Glow_00316_8.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2",
+    "hash": "46d660d0b0c5103fb932f8bac32d3f37",
+    "path_id": 9175346209909316333,
+    "type": "Texture2D",
+    "name": "crossProgress1Bg",
+    "export": "weapon__core_sniper2__0453__crossProgress1Bg.png"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -9069706680553510444,
+    "type": "Material",
+    "name": "Particle_duplicate_3_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -9047944260639856714,
+    "type": "Transform",
+    "name": "object_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -9030812505530868935,
+    "type": "GameObject",
+    "name": "w_bumiexinghe_p3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -9002124126154749266,
+    "type": "GameObject",
+    "name": "Bip01_R_Foot"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8991579758768086207,
+    "type": "GameObject",
+    "name": "Plane04"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8839321339840071001,
+    "type": "Transform",
+    "name": "object_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8816001014063527745,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8755005131490161593,
+    "type": "Material",
+    "name": "smoke_duplicate_2_10"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8738950107013029057,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8662473261180303651,
+    "type": "Material",
+    "name": "qiu_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8653647464363646355,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8615229230361521528,
+    "type": "Mesh",
+    "name": "sanhuan_4",
+    "export": "weapon__core_sniper2_2__0011__sanhuan_4.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8477025863720882370,
+    "type": "Avatar",
+    "name": "gunAvatar"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8433670583161063975,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8398592822730654064,
+    "type": "Transform",
+    "name": "object_14"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8291680225851606359,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger31"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8248069238039736698,
+    "type": "Transform",
+    "name": "object_16"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8244588921919846053,
+    "type": "Material",
+    "name": "shandian_zhongxin_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8194710808675900588,
+    "type": "Material",
+    "name": "Particle_duplicate_3_10"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8140714504324004300,
+    "type": "Mesh",
+    "name": "Plane03",
+    "export": "weapon__core_sniper2_2__0019__Plane03.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -8086481154098362137,
+    "type": "Material",
+    "name": "shuzi_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7921477620113013672,
+    "type": "Mesh",
+    "name": "shuangdian_1",
+    "export": "weapon__core_sniper2_2__0021__shuangdian_1.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7887148077488438535,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger0"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7782166439226442629,
+    "type": "Transform",
+    "name": "object_23"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7778180354354516086,
+    "type": "Transform",
+    "name": "object_24"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7690406942613630835,
+    "type": "Mesh",
+    "name": "Plane01",
+    "export": "weapon__core_sniper2_2__0025__Plane01.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7590384960986354128,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_26"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7531784876562616702,
+    "type": "GameObject",
+    "name": "w_bumiexinghe_dm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7511426231134572646,
+    "type": "Mesh",
+    "name": "qiu_9",
+    "export": "weapon__core_sniper2_2__0028__qiu_9.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7485656319823007419,
+    "type": "GameObject",
+    "name": "Bip01_L_Foot"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7481761826422735495,
+    "type": "Transform",
+    "name": "object_30"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7456141031553606399,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger42"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7446601114444567902,
+    "type": "Transform",
+    "name": "object_32"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7440464109745708413,
+    "type": "GameObject",
+    "name": "Bip01_L_Toe0"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7397711499694574531,
+    "type": "Material",
+    "name": "glow_6"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7324189346834140241,
+    "type": "Transform",
+    "name": "object_35"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7311078603231544699,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7277224867698711320,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7259957852070114604,
+    "type": "Material",
+    "name": "gz_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7257040579768387871,
+    "type": "GameObject",
+    "name": "Bip01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7183373494136640888,
+    "type": "GameObject",
+    "name": "Bip01_Head"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7156820164586197020,
+    "type": "Transform",
+    "name": "object_41"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7053769634812895969,
+    "type": "Material",
+    "name": "core_sniper2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7044174494134692830,
+    "type": "Transform",
+    "name": "object_43"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -7032753718440825301,
+    "type": "Transform",
+    "name": "object_44"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6987975868527269281,
+    "type": "Material",
+    "name": "qiu_9"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6894145914727528010,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_46"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6799743035402686545,
+    "type": "GameObject",
+    "name": "Bip01_R_Thigh"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6782000078276637661,
+    "type": "Mesh",
+    "name": "qiu_9",
+    "export": "weapon__core_sniper2_2__0048__qiu_9.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6771905963199888698,
+    "type": "Transform",
+    "name": "object_49"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6744621737674317183,
+    "type": "Material",
+    "name": "Particles_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6540564369867041111,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6475020729106701627,
+    "type": "Material",
+    "name": "4_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6468151652683737354,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6424763354916941761,
+    "type": "Material",
+    "name": "yanwu01_9"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6331199899836920729,
+    "type": "Mesh",
+    "name": "shuangdian_2",
+    "export": "weapon__core_sniper2_2__0055__shuangdian_2.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6328242394967046883,
+    "type": "Mesh",
+    "name": "shuzi_3",
+    "export": "weapon__core_sniper2_2__0056__shuzi_3.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6320671467033191853,
+    "type": "Transform",
+    "name": "object_57"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6281350009727478602,
+    "type": "Material",
+    "name": "Particles_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6230190042372465838,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger21"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6213961808407963284,
+    "type": "GameObject",
+    "name": "PlayerSkin"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6108701542342679828,
+    "type": "Shader",
+    "name": "object_61"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6087703175652566640,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -6057271239260114695,
+    "type": "Material",
+    "name": "ring_xi_10"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5995452329184798738,
+    "type": "Animator",
+    "name": "object_64"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5978207083405308620,
+    "type": "Transform",
+    "name": "object_65"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5769131803089350897,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5666147224501389473,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5659052198635267788,
+    "type": "GameObject",
+    "name": "Bip01_Spine"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5622223759565568564,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_69"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5549709552634829991,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5352579320710033579,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger32"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5326089439087431662,
+    "type": "GameObject",
+    "name": "Bip01_R_UpperArm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5325780793305999268,
+    "type": "Transform",
+    "name": "object_73"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5114046824676782318,
+    "type": "Mesh",
+    "name": "Particles_3",
+    "export": "weapon__core_sniper2_2__0074__Particles_3.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -5072109119529284106,
+    "type": "Transform",
+    "name": "object_75"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4980789041544732800,
+    "type": "Transform",
+    "name": "object_76"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4948758040546371267,
+    "type": "Transform",
+    "name": "object_77"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4829463333174510697,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4821595316535544434,
+    "type": "Transform",
+    "name": "object_79"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4745941596975090415,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger22"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4625825170268448609,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger11"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4613894719358482154,
+    "type": "Transform",
+    "name": "object_82"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4535652437218114024,
+    "type": "Material",
+    "name": "ring_002_7"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4519642623292155327,
+    "type": "GameObject",
+    "name": "Bip01_Neck"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4483191982343264089,
+    "type": "Animator",
+    "name": "object_85"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4465669113525268324,
+    "type": "Transform",
+    "name": "object_86"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4430187074031088797,
+    "type": "Transform",
+    "name": "object_87"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4427627716059664469,
+    "type": "Avatar",
+    "name": "modelAvatar"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4405129288065614735,
+    "type": "GameObject",
+    "name": "PlayerMesh"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4292204732906604663,
+    "type": "Mesh",
+    "name": "Plane02",
+    "export": "weapon__core_sniper2_2__0090__Plane02.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4282948571503163201,
+    "type": "Transform",
+    "name": "object_91"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4280209790275204088,
+    "type": "GameObject",
+    "name": "Bip01_Neck"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4208836642045783493,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4144872948339027702,
+    "type": "Transform",
+    "name": "object_94"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4077034001489988799,
+    "type": "Material",
+    "name": "chengai_7"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4050991466425040856,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -4044454850838903237,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3981067647520444260,
+    "type": "Avatar",
+    "name": "hand_manAvatar"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3914493426695026760,
+    "type": "Material",
+    "name": "core_sniper2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3824114493753733667,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3793706796733734014,
+    "type": "GameObject",
+    "name": "Plane01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3746963302689040638,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3563235436136097504,
+    "type": "Shader",
+    "name": "object_103"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3548123668191895720,
+    "type": "Transform",
+    "name": "object_104"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3539599396263405353,
+    "type": "Material",
+    "name": "glow_9"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3522855180395552252,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3384277279650358525,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3375070520159707654,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3349183295968233425,
+    "type": "Mesh",
+    "name": "shoubing_1",
+    "export": "weapon__core_sniper2_2__0109__shoubing_1.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3296805509942438547,
+    "type": "Transform",
+    "name": "object_110"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3234767524072942090,
+    "type": "Transform",
+    "name": "object_111"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3231654107286570194,
+    "type": "Transform",
+    "name": "object_112"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3196751543886626453,
+    "type": "Transform",
+    "name": "object_113"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3195410125832281673,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3099075758976919110,
+    "type": "Material",
+    "name": "smoke_6"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3016490173437325780,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger21"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -3000173355289271275,
+    "type": "Transform",
+    "name": "object_117"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2877212061416936748,
+    "type": "GameObject",
+    "name": "Camera01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2874570046652383416,
+    "type": "Material",
+    "name": "shandian_line_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2769362213802744356,
+    "type": "Mesh",
+    "name": "shuang_3",
+    "export": "weapon__core_sniper2_2__0120__shuang_3.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2645640981554626332,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2622973450351119702,
+    "type": "Transform",
+    "name": "object_122"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2595316952259418689,
+    "type": "GameObject",
+    "name": "Bip01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2532091583147124504,
+    "type": "Mesh",
+    "name": "w_bumiexinghe_p3",
+    "export": "weapon__core_sniper2_2__0124__w_bumiexinghe_p3.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2470712175188873095,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2442100338168179205,
+    "type": "GameObject",
+    "name": "Plane01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2402874982352879706,
+    "type": "Mesh",
+    "name": "shandian_line_4",
+    "export": "weapon__core_sniper2_2__0127__shandian_line_4.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2392203213563739944,
+    "type": "Transform",
+    "name": "object_128"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2324674088738256351,
+    "type": "Transform",
+    "name": "object_129"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2236967325591259358,
+    "type": "Material",
+    "name": "lizi04_8"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2230197688169233860,
+    "type": "GameObject",
+    "name": "Plane04"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2229034689476944513,
+    "type": "Transform",
+    "name": "object_132"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2221493030421609944,
+    "type": "Material",
+    "name": "Particle_duplicate_2_6"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2161393992078225349,
+    "type": "GameObject",
+    "name": "Bip01_R_Hand"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -2043520746670259030,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_135"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1975402195120799633,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_136"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1900035215857375067,
+    "type": "Transform",
+    "name": "object_137"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1844898444083631307,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1815340469504917377,
+    "type": "Transform",
+    "name": "object_139"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1813272378350809571,
+    "type": "Material",
+    "name": "xiaoshi_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1693123818319763218,
+    "type": "Transform",
+    "name": "object_141"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1686483150601083859,
+    "type": "GameObject",
+    "name": "Bip01_R_UpperArm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1680267342567870163,
+    "type": "GameObject",
+    "name": "Plane02"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1634457799395859670,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1621378116060797543,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_145"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1609533047435453171,
+    "type": "Transform",
+    "name": "object_146"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1569569344491689261,
+    "type": "Transform",
+    "name": "object_147"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1567914673779852518,
+    "type": "Transform",
+    "name": "object_148"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1526670572250643952,
+    "type": "Transform",
+    "name": "object_149"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1455937964821601092,
+    "type": "Transform",
+    "name": "object_150"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1423199761261150428,
+    "type": "Material",
+    "name": "chengai_7"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1376495408634378186,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1370418388055527659,
+    "type": "Transform",
+    "name": "object_153"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1356148261530051097,
+    "type": "Transform",
+    "name": "object_154"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1336907284106318248,
+    "type": "Transform",
+    "name": "object_155"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1316883138834055161,
+    "type": "Transform",
+    "name": "object_156"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1302465080772016909,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1074619008864596419,
+    "type": "Transform",
+    "name": "object_158"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1045436135832454674,
+    "type": "Mesh",
+    "name": "Plane04",
+    "export": "weapon__core_sniper2_2__0159__Plane04.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -1038705424802817675,
+    "type": "Transform",
+    "name": "object_160"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -950083131799721363,
+    "type": "GameObject",
+    "name": "Bip01_Pelvis"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -937386397344520765,
+    "type": "Transform",
+    "name": "object_162"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -910807305897449830,
+    "type": "Material",
+    "name": "shoubing_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -909572074464341497,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_164"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -879224204752704395,
+    "type": "GameObject",
+    "name": "Bip01_R_Forearm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -858400688675741860,
+    "type": "Transform",
+    "name": "object_166"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -755107220798734126,
+    "type": "Material",
+    "name": "shuangdian_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -695934903323609108,
+    "type": "GameObject",
+    "name": "Bip01_Spine"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -670063975249930132,
+    "type": "Material",
+    "name": "sanhuan_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -610867919643380328,
+    "type": "Transform",
+    "name": "object_170"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -599036657618124275,
+    "type": "Transform",
+    "name": "object_171"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -541115840446639393,
+    "type": "Transform",
+    "name": "object_172"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -504426711153176191,
+    "type": "Transform",
+    "name": "object_173"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -444763373399227679,
+    "type": "Transform",
+    "name": "object_174"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -406129582297753907,
+    "type": "Material",
+    "name": "Particle_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -380466332362451363,
+    "type": "Avatar",
+    "name": "modelAvatar"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -332824490917234475,
+    "type": "GameObject",
+    "name": "Bip01_L_Clavicle"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -319888374872372369,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger41"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -284330499759019676,
+    "type": "Mesh",
+    "name": "Plane02",
+    "export": "weapon__core_sniper2_2__0179__Plane02.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -260230758957817380,
+    "type": "Material",
+    "name": "core_sniper2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -247003794252835811,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger02"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -151104876671328519,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger22"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -110311167449508859,
+    "type": "Transform",
+    "name": "object_183"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -43506286020487769,
+    "type": "GameObject",
+    "name": "Bip01_R_Toe0"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": -23823383960903843,
+    "type": "GameObject",
+    "name": "Bone01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "weapon/core_sniper2$2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 157892459885831023,
+    "type": "Transform",
+    "name": "object_187"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 197536036178258479,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_188"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 234794300963037330,
+    "type": "Mesh",
+    "name": "Particle_duplicate_2_6",
+    "export": "weapon__core_sniper2_2__0189__Particle_duplicate_2_6.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 283951586968891442,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 322312657214417870,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 333706046574914774,
+    "type": "Material",
+    "name": "S_ring_001_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 335259796143331970,
+    "type": "Transform",
+    "name": "object_193"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 344375208425299639,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_194"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 439284713910281574,
+    "type": "Animator",
+    "name": "object_195"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 551547435521743447,
+    "type": "Transform",
+    "name": "object_196"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 561302604862284228,
+    "type": "Transform",
+    "name": "object_197"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 620100287025637311,
+    "type": "GameObject",
+    "name": "Bip01_L_Calf"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 674888243286946218,
+    "type": "GameObject",
+    "name": "w_bumiexinghe"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 694458896393988711,
+    "type": "Transform",
+    "name": "object_200"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 800490205287188109,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger41"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 851199555067334057,
+    "type": "Transform",
+    "name": "object_202"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 933219788031669714,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger11"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1001583952870979059,
+    "type": "Mesh",
+    "name": "gz_5",
+    "export": "weapon__core_sniper2_2__0204__gz_5.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1020620316804916763,
+    "type": "Mesh",
+    "name": "qiu_2",
+    "export": "weapon__core_sniper2_2__0205__qiu_2.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1121582907575525875,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1137532316378534039,
+    "type": "Material",
+    "name": "ring_xi_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1151845537554274719,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_208"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1221046349578711607,
+    "type": "GameObject",
+    "name": "Plane03"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1319509134482505921,
+    "type": "Material",
+    "name": "ring_001_8"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1391060824910977624,
+    "type": "Mesh",
+    "name": "PlayerSkin",
+    "export": "weapon__core_sniper2_2__0211__PlayerSkin.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1400297357192898261,
+    "type": "Mesh",
+    "name": "bing_3",
+    "export": "weapon__core_sniper2_2__0212__bing_3.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1435825893691861322,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1478666257612444011,
+    "type": "Mesh",
+    "name": "shandian_line_3",
+    "export": "weapon__core_sniper2_2__0214__shandian_line_3.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1567193727338282579,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1580371128798235999,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1601819423027733354,
+    "type": "Transform",
+    "name": "object_217"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1642792601872913667,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1645045768274032213,
+    "type": "Transform",
+    "name": "object_219"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1812001534468344300,
+    "type": "GameObject",
+    "name": "Bip01_Pelvis"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1856541649412484756,
+    "type": "Transform",
+    "name": "object_221"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1883430448403504791,
+    "type": "Transform",
+    "name": "object_222"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1914857246365225019,
+    "type": "Material",
+    "name": "ring_xi_10"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 1954212866644048295,
+    "type": "Mesh",
+    "name": "zhai_4",
+    "export": "weapon__core_sniper2_2__0224__zhai_4.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2016524465378264744,
+    "type": "GameObject",
+    "name": "Plane04"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2020629712279108290,
+    "type": "Mesh",
+    "name": "S_ring_001_5",
+    "export": "weapon__core_sniper2_2__0226__S_ring_001_5.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2053726950777528071,
+    "type": "Shader",
+    "name": "object_227"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2135266747146607763,
+    "type": "Material",
+    "name": "line_11"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2208499160977697486,
+    "type": "GameObject",
+    "name": "Plane01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2367138147330858931,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger32"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2450705605202024337,
+    "type": "GameObject",
+    "name": "Plane03"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2585710195017040624,
+    "type": "Transform",
+    "name": "object_232"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2647313837183901866,
+    "type": "Material",
+    "name": "shuang_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2661122065845310279,
+    "type": "GameObject",
+    "name": "Bip01_L_UpperArm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2661796750717795707,
+    "type": "Transform",
+    "name": "object_235"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2828739808658774830,
+    "type": "GameObject",
+    "name": "weapon_particle_effect2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2889563156279822704,
+    "type": "Transform",
+    "name": "object_237"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2949882563413094568,
+    "type": "GameObject",
+    "name": "Bip01_L_Hand"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 2982990361418460441,
+    "type": "Transform",
+    "name": "object_239"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3167915391905274557,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3184617517372746421,
+    "type": "Mesh",
+    "name": "Plane03",
+    "export": "weapon__core_sniper2_2__0241__Plane03.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3235050384386007901,
+    "type": "Transform",
+    "name": "object_242"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3240614211485324422,
+    "type": "Material",
+    "name": "shandian_zhongxin_7"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3270772210780128726,
+    "type": "Transform",
+    "name": "object_244"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3374735341404850369,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3503107470354810994,
+    "type": "Transform",
+    "name": "object_246"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3507304416711261668,
+    "type": "Mesh",
+    "name": "Plane04",
+    "export": "weapon__core_sniper2_2__0247__Plane04.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3514783184886355866,
+    "type": "Transform",
+    "name": "object_248"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3515024896584115694,
+    "type": "Transform",
+    "name": "object_249"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3552463274866225060,
+    "type": "GameObject",
+    "name": "Bip01_L_Thigh"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3672507844893495568,
+    "type": "Transform",
+    "name": "object_251"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3756704203377090243,
+    "type": "GameObject",
+    "name": "Camera02"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3805700028251100218,
+    "type": "GameObject",
+    "name": "Camera03"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3877568979738057148,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3884027232216650068,
+    "type": "Transform",
+    "name": "object_255"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3936384420179300415,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_256"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 3989924451995507762,
+    "type": "Transform",
+    "name": "object_257"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4098244760872609297,
+    "type": "Material",
+    "name": "zhai_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4183700109056419629,
+    "type": "Transform",
+    "name": "object_259"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4220523214748995143,
+    "type": "Mesh",
+    "name": "Plane01",
+    "export": "weapon__core_sniper2_2__0260__Plane01.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4225877318150909525,
+    "type": "Transform",
+    "name": "object_261"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4235151316753770901,
+    "type": "Transform",
+    "name": "object_262"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4319977708487096358,
+    "type": "Transform",
+    "name": "object_263"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4350926861814894564,
+    "type": "Transform",
+    "name": "object_264"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4392791544410361151,
+    "type": "Material",
+    "name": "baozha_1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4422398713344156188,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger42"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4512467043574909630,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4551885289584824071,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_268"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4627302399482676482,
+    "type": "Transform",
+    "name": "object_269"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4760164804598132100,
+    "type": "Transform",
+    "name": "object_270"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 4964382118813606177,
+    "type": "Transform",
+    "name": "object_271"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5153495467737680038,
+    "type": "Material",
+    "name": "ring_xi_8"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5276707861357416409,
+    "type": "Material",
+    "name": "qiu_9"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5323994199389753599,
+    "type": "Transform",
+    "name": "object_274"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5336417172382672747,
+    "type": "GameObject",
+    "name": "Camera01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5387342566485907815,
+    "type": "Transform",
+    "name": "object_276"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5503943200998899476,
+    "type": "Transform",
+    "name": "object_277"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5582988537232372256,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger31"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5585387992674186924,
+    "type": "Transform",
+    "name": "object_279"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5617522877493868264,
+    "type": "GameObject",
+    "name": "Bip01_R_Forearm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5620452061869886951,
+    "type": "GameObject",
+    "name": "gun"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5668083849152937710,
+    "type": "GameObject",
+    "name": "Plane03"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5698607714465147139,
+    "type": "GameObject",
+    "name": "hand_man"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5729863901756955851,
+    "type": "Material",
+    "name": "Particle_duplicate_4_6"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5782083849975037837,
+    "type": "Animator",
+    "name": "object_285"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5784446117931226241,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger0"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5856634288373999506,
+    "type": "Transform",
+    "name": "object_287"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5890642373573761774,
+    "type": "GameObject",
+    "name": "Bip01_R_Calf"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5921954435762543517,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 5952006509387169888,
+    "type": "Material",
+    "name": "Particles_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6017655075084513521,
+    "type": "Transform",
+    "name": "object_291"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6098782765844016914,
+    "type": "Mesh",
+    "name": "Plane04",
+    "export": "weapon__core_sniper2_2__0292__Plane04.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6128295654006883747,
+    "type": "GameObject",
+    "name": "weapon_particle_effect1"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6216321536279885376,
+    "type": "Transform",
+    "name": "object_294"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6220066307762602309,
+    "type": "Transform",
+    "name": "object_295"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6492352961721314527,
+    "type": "GameObject",
+    "name": "Bip01_R_Clavicle"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6535469055911585441,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_297"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6548857945165694855,
+    "type": "Mesh",
+    "name": "w_bumiexinghe_dm",
+    "export": "weapon__core_sniper2_2__0298__w_bumiexinghe_dm.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6553162396277768413,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_299"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6595574733487771023,
+    "type": "Material",
+    "name": "shandian_line_4"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6811269988316102960,
+    "type": "GameObject",
+    "name": "Bip01_L_Forearm"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6842170938877193629,
+    "type": "GameObject",
+    "name": "PlayerMesh"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 6931982296700176797,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger12"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7090652445775086251,
+    "type": "Transform",
+    "name": "object_304"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7165595227799466994,
+    "type": "Transform",
+    "name": "object_305"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7213339517297666232,
+    "type": "Material",
+    "name": "ring_7"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7216116274198528875,
+    "type": "Transform",
+    "name": "object_307"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7218810061698541354,
+    "type": "Mesh",
+    "name": "Plane03",
+    "export": "weapon__core_sniper2_2__0308__Plane03.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7246456226185205932,
+    "type": "GameObject",
+    "name": "Bip01_R_Hand"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7290316039336747102,
+    "type": "Transform",
+    "name": "object_310"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7343406610787648115,
+    "type": "GameObject",
+    "name": "Bip01_R_Clavicle"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7499758283439505676,
+    "type": "Transform",
+    "name": "object_312"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7518048909580865351,
+    "type": "GameObject",
+    "name": "Dummy01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7531900801858812314,
+    "type": "GameObject",
+    "name": "Plane02"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7546175384259201531,
+    "type": "GameObject",
+    "name": "Camera03"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7564152303300859446,
+    "type": "GameObject",
+    "name": "Dummy01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7579221106265792772,
+    "type": "Transform",
+    "name": "object_317"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7610782061641644905,
+    "type": "Material",
+    "name": "glow_5"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7622980199667735818,
+    "type": "Material",
+    "name": "bing_3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7764871676644342989,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger12"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7779942394631269755,
+    "type": "Transform",
+    "name": "object_321"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7793655761442672157,
+    "type": "Transform",
+    "name": "object_322"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7803001340919740951,
+    "type": "Mesh",
+    "name": "w_bumiexinghe",
+    "export": "weapon__core_sniper2_2__0323__w_bumiexinghe.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7861994300197252514,
+    "type": "Mesh",
+    "name": "Plane01",
+    "export": "weapon__core_sniper2_2__0324__Plane01.obj"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7904174432799441301,
+    "type": "Transform",
+    "name": "object_325"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7922917559056405417,
+    "type": "GameObject",
+    "name": "Camera02"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 7950026181987760995,
+    "type": "Transform",
+    "name": "object_327"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8067826704263234839,
+    "type": "GameObject",
+    "name": "Bone01"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8083036452117994170,
+    "type": "Transform",
+    "name": "object_329"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8115361844004938087,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_330"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8152829234763417583,
+    "type": "Material",
+    "name": "lizi04_8"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8361372087674569244,
+    "type": "Material",
+    "name": "chengai_8"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8386407231660931977,
+    "type": "Transform",
+    "name": "object_333"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8386684754001860521,
+    "type": "Transform",
+    "name": "object_334"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8477889746897488784,
+    "type": "Transform",
+    "name": "object_335"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8484870425851133284,
+    "type": "Transform",
+    "name": "object_336"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8574457298589135323,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger02"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8637087655146974210,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8719734425583232854,
+    "type": "Transform",
+    "name": "object_339"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8770636616369022311,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8783114099234808734,
+    "type": "Material",
+    "name": "shandian_zhongxin_6"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 8944815133371754577,
+    "type": "Transform",
+    "name": "object_342"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 9005866309068220901,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger3"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 9089539998237600370,
+    "type": "Transform",
+    "name": "object_344"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 9115240529488792048,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger2"
+  },
+  {
+    "bundle": "weapon/core_sniper2$2",
+    "hash": "17ac67e26ccbecead1a7feac2d8ae4a5",
+    "path_id": 9154991106786651449,
+    "type": "Material",
+    "name": "shuangdian_1"
+  },
+  {
+    "bundle": "sound/weapon/core_sniper2",
+    "path_id": -5756092027267398398,
+    "type": "AudioClip",
+    "error": "'bytes' object has no attribute 'write'"
+  },
+  {
+    "bundle": "sound/weapon/core_sniper2",
+    "path_id": -2199865659584463350,
+    "type": "AudioClip",
+    "error": "'bytes' object has no attribute 'write'"
+  },
+  {
+    "bundle": "sound/weapon/core_sniper2",
+    "hash": "110600f375c2d5b28720483ec7d6b137",
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "sound/weapon/core_sniper2"
+  },
+  {
+    "bundle": "sound/weapon/core_sniper2",
+    "path_id": 5081179551862751708,
+    "type": "AudioClip",
+    "error": "'bytes' object has no attribute 'write'"
+  },
+  {
+    "bundle": "sound/weapon/core_sniper2",
+    "path_id": 5616116895420509948,
+    "type": "AudioClip",
+    "error": "'bytes' object has no attribute 'write'"
+  },
+  {
+    "bundle": "sound/weapon/core_sniper2",
+    "path_id": 8852581746045310143,
+    "type": "AudioClip",
+    "error": "'bytes' object has no attribute 'write'"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "phantom_smg2",
+  "displayName": "Phantom II",
+  "sourceGameName": "魅影•贰",
+  "category": "Rifle",
+  "verifiedStats": {
+    "attackIntervalMs": 80,
+    "magazineSize": 45,
+    "reserveAmmo": 200,
+    "fireBullets": 1,
+    "clipPerShot": 1,
+    "accuracyDivisor": 190,
+    "accuracyOffset": 0.4,
+    "maxInaccuracy": 0.75,
+    "defaultAccuracy": 0.2,
+    "spreadScaleY": 0.4
+  },
+  "animationActions": {
+    "raise": [87, 115],
+    "fire": [116, 131],
+    "doubleFire": [132, 142],
+    "reload": [143, 193],
+    "secondaryFire": [194, 222],
+    "normalToSpecial": [344, 374],
+    "specialRaise": [487, 515],
+    "specialReload": [559, 594],
+    "specialSecondaryFire": [595, 623],
+    "specialSkill": [624, 656],
+    "specialToNormal": [778, 808]
+  },
+  "effects": {
+    "electricBall": "PHANTOM_SMG_ELECTRIC_BALL",
+    "rightArc": "phantom_smg2_w_meiying_dianhu_R",
+    "leftArc": "phantom_smg2_w_meiying_dianhu_L",
+    "rightArcBurstEvent": 100182,
+    "leftArcBurstEvent": 100186,
+    "returnEvent": 100184,
+    "sounds": {
+      "explode": 100183,
+      "fire3": 100185,
+      "fire4": 100187
+    }
+  },
+  "prototypeNotes": [
+    "Ammo, fire interval, weapon class, animation frames, and effect event names are from the cached client tables/bundles.",
+    "The original damage/recoil formulas and special skill authority are server-side or in unavailable runtime logic; tune damage and connect effects in the local test map."
+  ]
+}

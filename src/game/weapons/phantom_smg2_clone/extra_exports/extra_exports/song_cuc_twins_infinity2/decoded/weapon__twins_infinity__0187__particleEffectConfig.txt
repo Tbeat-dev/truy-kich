@@ -1,0 +1,7 @@
+<particleEffectConfig>
+	<knifeAttackEffect weaponName="twins_infinity" animType="20" waitTime="200" effectName="twins_infinity_daoguang"/>
+	<knifeAttackEffect weaponName="twins_infinity" animType="72" waitTime="200" effectName="twins_infinity_daoguang"/>
+	<knifeAttackEffect weaponName="twins_infinity" animType="47" waitTime="5" effectName="twins_infinity_qianhuan"/>
+	<knifeAttackEffect weaponName="twins_infinity" animType="16" waitTime="5" effectName="twins_infinity_qianhuan"/>
+	<eventEffect eventId="1408" effectName="twins_infinity_baozha"/>
+</particleEffectConfig>

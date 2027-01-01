@@ -1,0 +1,5 @@
+<effectConfig>
+	<EffectParticle name="core_sniper_baozha" url="/xingbao.uf3d"/>
+	<EffectParticle name="core_sniper_xingyu_lan" url="/lingyu_lan.uf3d"/>
+	<EffectParticle name="core_sniper_xingyu_zi" url="/lingyu_zi.uf3d"/>
+</effectConfig>

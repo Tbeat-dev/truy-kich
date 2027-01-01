@@ -1,0 +1,26 @@
+<actions>
+	<action name="TORSO_STAND" start="0" end="60" loop="true" reverse="false" />
+	<action name="TORSO_WALK" start="61" end="85" loop="true" reverse="false" />
+	<action name="TORSO_RAISE" start="87" end="115" eventName="phantom_smg_raise" loop="false" reverse="false" />
+	<action name="TORSO_ATTACK" start="116" end="131" loop="false" reverse="false" />
+	<action name="TORSO_DOUBLE_ATTACK" start="132" end="142" loop="false" reverse="false" />
+	<action name="TORSO_RELOAD" start="143" end="193" eventName="phantom_smg_reload" loop="false" reverse="false" />
+	<action name="TORSO_SECONDARY_ATTACK" start="194" end="222" eventName="phantom_smg_fire2" loop="false" reverse="false" />
+	<action name="TORSO_SHOWGUN" start="223" end="343" eventName="phantom_smg_showgun" loop="false" reverse="false" />
+	<action name="TORSO_NORMAL_TO_SPECIAL" start="344" end="374" eventName="phantom_smg_change" loop="false" reverse="false" />
+	
+	<action name="TORSO_SPECIAL_STAND" start="400" end="460" loop="true" reverse="false"/>
+	<action name="TORSO_SPECIAL_WALK" start="461" end="485" loop="true" reverse="false"/>
+	<action name="TORSO_SPECIAL_RAISE" start="487" end="515" eventName="phantom_smg_raise" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_ATTACK" start="516" end="531" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_ATTACK2" start="532" end="547" loop="false" reverse="false"/>
+	<action name="TORSO_DOUBLE_SPECIAL_ATTACK" start="548" end="558" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_RELOAD" start="559" end="594" eventName="phantom_smg_reload" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_SECONDARY_ATTACK" start="595" end="623" eventName="phantom_smg_fire2" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_SKILL" start="624" end="656" eventName="phantom_smg_skill" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_SHOWGUN" start="657" end="777" eventName="phantom_smg_showgun" loop="false" reverse="false"/>
+    <action name="TORSO_SPECIAL_TO_NORMAL" start="778" end="808" eventName="phantom_smg_change2" loop="false" reverse="false" />
+	
+	<action name="TORSO_DIE" start="0" end="0" loop="false" reverse="false" />
+	<action name="TORSO_PULL_CHARGER" start="0" end="0" loop="false" reverse="false" />
+</actions>

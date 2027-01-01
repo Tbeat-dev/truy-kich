@@ -1,0 +1,16 @@
+<TextureAtlas>
+  <SubTexture name="activeBg" x="0" y="0" width="210" height="90" imagePath="activeBg.atf" imageWidth="256" imageHeight="128" md5="6df5545acc7d17d637113d5c12377e67"/>
+  <SubTexture name="normalProgress" x="0" y="0" width="125" height="7" imagePath="normalProgress.atf" imageWidth="128" imageHeight="8" md5="e5ee300d2571baafe547bbf33fdd4988"/>
+  <SubTexture name="skill" x="0" y="0" width="89" height="89" imagePath="skill.atf" imageWidth="128" imageHeight="128" md5="027dd4a78ab73f978f9bb124ac2c81e4"/>
+  <SubTexture name="skill1" x="0" y="0" width="22" height="35" imagePath="skill1.atf" imageWidth="32" imageHeight="64" md5="4c17bee716a9d03b22eb41a708c798f7"/>
+  <SubTexture name="skill2" x="0" y="0" width="22" height="35" imagePath="skill2.atf" imageWidth="32" imageHeight="64" md5="1f89fb9f04691201ba28e7c7dd018bfb"/>
+  <SubTexture name="skillBg" x="0" y="0" width="89" height="89" imagePath="skillBg.atf" imageWidth="128" imageHeight="128" md5="a8e73692beebe37e35af17e0b5db54eb"/>
+  <SubTexture name="skillBg1" x="0" y="0" width="22" height="35" imagePath="skillBg1.atf" imageWidth="32" imageHeight="64" md5="10d092024368381f8e7cb25597184c34"/>
+  <SubTexture name="skillBg2" x="0" y="0" width="22" height="35" imagePath="skillBg2.atf" imageWidth="32" imageHeight="64" md5="2cae810d06759895dd2c3180a54bd120"/>
+  <SubTexture name="sniper_guardian-2" x="0" y="0" width="175" height="55" imagePath="sniper_guardian-2.atf" imageWidth="256" imageHeight="64" md5="a0224e4635941714cb8343ec35ffd377"/>
+  <SubTexture name="sniper_guardian" x="0" y="0" width="229" height="73" imagePath="sniper_guardian.atf" imageWidth="256" imageHeight="128" md5="d3efc1d932f299a52d33e0fe72647a28"/>
+  <SubTexture name="ui_jy_sniper_guardian-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_sniper_guardian-P.atf" imageWidth="128" imageHeight="32" md5="3892497da111dc5daf0b655019e82c20"/>
+  <SubTexture name="ui_jy_sniper_guardian" x="0" y="0" width="128" height="32" imagePath="ui_jy_sniper_guardian.atf" imageWidth="128" imageHeight="32" md5="3892497da111dc5daf0b655019e82c20"/>
+  <SubTexture name="unactiveBg" x="0" y="0" width="210" height="90" imagePath="unactiveBg.atf" imageWidth="256" imageHeight="128" md5="5812330e80aae3078a8c24e5edd964d3"/>
+  <SubTexture name="sniper_guardian_cross" x="0" y="0" width="960" height="540" imagePath="sniper_guardian_cross.atf" imageWidth="1024" imageHeight="1024" md5="f90bb0cbf459b5c4a767ab9c96d50e96"/>
+</TextureAtlas>

@@ -1,0 +1,199 @@
+<uilogic>
+  <logic bindingLayout="SkillEUI">
+    <Show>
+      <TitleNode key="-1122215920" pos="416,240,-50,3" expand="True" des="">
+        <TitlePort conditionNodeKey="-1786629872" />
+      </TitleNode>
+      <ConditionNode key="-1786629872" satisfy="True" pos="496,426,117,6" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="-113496304" />
+          </Yes>
+          <No>
+            <Connection type="Value" key="941274128" />
+          </No>
+        </ConditionPort>
+        <Condition type="Judge" method="IsHoldWeapon" para="phantom_smg2" />
+      </ConditionNode>
+      <ValueNode key="-113496304" pos="447,452,203,-273" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+      <ValueNode key="941274128" pos="729,711,43,0" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+    </Show>
+    <imgAct>
+      <TitleNode key="-414412171" pos="416,240,-99,211" expand="True" des="">
+        <TitlePort conditionNodeKey="977496949" />
+      </TitleNode>
+      <ConditionNode key="977496949" satisfy="True" pos="496,426,77,223" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="1660468085" />
+          </Yes>
+          <No>
+            <Connection type="Condition" key="2121655157" />
+          </No>
+        </ConditionPort>
+        <Condition type="Judge" method="GetSpecalMode" para="" />
+      </ConditionNode>
+      <ConditionNode key="2121655157" satisfy="True" pos="704,610,-48,279" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="1660468085" />
+          </Yes>
+          <No>
+            <Connection type="Value" key="-559618955" />
+          </No>
+        </ConditionPort>
+        <Condition type="SelfExpression">
+          <Expression Des="a&amp;(b&lt;&lt;c)==d" DataProviderCount="4">
+            <Value DataProvider="EffectLevel" Input="" Sign="a" />
+            <Value DataProvider="GetConstData" Input="1" Sign="b" />
+            <Value DataProvider="GetConstData" Input="2" Sign="c" />
+            <Value DataProvider="GetConstData" Input="0" Sign="d" />
+          </Expression>
+        </Condition>
+        <Condition type="SelfExpression">
+          <Expression Des="a&gt;=b" DataProviderCount="2">
+            <Value DataProvider="GetServerTime" Input="" Sign="a" />
+            <Value DataProvider="GetNextSkillTimer" Input="" Sign="b" />
+          </Expression>
+        </Condition>
+      </ConditionNode>
+      <ValueNode key="1660468085" pos="447,452,266,-204" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+      <ValueNode key="-559618955" pos="729,711,58,23" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+    </imgAct>
+    <imgUnAct>
+      <TitleNode key="1534127796" pos="416,240,-99,211" expand="True" des="">
+        <TitlePort conditionNodeKey="-1047549004" />
+      </TitleNode>
+      <ConditionNode key="-1047549004" satisfy="True" pos="496,426,77,223" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="-685959244" />
+          </Yes>
+          <No>
+            <Connection type="Condition" key="938001332" />
+          </No>
+        </ConditionPort>
+        <Condition type="Judge" method="GetSpecalMode" para="" />
+      </ConditionNode>
+      <ConditionNode key="938001332" satisfy="True" pos="704,610,-48,279" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="-685959244" />
+          </Yes>
+          <No>
+            <Connection type="Value" key="1388921012" />
+          </No>
+        </ConditionPort>
+        <Condition type="SelfExpression">
+          <Expression Des="a&amp;(b&lt;&lt;c)==d" DataProviderCount="4">
+            <Value DataProvider="EffectLevel" Input="" Sign="a" />
+            <Value DataProvider="GetConstData" Input="1" Sign="b" />
+            <Value DataProvider="GetConstData" Input="2" Sign="c" />
+            <Value DataProvider="GetConstData" Input="0" Sign="d" />
+          </Expression>
+        </Condition>
+        <Condition type="SelfExpression">
+          <Expression Des="a&gt;=b" DataProviderCount="2">
+            <Value DataProvider="GetServerTime" Input="" Sign="a" />
+            <Value DataProvider="GetNextSkillTimer" Input="" Sign="b" />
+          </Expression>
+        </Condition>
+      </ConditionNode>
+      <ValueNode key="-685959244" pos="447,452,266,-204" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+      <ValueNode key="1388921012" pos="729,711,59,23" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+    </imgUnAct>
+    <progress>
+      <TitleNode key="-332622221" pos="416,240,-140,173" expand="True" des="">
+        <TitlePort conditionNodeKey="-1910041997" />
+      </TitleNode>
+      <ConditionNode key="-1910041997" satisfy="True" pos="496,426,36,185" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="1742258035" />
+          </Yes>
+          <No>
+            <Connection type="Value" key="-477829005" />
+          </No>
+        </ConditionPort>
+        <Condition type="Judge" method="GetSpecalMode" para="" />
+      </ConditionNode>
+      <ValueNode key="1742258035" pos="447,452,293,-152" expand="True" des="" bindingType="Progress" IsExpression="True">
+        <Expression Des="a/b" DataProviderCount="2">
+          <Value DataProvider="GetPower2" Input="" Sign="a" />
+          <Value DataProvider="GetMaxPower2" Input="" Sign="b" />
+        </Expression>
+      </ValueNode>
+      <ValueNode key="-477829005" pos="729,711,-18,115" expand="True" des="" bindingType="Progress" IsExpression="True">
+        <Expression Des="a-(b-c)/d" DataProviderCount="4">
+          <Value DataProvider="GetConstData" Input="1" Sign="a" />
+          <Value DataProvider="GetNextSkillTimer" Input="" Sign="b" />
+          <Value DataProvider="GetServerTime" Input="" Sign="c" />
+          <Value DataProvider="GetMaxPower2" Input="" Sign="d" />
+        </Expression>
+      </ValueNode>
+    </progress>
+  </logic>
+  <logic bindingLayout="RightCDUI">
+    <Show>
+      <TitleNode key="-414214555" pos="416,240,-62,35" expand="True" des="">
+        <TitlePort conditionNodeKey="424249958" />
+      </TitleNode>
+      <ConditionNode key="424249958" satisfy="True" pos="496,426,105,38" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="934631782" />
+          </Yes>
+          <No>
+            <Connection type="Value" key="-609850010" />
+          </No>
+        </ConditionPort>
+        <Condition type="Judge" method="IsHoldWeapon" para="phantom_smg2" />
+        <Condition type="SelfExpression">
+          <Expression Des="a&lt;b" DataProviderCount="2">
+            <Value DataProvider="GetServerTime" Input="" Sign="a" />
+            <Value DataProvider="GetPower" Input="" Sign="b" />
+          </Expression>
+        </Condition>
+      </ConditionNode>
+      <ValueNode key="934631782" pos="447,452,213,-243" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstTrue" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+      <ValueNode key="-609850010" pos="729,711,38,9" expand="True" des="" bindingType="SetVisiable">
+        <Value beforeDataProvider="GetConstNo" beforeInput="" middle="None" afterDataProvider="" afterInput="" />
+      </ValueNode>
+    </Show>
+    <bar>
+      <TitleNode key="690112014" pos="416,240,-62,35" expand="True" des="">
+        <TitlePort conditionNodeKey="1568408590" />
+      </TitleNode>
+      <ConditionNode key="1568408590" satisfy="True" pos="496,426,105,38" expand="True" des="">
+        <ConditionPort>
+          <Yes>
+            <Connection type="Value" key="-1529975026" />
+          </Yes>
+          <No />
+        </ConditionPort>
+      </ConditionNode>
+      <ValueNode key="-1529975026" pos="447,452,76,-187" expand="True" des="" bindingType="Progress" IsExpression="True">
+        <Expression Des="a-(b-c)/d" DataProviderCount="4">
+          <Value DataProvider="GetConstData" Input="1" Sign="a" />
+          <Value DataProvider="GetPower" Input="" Sign="b" />
+          <Value DataProvider="GetServerTime" Input="" Sign="c" />
+          <Value DataProvider="GetMaxPower" Input="" Sign="d" />
+        </Expression>
+      </ValueNode>
+    </bar>
+  </logic>
+</uilogic>

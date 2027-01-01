@@ -1,0 +1,5 @@
+<soundConfig>
+   <config eventId="1405" url="sound/weapon/twins_infinity_fire3.mp3" vol="1" loop="0" point="1" scale="3000" />
+   <config eventId="1406" url="sound/weapon/twins_infinity_fire4.mp3" vol="1" loop="0" point="1" scale="3000" />
+   <config eventId="1407" url="sound/weapon/twins_infinity_skill2.mp3" vol="1" loop="0" point="1" scale="3000" />
+</soundConfig>

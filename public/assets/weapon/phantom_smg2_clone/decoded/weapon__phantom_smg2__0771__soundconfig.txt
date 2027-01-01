@@ -1,0 +1,5 @@
+<soundConfig>
+   <config eventId="100183" url="sound/weapon/phantom_smg_explode.mp3" vol="1.25" loop="0" point="1" scale="3000" noStop="1"/>
+   <config eventId="100185" url="sound/weapon/phantom_smg_fire3.mp3" vol="1.25" loop="0" point="1" scale="3000" noStop="1"/>
+   <config eventId="100187" url="sound/weapon/phantom_smg_fire4..mp3" vol="1" loop="0" point="1" scale="3000" noStop="1"/>
+</soundConfig>

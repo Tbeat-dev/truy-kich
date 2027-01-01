@@ -1,0 +1,17 @@
+<weaponEffectConfig>
+   <weapon_particle_effect visiblestate="0">
+      <particleeffect name="hongse_01.uf3d" lobbyhide="false" />
+   </weapon_particle_effect>
+   <weapon_particle_effect visiblestate="1">
+      <particleeffect name="juqi.uf3d" lobbyhide="false" />
+   </weapon_particle_effect>
+   <weapon_left_particle_effect visiblestate="0">
+      <particleeffect name="lanse_01.uf3d" lobbyhide="false" />
+   </weapon_left_particle_effect>
+   <weapon_particle_fire_effect visiblestate="0">
+      <particleeffect name="qkhh_hong.uf3d" lobbyhide="false" />
+   </weapon_particle_fire_effect>
+   <weapon_left_particle_fire_effect visiblestate="0">
+      <particleeffect name="qkhh_lan.uf3d" lobbyhide="false" />
+   </weapon_left_particle_fire_effect>
+</weaponEffectConfig>

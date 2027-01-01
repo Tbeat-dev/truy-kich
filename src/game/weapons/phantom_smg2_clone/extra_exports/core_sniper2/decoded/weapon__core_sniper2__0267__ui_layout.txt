@@ -1,0 +1,10 @@
+<uilayout>
+  <skil cls="view.weapon.core_sniper2.skilGUI" type="view" properties="{'anthor':4,'verticalCenter':491,'horizontalCenter':550}" ShowCurso="False" layerOrder="0" id="1">
+    <SUIImage name="Image14" properties="{'textureName':'/weapon/core_sniper2/ui/xnLightBg','width':210,'height':90,'x':-50,'y':-50}" id="2" />
+    <SUIProgressBar name="ProgressImage15" properties="{'textureName':'/weapon/core_sniper2/ui/normalProgress','width':125,'height':7,'x':28,'y':10,'direction':'direction_right'}" id="3" />
+  </skil>
+  <skil2 cls="view.weapon.core_sniper2.skil2GUI" type="view" properties="{'anthor':4,'verticalCenter':-55,'horizontalCenter':-30}" ShowCurso="False" layerOrder="0" id="4">
+    <SUIImage name="Image7" properties="{'textureName':'/weapon/core_sniper2/ui/crossProgress1','width':157,'height':29,'x':-50,'y':-50}" id="5" />
+    <SUIProgressBar name="ProgressImage8" properties="{'textureName':'/weapon/core_sniper2/ui/crossProgress1Bg','width':126,'height':7,'x':-22,'y':-35,'direction':'direction_right'}" id="6" />
+  </skil2>
+</uilayout>

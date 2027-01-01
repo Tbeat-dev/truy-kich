@@ -1,0 +1,6 @@
+{
+  "name": "Phantom II — Trường Thử Nghiệm FPS",
+  "description": "Trường thử nghiệm bắn súng góc nhìn thứ nhất 3D tích hợp module hành vi Phantom II và bộ nạp tài nguyên OBJ/texture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

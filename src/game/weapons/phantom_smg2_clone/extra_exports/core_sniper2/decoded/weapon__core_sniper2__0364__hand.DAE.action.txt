@@ -1,0 +1,14 @@
+<actions>
+	<action name="TORSO_STAND" start="0" end="60" loop="true" reverse="false"/>
+	<action name="TORSO_WALK" start="61" end="85" loop="true" reverse="false"/>
+	<action name="TORSO_RAISE" start="86" end="105" eventName="core_sniper_raise" loop="false" reverse="false"/>
+	<action name="TORSO_RELOAD" start="106" end="161" eventName="core_sniper_reload" loop="false" reverse="false"/>
+	<action name="TORSO_ATTACK" start="162" end="192" loop="false" reverse="false"/>
+	<action name="TORSO_DOUBLE_ATTACK" start="193" end="201" loop="false" reverse="false"/>
+	<action name="TORSO_SECONDARY_ATTACK" start="202" end="234" eventName="core_sniper_fire2" loop="false" reverse="false"/>
+	<action name="TORSO_SHOWGUN" start="235" end="340" eventName="core_sniper_showgun" loop="true" reverse="false" />
+	<action name="TORSO_SKILL" start="341" end="386" eventName="core_sniper_skill" loop="true" reverse="false" />
+
+	<action name="TORSO_DIE" start="0" end="0" loop="false" reverse="false"/>
+	<action name="TORSO_PULL_CHARGER" start="0" end="0" loop="false" reverse="false"/>
+</actions>

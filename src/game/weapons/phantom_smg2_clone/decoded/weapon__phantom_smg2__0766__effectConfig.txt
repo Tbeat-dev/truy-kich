@@ -1,0 +1,12 @@
+<effectConfig>
+  <EffectParticle name="phantom_smg2_w_meiying_dianhuduandian_R" url="/w_meiying_dianhuduandian_R.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_dianhu_R" url="/w_meiying_dianhu_R.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_dianhuduandian_L" url="/w_meiying_dianhuduandian_L.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_dianhu_L" url="/w_meiying_dianhu_L.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_dianqiu" url="/w_meiying_dianqiu.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_dianhubaozha_R" url="/w_meiying_dianhubaozha_R.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_dianhubaozha_L" url="/w_meiying_dianhubaozha_L.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_huisu" url="/w_meiying_huisu.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_yishang_diji" url="/w_meiying_yishang_diji.uf3d" />
+  <EffectParticle name="phantom_smg2_w_meiying_yishang_gaoji" url="/w_meiying_yishang_gaoji.uf3d" />
+</effectConfig>

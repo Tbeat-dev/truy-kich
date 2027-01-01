@@ -1,0 +1,14 @@
+<particleEffectConfig>
+  <lineLinkEffect lineLinkType="2002" effectName="phantom_smg2_w_meiying_dianhu_R" isForecast="true" forecastType="2" />
+  <lineLinkStartEffect lineLinkType="2002" effectName="phantom_smg2_w_meiying_dianhuduandian_R" />
+  <lineLinkEffect lineLinkType="2003" effectName="phantom_smg2_w_meiying_dianhu_L" isForecast="true" forecastType="4" />
+  <lineLinkStartEffect lineLinkType="2003" effectName="phantom_smg2_w_meiying_dianhuduandian_L" />
+  <lineLinkEffect lineLinkType="2004" effectName="phantom_smg2_w_meiying_dianhu_L" isForecast="true" forecastType="2" />
+  <lineLinkStartEffect lineLinkType="2004" effectName="phantom_smg2_w_meiying_dianhuduandian_L" />
+  <moveEntityEffect moveEntityName="PHANTOM_SMG_ELECTRIC_BALL" effectName="phantom_smg2_w_meiying_dianqiu" />
+  <eventEffect eventId="100182" effectName="phantom_smg2_w_meiying_dianhubaozha_R" />
+  <eventEffect eventId="100186" effectName="phantom_smg2_w_meiying_dianhubaozha_L" />
+  <eventEffect eventId="100184" effectName="phantom_smg2_w_meiying_huisu" />
+  <playerStatusEffect playerStatus="1600105" effectName="phantom_smg2_w_meiying_yishang_diji" viewHeightTop="1" />
+  <playerStatusEffect playerStatus="1600106" effectName="phantom_smg2_w_meiying_yishang_gaoji" viewHeightTop="1" />
+</particleEffectConfig>

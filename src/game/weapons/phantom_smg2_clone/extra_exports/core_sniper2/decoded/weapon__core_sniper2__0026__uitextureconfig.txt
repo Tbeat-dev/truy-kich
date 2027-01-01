@@ -1,0 +1,18 @@
+<TextureAtlas>
+  <SubTexture name="core_sniper2-2" x="0" y="0" width="175" height="55" imagePath="core_sniper2-2.atf" imageWidth="256" imageHeight="64" md5="78cf1d414d23006694ca3c5aaf15eccf"/>
+  <SubTexture name="core_sniper2" x="0" y="0" width="229" height="73" imagePath="core_sniper2.atf" imageWidth="256" imageHeight="128" md5="ce128079f915e87fad9d07aaebc9e884"/>
+  <SubTexture name="core_sniper2_cross" x="0" y="0" width="960" height="540" imagePath="core_sniper2_cross.atf" imageWidth="1024" imageHeight="1024" md5="726c6b5700b15af85bd99b83864d9ca7"/>
+  <SubTexture name="crossProgress1" x="0" y="0" width="157" height="29" imagePath="crossProgress1.atf" imageWidth="256" imageHeight="32" md5="e2739f05a2b71ae8c240614f49507444"/>
+  <SubTexture name="crossProgress1Bg" x="0" y="0" width="126" height="7" imagePath="crossProgress1Bg.atf" imageWidth="128" imageHeight="8" md5="b61cebeb74f1edf47c614fcacf0f881a"/>
+  <SubTexture name="crossProgress2" x="0" y="0" width="157" height="29" imagePath="crossProgress2.atf" imageWidth="256" imageHeight="32" md5="22abf22bfa174e48fdc387347c524958"/>
+  <SubTexture name="crossProgress2Bg" x="0" y="0" width="126" height="7" imagePath="crossProgress2Bg.atf" imageWidth="128" imageHeight="8" md5="0a31f512dbcaf720eec8b45e4ea6d7b1"/>
+  <SubTexture name="normalProgress" x="0" y="0" width="125" height="7" imagePath="normalProgress.atf" imageWidth="128" imageHeight="8" md5="6bf7188d67e3b02bfd454e34fdbe9029"/>
+  <SubTexture name="ui_jy_core_sniper2-A-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_core_sniper2-A-P.atf" imageWidth="128" imageHeight="32" md5="81404a420cbb70a59ab36b9dc42df442"/>
+  <SubTexture name="ui_jy_core_sniper2-A" x="0" y="0" width="128" height="32" imagePath="ui_jy_core_sniper2-A.atf" imageWidth="128" imageHeight="32" md5="81404a420cbb70a59ab36b9dc42df442"/>
+  <SubTexture name="ui_jy_core_sniper2-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_core_sniper2-P.atf" imageWidth="128" imageHeight="32" md5="2f7f2bfcc48a545754e8acb117e38e6e"/>
+  <SubTexture name="ui_jy_core_sniper2-S-P" x="0" y="0" width="128" height="32" imagePath="ui_jy_core_sniper2-S-P.atf" imageWidth="128" imageHeight="32" md5="2f7f2bfcc48a545754e8acb117e38e6e"/>
+  <SubTexture name="ui_jy_core_sniper2-S" x="0" y="0" width="128" height="32" imagePath="ui_jy_core_sniper2-S.atf" imageWidth="128" imageHeight="32" md5="b34cbb12d7759f484583042256baf033"/>
+  <SubTexture name="ui_jy_core_sniper2" x="0" y="0" width="128" height="32" imagePath="ui_jy_core_sniper2.atf" imageWidth="128" imageHeight="32" md5="b34cbb12d7759f484583042256baf033"/>
+  <SubTexture name="xnDarkBg" x="0" y="0" width="210" height="90" imagePath="xnDarkBg.atf" imageWidth="256" imageHeight="128" md5="52b0c8ac8fad2eacfff8072dbd3f1974"/>
+  <SubTexture name="xnLightBg" x="0" y="0" width="210" height="90" imagePath="xnLightBg.atf" imageWidth="256" imageHeight="128" md5="2b315b36c21175636edefc944478e442"/>
+</TextureAtlas>

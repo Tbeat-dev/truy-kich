@@ -1,0 +1,22 @@
+<actions>
+	<action name="TORSO_STAND" start="0" end="60" loop="true" reverse="false"/>
+	<action name="TORSO_WALK" start="61" end="85" loop="true" reverse="false"/>
+	<action name="TORSO_ATTACK" start="173" end="190" loop="false" reverse="false"/>
+	<action name="TORSO_RAISE" start="86" end="110" loop="false" eventName="twins_infinity_raise" reverse="false"/>
+	<action name="TORSO_RELOAD" start="111" end="172" loop="false" eventName="twins_infinity_reload" reverse="false"/>
+	<action name="TORSO_SKILL" start="191" end="216" loop="false" eventName="twins_infinity_skill" reverse="false" nextAnimation="TORSO_STAND"/>
+	<action name="TORSO_SECONDARY_ATTACK" start="218" end="263" loop="false" reverse="false"/>
+	<action name="TORSO_SHOWGUN" start="264" end="384" loop="true" reverse="false" />
+	<action name="TORSO_NORMAL_TO_SPECIAL" start="385" end="395" loop="false" eventName="twins_infinity_change" reverse="false"/>
+	<action name="TORSO_SPECIAL_TO_NORMAL" start="781" end="791" loop="false" eventName="twins_infinity_change2" reverse="false"/>
+	<action name="TORSO_SPECIAL_STAND" start="396" end="456" loop="true" reverse="false"/>
+	<action name="TORSO_SPECIAL_WALK" start="457" end="481" loop="true" reverse="false"/>
+	<action name="TORSO_SPECIAL_ATTACK" start="569" end="586" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_RAISE" start="482" end="506" loop="true" eventName="twins_infinity_raise" reverse="false"/>
+	<action name="TORSO_SPECIAL_RELOAD" start="507" end="568" loop="false" eventName="twins_infinity_reload" reverse="false"/>
+	<action name="TORSO_SPECIAL_SECONDARY_ATTACK" start="614" end="659" loop="false" reverse="false"/>
+	<action name="TORSO_SPECIAL_SHOWGUN" start="660" end="780" loop="true" reverse="false" />
+	<action name="TORSO_SKILL_2" start="587" end="612" loop="false" eventName="twins_infinity_skill" reverse="false" nextAnimation="TORSO_SPECIAL_STAND"/>
+	<action name="TORSO_PULL_CHARGER" start="0" end="0" loop="false" reverse="false"/>
+	<action name="TORSO_DIE" start="0" end="0" loop="false" reverse="false"/>
+</actions>

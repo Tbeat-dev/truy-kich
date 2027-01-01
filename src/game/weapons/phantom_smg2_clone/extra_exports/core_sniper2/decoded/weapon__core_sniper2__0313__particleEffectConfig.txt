@@ -1,0 +1,5 @@
+<particleEffectConfig>
+	<eventEffect eventId="100121" effectName="core_sniper_baozha"/>
+	<moveEntityEffect  moveEntityName="CORE_SNIPER_XING_YU" effectName="core_sniper_xingyu_lan"/>	
+	<moveEntityEffect  moveEntityName="CORE_SNIPER_XING_YU_PURPLE" effectName="core_sniper_xingyu_zi"/>
+</particleEffectConfig>

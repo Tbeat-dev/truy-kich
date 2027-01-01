@@ -1,0 +1,6401 @@
+[
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -9179722556430123460,
+    "type": "Sprite",
+    "name": "ui_jy_twins_infinity-S"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -9089253168047525749,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_9",
+    "export": "weapon__twins_infinity__0001__ea2ce70f-304e-49f9-8444-b84634a15eb6_9.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -9028574125476408092,
+    "type": "Texture2D",
+    "name": "twins_infinity2",
+    "export": "weapon__twins_infinity__0002__twins_infinity2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8993981017419404591,
+    "type": "Texture2D",
+    "name": "ui_jy_twins_infinity-A",
+    "export": "weapon__twins_infinity__0003__ui_jy_twins_infinity-A.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8981048531513357027,
+    "type": "Transform",
+    "name": "object_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8977350424586552089,
+    "type": "MonoBehaviour",
+    "name": "object_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8909227490334117957,
+    "type": "Transform",
+    "name": "object_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8872515275868421297,
+    "type": "GameObject",
+    "name": "Particle_duplicate_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8837702591587113275,
+    "type": "TextAsset",
+    "name": "camera_man",
+    "export": "weapon__twins_infinity__0008__camera_man.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8809500989990343765,
+    "type": "GameObject",
+    "name": "Bip01"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8788635246533295841,
+    "type": "Texture2D",
+    "name": "dao2_4",
+    "export": "weapon__twins_infinity__0010__dao2_4.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8759137455947367307,
+    "type": "GameObject",
+    "name": "Plane002"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8754994179234477320,
+    "type": "Texture2D",
+    "name": "daoguang_8",
+    "export": "weapon__twins_infinity__0012__daoguang_8.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8732836583650483339,
+    "type": "GameObject",
+    "name": "_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8714742456234542202,
+    "type": "GameObject",
+    "name": "Bip01_L_Hand"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8705255658838538636,
+    "type": "Texture2D",
+    "name": "glow03_1",
+    "export": "weapon__twins_infinity__0015__glow03_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8626923619000736445,
+    "type": "MonoBehaviour",
+    "name": "object_16"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8541213162911755688,
+    "type": "Transform",
+    "name": "object_17"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8487564552608102626,
+    "type": "TextAsset",
+    "name": "UserNewParticle",
+    "export": "weapon__twins_infinity__0018__UserNewParticle.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8444938229756097505,
+    "type": "Sprite",
+    "name": "progressBg"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8410455006732119879,
+    "type": "MonoScript",
+    "name": "SSJJParticleSystem"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8386404526959539461,
+    "type": "Texture2D",
+    "name": "sd_0035_8",
+    "export": "weapon__twins_infinity__0021__sd_0035_8.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8385828547062401552,
+    "type": "MonoBehaviour",
+    "name": "object_22"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8362796299873364530,
+    "type": "GameObject",
+    "name": "twins_infinity_daoguang"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8334783961511150268,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_24"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8322103024351967342,
+    "type": "Transform",
+    "name": "object_25"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8277354328523469848,
+    "type": "Transform",
+    "name": "object_26"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8109146589092465893,
+    "type": "GameObject",
+    "name": "shouweibaozha"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8087912165292434960,
+    "type": "MonoScript",
+    "name": "GunFirePaticlePrefabInstance"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8068357855502515471,
+    "type": "MonoBehaviour",
+    "name": "object_29"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -8009362410446821954,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7991723634007029148,
+    "type": "GameObject",
+    "name": "Bip01_R_Clavicle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7980598963888367133,
+    "type": "Texture2D",
+    "name": "hxsx_0013_128_6",
+    "export": "weapon__twins_infinity__0032__hxsx_0013_128_6.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7954755189567599014,
+    "type": "Transform",
+    "name": "object_33"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7916568621414434894,
+    "type": "Transform",
+    "name": "object_34"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7909369834337655737,
+    "type": "Texture2D",
+    "name": "wenli_0035_3",
+    "export": "weapon__twins_infinity__0035__wenli_0035_3.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7739775238154718705,
+    "type": "Texture2D",
+    "name": "death_spokes_skill_dian_1_270",
+    "export": "weapon__twins_infinity__0036__death_spokes_skill_dian_1_270.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7725640512138645580,
+    "type": "GameObject",
+    "name": "Plane001"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7676847514380595940,
+    "type": "GameObject",
+    "name": "an"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7620553769116606566,
+    "type": "GameObject",
+    "name": "qiangkou"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7550428201178495529,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7375511257567831503,
+    "type": "MonoBehaviour",
+    "name": "object_41"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7370733934850717398,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7357735415698840943,
+    "type": "TextAsset",
+    "name": "weaponeffectconfig",
+    "export": "weapon__twins_infinity__0043__weaponeffectconfig.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7305104770979530996,
+    "type": "MonoBehaviour",
+    "name": "object_44"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7264033078204993937,
+    "type": "MonoBehaviour",
+    "name": "object_45"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7246524931711945959,
+    "type": "GameObject",
+    "name": "twins_infinity_daoguang"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7238522501926208090,
+    "type": "MonoBehaviour",
+    "name": "object_47"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7233010507206428357,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_10",
+    "export": "weapon__twins_infinity__0048__ea2ce70f-304e-49f9-8444-b84634a15eb6_10.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7102283622977517762,
+    "type": "GameObject",
+    "name": "a"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7080616788641905025,
+    "type": "Transform",
+    "name": "object_50"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7069994489178950187,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_14",
+    "export": "weapon__twins_infinity__0051__ea2ce70f-304e-49f9-8444-b84634a15eb6_14.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7039427557395297490,
+    "type": "MonoBehaviour",
+    "name": "object_52"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7025824221144796815,
+    "type": "Texture2D",
+    "name": "wenli_0000_1128_4",
+    "export": "weapon__twins_infinity__0053__wenli_0000_1128_4.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -7014935225228392628,
+    "type": "GameObject",
+    "name": "Dummy011"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6977173985903877318,
+    "type": "Transform",
+    "name": "object_55"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6972853709876716242,
+    "type": "GameObject",
+    "name": "Particle_duplicate_11"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6893010782738289738,
+    "type": "Texture2D",
+    "name": "glow05_2",
+    "export": "weapon__twins_infinity__0057__glow05_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6879665439859601865,
+    "type": "GameObject",
+    "name": "Particle_duplicate_12"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6828344579266044549,
+    "type": "Transform",
+    "name": "object_59"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6784514648328865745,
+    "type": "Transform",
+    "name": "object_60"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6717078531230737727,
+    "type": "MonoBehaviour",
+    "name": "object_61"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6713949324090996994,
+    "type": "Texture2D",
+    "name": "twins_infinity-2",
+    "export": "weapon__twins_infinity__0062__twins_infinity-2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6673320408588993186,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_3",
+    "export": "weapon__twins_infinity__0063__ea2ce70f-304e-49f9-8444-b84634a15eb6_3.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6653781474324237986,
+    "type": "Transform",
+    "name": "object_64"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6653474745756521843,
+    "type": "Transform",
+    "name": "object_65"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6636970831104026721,
+    "type": "GameObject",
+    "name": "weapon_left_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6621252361953422163,
+    "type": "Transform",
+    "name": "object_67"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6618270369894879214,
+    "type": "Sprite",
+    "name": "activeBg"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6579981877384611907,
+    "type": "MonoBehaviour",
+    "name": "object_69"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6529981254802163338,
+    "type": "Transform",
+    "name": "object_70"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6517271642225609497,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6503236222642328033,
+    "type": "GameObject",
+    "name": "Particle_duplicate_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6476532559384772485,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_4",
+    "export": "weapon__twins_infinity__0073__ea2ce70f-304e-49f9-8444-b84634a15eb6_4.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6461201223787975204,
+    "type": "Transform",
+    "name": "object_74"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6446309670166645597,
+    "type": "Transform",
+    "name": "object_75"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6378435023376159730,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6353333871518951576,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_7",
+    "export": "weapon__twins_infinity__0077__ea2ce70f-304e-49f9-8444-b84634a15eb6_7.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6344377579204685962,
+    "type": "Texture2D",
+    "name": "progressBg",
+    "export": "weapon__twins_infinity__0078__progressBg.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6330411728831278545,
+    "type": "Texture2D",
+    "name": "yan_0018_128_6",
+    "export": "weapon__twins_infinity__0079__yan_0018_128_6.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6323395139454955727,
+    "type": "Transform",
+    "name": "object_80"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6281151070146401607,
+    "type": "MonoBehaviour",
+    "name": "object_81"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6262900882593373090,
+    "type": "Transform",
+    "name": "object_82"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6206648527817480300,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_4",
+    "export": "weapon__twins_infinity__0083__ea2ce70f-304e-49f9-8444-b84634a15eb6_4.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6140714546348491737,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_9",
+    "export": "weapon__twins_infinity__0084__ea2ce70f-304e-49f9-8444-b84634a15eb6_9.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6129158069814413818,
+    "type": "Transform",
+    "name": "object_85"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6073280214372670316,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_86"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -6010672020035134743,
+    "type": "GameObject",
+    "name": "Plane001"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5991683714592105979,
+    "type": "GameObject",
+    "name": "qkhh_hong"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5969796242431436706,
+    "type": "MonoBehaviour",
+    "name": "object_89"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5854715208554753279,
+    "type": "MonoBehaviour",
+    "name": "object_90"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5825918589570029275,
+    "type": "MonoBehaviour",
+    "name": "object_91"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5715584997173801591,
+    "type": "GameObject",
+    "name": "Particle_View_01_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5711183863054659141,
+    "type": "GameObject",
+    "name": "Bip01_L_Clavicle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5697054456484466098,
+    "type": "Transform",
+    "name": "object_94"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5674156519094825324,
+    "type": "Texture2D",
+    "name": "death_spokes_skill_4_5_270",
+    "export": "weapon__twins_infinity__0095__death_spokes_skill_4_5_270.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5636916656610803280,
+    "type": "Transform",
+    "name": "object_96"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5482072532896748296,
+    "type": "GameObject",
+    "name": "Plane004"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5423248939577410613,
+    "type": "Transform",
+    "name": "object_98"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5422604259755333543,
+    "type": "Transform",
+    "name": "object_99"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5381139961568208719,
+    "type": "Texture2D",
+    "name": "ui_jy_twins_infinity",
+    "export": "weapon__twins_infinity__0100__ui_jy_twins_infinity.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5314475152757456842,
+    "type": "MonoBehaviour",
+    "name": "object_101"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5252954057140056249,
+    "type": "MonoBehaviour",
+    "name": "object_102"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5193634587172588960,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_15",
+    "export": "weapon__twins_infinity__0103__ea2ce70f-304e-49f9-8444-b84634a15eb6_15.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5156782925107425844,
+    "type": "GameObject",
+    "name": "_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5130046030584569667,
+    "type": "MonoBehaviour",
+    "name": "object_105"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5126815999888245269,
+    "type": "Texture2D",
+    "name": "ui_jy_twins_infinity-A-P",
+    "export": "weapon__twins_infinity__0106__ui_jy_twins_infinity-A-P.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5102147966137023558,
+    "type": "Transform",
+    "name": "object_107"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5091750150871754277,
+    "type": "TextAsset",
+    "name": "hand_man.anm",
+    "export": "weapon__twins_infinity__0108__hand_man.anm.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -5021425446318204781,
+    "type": "GameObject",
+    "name": "Particle_duplicate_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4831392535842449029,
+    "type": "Transform",
+    "name": "object_110"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4815169646573502138,
+    "type": "Transform",
+    "name": "object_111"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4757188568743291964,
+    "type": "MonoBehaviour",
+    "name": "object_112"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4681151624275682123,
+    "type": "GameObject",
+    "name": "qiangkou"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4639173696998249578,
+    "type": "Transform",
+    "name": "object_114"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4615600243051938541,
+    "type": "GameObject",
+    "name": "Bip01_R_Hand"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4562854442178925374,
+    "type": "GameObject",
+    "name": "Plane003"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4535141862503311686,
+    "type": "Transform",
+    "name": "object_117"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4487960853453567805,
+    "type": "GameObject",
+    "name": "Camera01"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4486048443674014553,
+    "type": "Transform",
+    "name": "object_119"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4458227979152928573,
+    "type": "GameObject",
+    "name": "Bip01_R_UpperArm"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4387273222261339279,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4368000420162728032,
+    "type": "MonoBehaviour",
+    "name": "object_122"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4309527644915954981,
+    "type": "MonoScript",
+    "name": "PaticlePrefabInstancecs"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4241952916502012321,
+    "type": "Transform",
+    "name": "object_124"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4147814186367524727,
+    "type": "MonoBehaviour",
+    "name": "object_125"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4111211533126872138,
+    "type": "MonoBehaviour",
+    "name": "object_126"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4057840678407651591,
+    "type": "Transform",
+    "name": "object_127"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4020585218266118845,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_2",
+    "export": "weapon__twins_infinity__0128__ea2ce70f-304e-49f9-8444-b84634a15eb6_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4018953902737227916,
+    "type": "Transform",
+    "name": "object_129"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -4008429179530563655,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_6",
+    "export": "weapon__twins_infinity__0130__ea2ce70f-304e-49f9-8444-b84634a15eb6_6.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3976328063825161994,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_131"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3932473586462200387,
+    "type": "Texture2D",
+    "name": "death_spokes_62_concat_5",
+    "export": "weapon__twins_infinity__0132__death_spokes_62_concat_5.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3930999921665967708,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3902209066174766224,
+    "type": "GameObject",
+    "name": "Bip01_Spine"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3858509266395609094,
+    "type": "Texture2D",
+    "name": "daoguang_2",
+    "export": "weapon__twins_infinity__0135__daoguang_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3848322391275360952,
+    "type": "Transform",
+    "name": "object_136"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3823022148678243610,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_2",
+    "export": "weapon__twins_infinity__0137__ea2ce70f-304e-49f9-8444-b84634a15eb6_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3812365961897098156,
+    "type": "GameObject",
+    "name": "Particle_duplicate_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3806811954884361867,
+    "type": "Transform",
+    "name": "object_139"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3783171086233516862,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_140"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3715446209132775657,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3676603139403366194,
+    "type": "GameObject",
+    "name": "Particle_View_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3661099044479835425,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3597195553748007708,
+    "type": "Transform",
+    "name": "object_144"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3448132630376301274,
+    "type": "Transform",
+    "name": "object_145"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3424702195996748668,
+    "type": "MonoBehaviour",
+    "name": "object_146"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3360362325207131724,
+    "type": "MonoBehaviour",
+    "name": "object_147"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3346711215296934191,
+    "type": "MonoBehaviour",
+    "name": "object_148"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3255814178075319047,
+    "type": "TextAsset",
+    "name": "weaponconfig",
+    "export": "weapon__twins_infinity__0149__weaponconfig.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3253508156277730357,
+    "type": "Transform",
+    "name": "object_150"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3244319340940535435,
+    "type": "Transform",
+    "name": "object_151"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3218987795237000004,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_6",
+    "export": "weapon__twins_infinity__0152__ea2ce70f-304e-49f9-8444-b84634a15eb6_6.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3192321977152716784,
+    "type": "MonoBehaviour",
+    "name": "object_153"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3170433133936181302,
+    "type": "Transform",
+    "name": "object_154"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3153144278816999900,
+    "type": "GameObject",
+    "name": "Particle_duplicate_15"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3151934889972150303,
+    "type": "GameObject",
+    "name": "Particle_duplicate_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3078003206984492556,
+    "type": "MonoBehaviour",
+    "name": "object_157"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3046360089058248586,
+    "type": "Texture2D",
+    "name": "wenli_0036_128_3",
+    "export": "weapon__twins_infinity__0158__wenli_0036_128_3.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3025163836624741623,
+    "type": "Transform",
+    "name": "object_159"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -3000411808712746259,
+    "type": "GameObject",
+    "name": "Particle_duplicate_9"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2999720378128036933,
+    "type": "Texture2D",
+    "name": "ui_jy_twins_infinity-S",
+    "export": "weapon__twins_infinity__0161__ui_jy_twins_infinity-S.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2928092572835773072,
+    "type": "MonoBehaviour",
+    "name": "object_162"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2895541635666689304,
+    "type": "Transform",
+    "name": "object_163"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2728879091679697132,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2728151484964071689,
+    "type": "Transform",
+    "name": "object_165"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2723640472647929219,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2641651337664745291,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2376836741382124044,
+    "type": "Transform",
+    "name": "object_168"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2277719500724562745,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2272617186122388581,
+    "type": "Transform",
+    "name": "object_170"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2179535452711144380,
+    "type": "GameObject",
+    "name": "Bip01_R_Forearm"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2147630657392685612,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2131252140061391480,
+    "type": "Transform",
+    "name": "object_173"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2116198126141900875,
+    "type": "Texture2D",
+    "name": "unactiveBg",
+    "export": "weapon__twins_infinity__0174__unactiveBg.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2089358334541965653,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_7",
+    "export": "weapon__twins_infinity__0175__ea2ce70f-304e-49f9-8444-b84634a15eb6_7.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2067207966134543733,
+    "type": "GameObject",
+    "name": "Particle_duplicate_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2065172454581499164,
+    "type": "Transform",
+    "name": "object_177"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2063380409575809456,
+    "type": "Transform",
+    "name": "object_178"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -2008164560629942859,
+    "type": "MonoBehaviour",
+    "name": "object_179"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1993122024731521804,
+    "type": "MonoBehaviour",
+    "name": "object_180"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1978266241496764454,
+    "type": "GameObject",
+    "name": "Particle_duplicate_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1920988573362989382,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1904780975450221107,
+    "type": "Transform",
+    "name": "object_183"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1895989542599968314,
+    "type": "Transform",
+    "name": "object_184"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1893736551364312924,
+    "type": "Transform",
+    "name": "object_185"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1886622249978567153,
+    "type": "GameObject",
+    "name": "Bip01_Pelvis"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1881396299886725113,
+    "type": "TextAsset",
+    "name": "particleEffectConfig",
+    "export": "weapon__twins_infinity__0187__particleEffectConfig.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1880533474192551367,
+    "type": "MonoBehaviour",
+    "name": "object_188"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1841537516081562892,
+    "type": "GameObject",
+    "name": "Particle_duplicate_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1833924775832211756,
+    "type": "Texture2D",
+    "name": "twins_infinity",
+    "export": "weapon__twins_infinity__0190__twins_infinity.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1817524912920895251,
+    "type": "GameObject",
+    "name": "Particle_duplicate_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1770819271914271027,
+    "type": "Texture2D",
+    "name": "ui_jy_twins_infinity-P",
+    "export": "weapon__twins_infinity__0192__ui_jy_twins_infinity-P.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1746215909410424172,
+    "type": "GameObject",
+    "name": "Particle_duplicate_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1700381754659936321,
+    "type": "GameObject",
+    "name": "twins_infinity_qianhuan"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1696307684734783818,
+    "type": "MonoBehaviour",
+    "name": "object_195"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1640779233462388279,
+    "type": "Transform",
+    "name": "object_196"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1595629493407672194,
+    "type": "MonoBehaviour",
+    "name": "object_197"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1572015362947291674,
+    "type": "MonoBehaviour",
+    "name": "object_198"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1516954545106921730,
+    "type": "Transform",
+    "name": "object_199"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1461434325909322481,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1425701937250504746,
+    "type": "Transform",
+    "name": "object_201"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1394962513452333984,
+    "type": "Transform",
+    "name": "object_202"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1336247251804075944,
+    "type": "Sprite",
+    "name": "ui_jy_twins_infinity"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1316855673058125373,
+    "type": "Texture2D",
+    "name": "progress",
+    "export": "weapon__twins_infinity__0204__progress.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1314461754843389654,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_1",
+    "export": "weapon__twins_infinity__0205__ea2ce70f-304e-49f9-8444-b84634a15eb6_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1293591995718437673,
+    "type": "Texture2D",
+    "name": "ui_jy_twins_infinity-S-P",
+    "export": "weapon__twins_infinity__0206__ui_jy_twins_infinity-S-P.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1277579580467640236,
+    "type": "GameObject",
+    "name": "Bip01_L_UpperArm"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1265597364030174773,
+    "type": "Transform",
+    "name": "object_208"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1264881366420691750,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1217706603641996377,
+    "type": "Sprite",
+    "name": "normalProgress"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1171136524967871003,
+    "type": "Transform",
+    "name": "object_211"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1163516703051383900,
+    "type": "Sprite",
+    "name": "ui_jy_twins_infinity-P"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1149082666693993560,
+    "type": "Transform",
+    "name": "object_213"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1106348104823414407,
+    "type": "MonoBehaviour",
+    "name": "object_214"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -1090290147810173066,
+    "type": "GameObject",
+    "name": "twins_infinity_daoguang"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -861451687800525632,
+    "type": "MonoBehaviour",
+    "name": "object_216"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -844214888820287313,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -815686393834470299,
+    "type": "GameObject",
+    "name": "Camera02"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -732521569662441342,
+    "type": "Transform",
+    "name": "object_219"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -725497199536553127,
+    "type": "Transform",
+    "name": "object_220"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -724289852754705320,
+    "type": "Texture2D",
+    "name": "yan_0018_128_7",
+    "export": "weapon__twins_infinity__0221__yan_0018_128_7.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -717485194155710761,
+    "type": "MonoBehaviour",
+    "name": "object_222"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -699827499229363910,
+    "type": "GameObject",
+    "name": "Particle_duplicate_10"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -683162842829726096,
+    "type": "MonoBehaviour",
+    "name": "object_224"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -657372835276437594,
+    "type": "Transform",
+    "name": "object_225"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -624194346206412619,
+    "type": "GameObject",
+    "name": "Particle_duplicate_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -454074289058792036,
+    "type": "Texture2D",
+    "name": "dao2_5",
+    "export": "weapon__twins_infinity__0227__dao2_5.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -436187741973546398,
+    "type": "GameObject",
+    "name": "twins_infinity_qianhuan"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -427611077261510980,
+    "type": "Transform",
+    "name": "object_229"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -353802021183310963,
+    "type": "Animator",
+    "name": "object_230"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -351460045969322702,
+    "type": "Transform",
+    "name": "object_231"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -349947762365786743,
+    "type": "GameObject",
+    "name": "Particle_duplicate_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -316961229917997096,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -214187429980750783,
+    "type": "Transform",
+    "name": "object_234"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -177105895919714541,
+    "type": "GameObject",
+    "name": "qiedaotexiao"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -142988224829956743,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_236"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -106416465956648770,
+    "type": "GameObject",
+    "name": "Dummy02"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -43154953512451792,
+    "type": "Transform",
+    "name": "object_238"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -38410247028469098,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_2",
+    "export": "weapon__twins_infinity__0239__ea2ce70f-304e-49f9-8444-b84634a15eb6_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -25881114635542283,
+    "type": "Transform",
+    "name": "object_240"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": -24669658447699034,
+    "type": "MonoBehaviour",
+    "name": "object_241"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "weapon/twins_infinity"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 26989196371242395,
+    "type": "GameObject",
+    "name": "Particle_duplicate_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 36113069863430707,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_244"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 59930293170752924,
+    "type": "Transform",
+    "name": "object_245"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 87876524845058617,
+    "type": "MonoBehaviour",
+    "name": "object_246"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 151205326640373918,
+    "type": "MonoBehaviour",
+    "name": "object_247"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 217218495296816106,
+    "type": "Sprite",
+    "name": "ui_jy_twins_infinity-S-P"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 244632716190653336,
+    "type": "Transform",
+    "name": "object_249"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 259235780282435497,
+    "type": "Transform",
+    "name": "object_250"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 287107165101146468,
+    "type": "TextAsset",
+    "name": "uitextureconfig",
+    "export": "weapon__twins_infinity__0251__uitextureconfig.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 320750021677260787,
+    "type": "Transform",
+    "name": "object_252"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 395397868721206053,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 532309156574072090,
+    "type": "MonoBehaviour",
+    "name": "object_254"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 600994521660456973,
+    "type": "Transform",
+    "name": "object_255"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 660063660200626110,
+    "type": "MonoBehaviour",
+    "name": "object_256"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 734950087573780676,
+    "type": "Transform",
+    "name": "object_257"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 745195409990266019,
+    "type": "GameObject",
+    "name": "Particle_duplicate_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 752346581704506701,
+    "type": "GameObject",
+    "name": "Plane002"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 793482859175698486,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_8",
+    "export": "weapon__twins_infinity__0260__ea2ce70f-304e-49f9-8444-b84634a15eb6_8.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 802134318993380432,
+    "type": "Transform",
+    "name": "object_261"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 820093618236442449,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 912229295486390846,
+    "type": "Transform",
+    "name": "object_263"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 928778385747158698,
+    "type": "Transform",
+    "name": "object_264"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 976268393000460191,
+    "type": "Transform",
+    "name": "object_265"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 988129111032767180,
+    "type": "Transform",
+    "name": "object_266"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 993690453836972695,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1009007089625257675,
+    "type": "Transform",
+    "name": "object_268"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1096936456152630674,
+    "type": "MonoBehaviour",
+    "name": "object_269"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1138555091592120661,
+    "type": "MonoBehaviour",
+    "name": "object_270"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1142023183209104662,
+    "type": "Transform",
+    "name": "object_271"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1211945079892207207,
+    "type": "Texture2D",
+    "name": "yan_0018_128_6",
+    "export": "weapon__twins_infinity__0272__yan_0018_128_6.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1279960798850774879,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_273"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1308648001865197125,
+    "type": "GameObject",
+    "name": "Particle_View_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1316607653273522413,
+    "type": "Texture2D",
+    "name": "shexian_0007_6",
+    "export": "weapon__twins_infinity__0275__shexian_0007_6.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1332279830925288680,
+    "type": "Transform",
+    "name": "object_276"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1406088232342057885,
+    "type": "Transform",
+    "name": "object_277"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1512168736114682511,
+    "type": "MonoBehaviour",
+    "name": "object_278"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1516647654532918135,
+    "type": "GameObject",
+    "name": "hongse_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1591635297353038318,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1600071230779268075,
+    "type": "Transform",
+    "name": "object_281"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1616412567031329963,
+    "type": "MonoBehaviour",
+    "name": "object_282"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1652385180364529560,
+    "type": "GameObject",
+    "name": "PlayerMesh"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1697777530449262785,
+    "type": "MonoBehaviour",
+    "name": "object_284"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1774233360738158470,
+    "type": "Transform",
+    "name": "object_285"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1794866395941497986,
+    "type": "Sprite",
+    "name": "ui_jy_twins_infinity-A-P"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1799274147109631322,
+    "type": "MonoBehaviour",
+    "name": "object_287"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1801568214310007378,
+    "type": "GameObject",
+    "name": "juqi"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1802945683291989150,
+    "type": "Transform",
+    "name": "object_289"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1867145745383269244,
+    "type": "Texture2D",
+    "name": "wenli_0035_4",
+    "export": "weapon__twins_infinity__0290__wenli_0035_4.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1938950330267785231,
+    "type": "GameObject",
+    "name": "Particle_duplicate_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1978637712931698322,
+    "type": "MonoBehaviour",
+    "name": "object_292"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 1979676851541997095,
+    "type": "Texture2D",
+    "name": "33067b3c-7d64-44c6-b639-d9da9bdca6fb_2",
+    "export": "weapon__twins_infinity__0293__33067b3c-7d64-44c6-b639-d9da9bdca6fb_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2014395233913338761,
+    "type": "GameObject",
+    "name": "Particle_duplicate_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2079672643817784081,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2092447861391527698,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_5",
+    "export": "weapon__twins_infinity__0296__ea2ce70f-304e-49f9-8444-b84634a15eb6_5.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2141090845458288087,
+    "type": "GameObject",
+    "name": "Particle_duplicate_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2149051674151277079,
+    "type": "GameObject",
+    "name": "Particle_duplicate_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2166974103309481478,
+    "type": "Texture2D",
+    "name": "daoguang_11",
+    "export": "weapon__twins_infinity__0299__daoguang_11.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2215340440570201208,
+    "type": "GameObject",
+    "name": "Plane002"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2249769833872077668,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2260138235259240452,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2277185394978253611,
+    "type": "GameObject",
+    "name": "Particle_View_01_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2342318964212895177,
+    "type": "GameObject",
+    "name": "Particle_duplicate_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2443867137989708266,
+    "type": "Transform",
+    "name": "object_305"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2493155127267160879,
+    "type": "GameObject",
+    "name": "twins_infinity_daoguang"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2520559118851974807,
+    "type": "GameObject",
+    "name": "qkhh_lan"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2529509047587446411,
+    "type": "GameObject",
+    "name": "Bip01_L_Forearm"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2666613572245342834,
+    "type": "GameObject",
+    "name": "kuosan02"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2668114019190609908,
+    "type": "Transform",
+    "name": "object_310"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2690151456039890355,
+    "type": "Transform",
+    "name": "object_311"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2706636493297641515,
+    "type": "Transform",
+    "name": "object_312"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2710549648997894408,
+    "type": "MonoBehaviour",
+    "name": "object_313"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2754357522387047953,
+    "type": "MonoBehaviour",
+    "name": "object_314"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2771197120942186735,
+    "type": "GameObject",
+    "name": "kuosan02"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2848853577875017328,
+    "type": "MonoScript",
+    "name": "KnifeAttackParticlePrefabInstance"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2863606447153794629,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2925652306785467054,
+    "type": "GameObject",
+    "name": "Particle_duplicate_14"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2969246528087692472,
+    "type": "GameObject",
+    "name": "Particle_duplicate_13"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 2971582201302980469,
+    "type": "Texture2D",
+    "name": "twins_infinity",
+    "export": "weapon__twins_infinity__0320__twins_infinity.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3076880363009101562,
+    "type": "Transform",
+    "name": "object_321"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3125108800576174809,
+    "type": "Transform",
+    "name": "object_322"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3127882574980422515,
+    "type": "Transform",
+    "name": "object_323"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3211067418484644999,
+    "type": "GameObject",
+    "name": "Dummy04"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3294491043704042692,
+    "type": "MonoBehaviour",
+    "name": "object_325"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3299466244134838055,
+    "type": "MonoBehaviour",
+    "name": "object_326"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3325464525587983132,
+    "type": "MonoBehaviour",
+    "name": "object_327"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3356631209290618606,
+    "type": "MonoBehaviour",
+    "name": "object_328"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3466591632878802307,
+    "type": "GameObject",
+    "name": "a"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3469012852747465156,
+    "type": "GameObject",
+    "name": "lanse_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3491833417036703529,
+    "type": "Texture2D",
+    "name": "daoguang_3",
+    "export": "weapon__twins_infinity__0331__daoguang_3.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3554867221498496966,
+    "type": "Transform",
+    "name": "object_332"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3562393896502948240,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_3",
+    "export": "weapon__twins_infinity__0333__ea2ce70f-304e-49f9-8444-b84634a15eb6_3.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3592912051699465949,
+    "type": "MonoBehaviour",
+    "name": "object_334"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3618874487358792829,
+    "type": "MonoBehaviour",
+    "name": "object_335"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3625301288991217489,
+    "type": "Texture2D",
+    "name": "normalProgress",
+    "export": "weapon__twins_infinity__0336__normalProgress.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3749481069875312342,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_337"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3761914219992067317,
+    "type": "Texture2D",
+    "name": "glow03_1",
+    "export": "weapon__twins_infinity__0338__glow03_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3762856144256772777,
+    "type": "MonoBehaviour",
+    "name": "object_339"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3830369638364581755,
+    "type": "MonoBehaviour",
+    "name": "object_340"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3856996242808893937,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3936124563789414492,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3977394763243418630,
+    "type": "MonoBehaviour",
+    "name": "object_343"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 3993765279048508956,
+    "type": "Transform",
+    "name": "object_344"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4053327275414315235,
+    "type": "Transform",
+    "name": "object_345"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4081812009735427475,
+    "type": "GameObject",
+    "name": "WeaponAnchor2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4089198291924457043,
+    "type": "Transform",
+    "name": "object_347"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4098969242513528127,
+    "type": "Transform",
+    "name": "object_348"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4118434179088888139,
+    "type": "MonoBehaviour",
+    "name": "object_349"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4139867236784249952,
+    "type": "Transform",
+    "name": "object_350"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4151058046260455518,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_351"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4155093096189760021,
+    "type": "Transform",
+    "name": "object_352"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4204000229167075087,
+    "type": "Transform",
+    "name": "object_353"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4205101552847573664,
+    "type": "Transform",
+    "name": "object_354"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4217617020363142384,
+    "type": "GameObject",
+    "name": "Plane004"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4236034909726008706,
+    "type": "GameObject",
+    "name": "Particle_duplicate_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4266230373015421637,
+    "type": "GameObject",
+    "name": "frist"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4293609753408381180,
+    "type": "MonoBehaviour",
+    "name": "object_358"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4294678124362139405,
+    "type": "TextAsset",
+    "name": "hand.DAE.action",
+    "export": "weapon__twins_infinity__0359__hand.DAE.action.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4346543171917296039,
+    "type": "Transform",
+    "name": "object_360"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4492209961677232447,
+    "type": "Transform",
+    "name": "object_361"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4530006447344012301,
+    "type": "Transform",
+    "name": "object_362"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4567023429722386419,
+    "type": "Transform",
+    "name": "object_363"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4583518442823764646,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_364"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4652462964428436229,
+    "type": "MonoBehaviour",
+    "name": "object_365"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4692399906475764619,
+    "type": "GameObject",
+    "name": "Particle_duplicate_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4702282868917495851,
+    "type": "Transform",
+    "name": "object_367"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4705809049094189048,
+    "type": "Transform",
+    "name": "object_368"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4719464026618145040,
+    "type": "Transform",
+    "name": "object_369"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4728429995096482312,
+    "type": "Transform",
+    "name": "object_370"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4810433986450340361,
+    "type": "MonoBehaviour",
+    "name": "object_371"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4830604470940589996,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4851266365432280797,
+    "type": "Texture2D",
+    "name": "daoguang2_1",
+    "export": "weapon__twins_infinity__0373__daoguang2_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4866549945508223669,
+    "type": "Transform",
+    "name": "object_374"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4894474359522272271,
+    "type": "Texture2D",
+    "name": "sd_0035_3",
+    "export": "weapon__twins_infinity__0375__sd_0035_3.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4910842738450173671,
+    "type": "GameObject",
+    "name": "Particle_duplicate_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4920058637253792987,
+    "type": "Texture2D",
+    "name": "wenli_0000_128_5",
+    "export": "weapon__twins_infinity__0377__wenli_0000_128_5.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4945229556129716345,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_12",
+    "export": "weapon__twins_infinity__0378__ea2ce70f-304e-49f9-8444-b84634a15eb6_12.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4967855764888016552,
+    "type": "Transform",
+    "name": "object_379"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4988538862301741811,
+    "type": "Transform",
+    "name": "object_380"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 4997936840008188857,
+    "type": "Transform",
+    "name": "object_381"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5032113389579294293,
+    "type": "MonoBehaviour",
+    "name": "object_382"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5083018003134847145,
+    "type": "Sprite",
+    "name": "ui_jy_twins_infinity-A"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5136105864563574045,
+    "type": "MonoBehaviour",
+    "name": "object_384"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5168590638632415693,
+    "type": "TextAsset",
+    "name": "gun.anm",
+    "export": "weapon__twins_infinity__0385__gun.anm.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5238847526258098754,
+    "type": "Texture2D",
+    "name": "dao2_1",
+    "export": "weapon__twins_infinity__0386__dao2_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5276490868828668041,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_4",
+    "export": "weapon__twins_infinity__0387__ea2ce70f-304e-49f9-8444-b84634a15eb6_4.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5391535366783720299,
+    "type": "Texture2D",
+    "name": "wenli_0043_7",
+    "export": "weapon__twins_infinity__0388__wenli_0043_7.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5470772426465871669,
+    "type": "Transform",
+    "name": "object_389"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5530405405384157222,
+    "type": "MonoBehaviour",
+    "name": "object_390"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5543179818299623683,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5546276846796259795,
+    "type": "Animator",
+    "name": "object_392"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5553164632313669628,
+    "type": "Sprite",
+    "name": "unactiveBg"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5669434666265253340,
+    "type": "Transform",
+    "name": "object_394"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5675789389021773120,
+    "type": "GameObject",
+    "name": "Particle_duplicate_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5686812377106597747,
+    "type": "MonoBehaviour",
+    "name": "object_396"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5720192837990305637,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_397"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5756131847493030296,
+    "type": "MonoBehaviour",
+    "name": "object_398"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5787022762572402343,
+    "type": "GameObject",
+    "name": "third"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5812603400606006888,
+    "type": "GameObject",
+    "name": "Plane001"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5884055712035612408,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5894254208190991891,
+    "type": "Transform",
+    "name": "object_402"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5899462744591318561,
+    "type": "Transform",
+    "name": "object_403"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5913496290330427188,
+    "type": "GameObject",
+    "name": "g"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 5960971907714161551,
+    "type": "GameObject",
+    "name": "Plane003"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6086229887407621008,
+    "type": "Transform",
+    "name": "object_406"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6094103900296661219,
+    "type": "TextAsset",
+    "name": "effectConfig",
+    "export": "weapon__twins_infinity__0407__effectConfig.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6112105676328755008,
+    "type": "Transform",
+    "name": "object_408"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6121356140157494964,
+    "type": "Sprite",
+    "name": "twins_infinity"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6124738123654731164,
+    "type": "Transform",
+    "name": "object_410"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6170934044331643190,
+    "type": "Texture2D",
+    "name": "death_spokes_skill_4_5",
+    "export": "weapon__twins_infinity__0411__death_spokes_skill_4_5.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6195887862234035657,
+    "type": "MonoScript",
+    "name": "SSJJParticle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6329445096694789861,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6351802286992884267,
+    "type": "MonoBehaviour",
+    "name": "object_414"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6353714765030481039,
+    "type": "MonoBehaviour",
+    "name": "object_415"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6388930525820992524,
+    "type": "Transform",
+    "name": "object_416"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6428104865593095344,
+    "type": "TextAsset",
+    "name": "soundconfig",
+    "export": "weapon__twins_infinity__0417__soundconfig.txt"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6463409402997047425,
+    "type": "GameObject",
+    "name": "twins_infinity_qianhuan"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6467930234023517845,
+    "type": "Transform",
+    "name": "object_419"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6488900816845507387,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_1",
+    "export": "weapon__twins_infinity__0420__ea2ce70f-304e-49f9-8444-b84634a15eb6_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6493297993771815255,
+    "type": "GameObject",
+    "name": "WeaponAnchor2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6502936885420077055,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_1",
+    "export": "weapon__twins_infinity__0422__ea2ce70f-304e-49f9-8444-b84634a15eb6_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6519617787232899105,
+    "type": "Animator",
+    "name": "object_423"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6530572662525909443,
+    "type": "Transform",
+    "name": "object_424"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6534383874824626360,
+    "type": "MonoBehaviour",
+    "name": "object_425"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6612206086686412897,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_10",
+    "export": "weapon__twins_infinity__0426__ea2ce70f-304e-49f9-8444-b84634a15eb6_10.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6624661340872251450,
+    "type": "GameObject",
+    "name": "Particle_duplicate_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6628075802797630940,
+    "type": "Transform",
+    "name": "object_428"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6655002927504334171,
+    "type": "Texture2D",
+    "name": "daoguang23_2",
+    "export": "weapon__twins_infinity__0429__daoguang23_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6694512290088686267,
+    "type": "Texture2D",
+    "name": "dao2_13",
+    "export": "weapon__twins_infinity__0430__dao2_13.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6694698669334861516,
+    "type": "MonoBehaviour",
+    "name": "object_431"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6719905593647286634,
+    "type": "Transform",
+    "name": "object_432"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6811584119518912202,
+    "type": "Transform",
+    "name": "object_433"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6825394233294972222,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_434"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6865983285363277374,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_435"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6905612543771296366,
+    "type": "Texture2D",
+    "name": "shexian_0015_128_2",
+    "export": "weapon__twins_infinity__0436__shexian_0015_128_2.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6943651955169925302,
+    "type": "Transform",
+    "name": "object_437"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 6945159895744267342,
+    "type": "MonoBehaviour",
+    "name": "object_438"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7037560822722270850,
+    "type": "Transform",
+    "name": "object_439"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7038310512337129765,
+    "type": "MonoBehaviour",
+    "name": "object_440"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7056711130783362750,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7063680574898537142,
+    "type": "GameObject",
+    "name": "Particle_duplicate_9"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7126043297162156100,
+    "type": "Texture2D",
+    "name": "shexian_0007_7",
+    "export": "weapon__twins_infinity__0443__shexian_0007_7.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7150112114064569305,
+    "type": "Transform",
+    "name": "object_444"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7164713196002617022,
+    "type": "GameObject",
+    "name": "event_1408"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7196262129653961265,
+    "type": "GameObject",
+    "name": "Particle_duplicate_10"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7203026863249170385,
+    "type": "Transform",
+    "name": "object_447"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7361867904429247322,
+    "type": "MonoBehaviour",
+    "name": "object_448"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7362983690923849216,
+    "type": "Transform",
+    "name": "object_449"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7385952691641075513,
+    "type": "Transform",
+    "name": "object_450"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7398028161647108095,
+    "type": "Texture2D",
+    "name": "yan_0018_128_5",
+    "export": "weapon__twins_infinity__0451__yan_0018_128_5.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7415710104132032135,
+    "type": "Sprite",
+    "name": "progress"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7431276727451154369,
+    "type": "MonoBehaviour",
+    "name": "object_453"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7468768431954584821,
+    "type": "GameObject",
+    "name": "gm"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7548830069702369834,
+    "type": "MonoBehaviour",
+    "name": "object_455"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7571854728958158894,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_456"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7572186884405190309,
+    "type": "Transform",
+    "name": "object_457"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7610996817558728331,
+    "type": "MonoBehaviour",
+    "name": "object_458"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7642971878795341029,
+    "type": "GameObject",
+    "name": "gun"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7771384375867653916,
+    "type": "GameObject",
+    "name": "Particle_duplicate_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7800061025978960859,
+    "type": "MonoBehaviour",
+    "name": "object_461"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7807841830438494758,
+    "type": "Transform",
+    "name": "object_462"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7835171566946938248,
+    "type": "GameObject",
+    "name": "Particle"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 7995183905260754733,
+    "type": "MonoBehaviour",
+    "name": "object_464"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8095336460642041621,
+    "type": "MonoBehaviour",
+    "name": "object_465"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8098909930218506600,
+    "type": "Texture2D",
+    "name": "ea2ce70f-304e-49f9-8444-b84634a15eb6_8",
+    "export": "weapon__twins_infinity__0466__ea2ce70f-304e-49f9-8444-b84634a15eb6_8.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8190822756583993180,
+    "type": "MonoBehaviour",
+    "name": "object_467"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8274322964820865330,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8315261040982915838,
+    "type": "Sprite",
+    "name": "twins_infinity-2"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8331685418094754912,
+    "type": "MonoBehaviour",
+    "name": "object_470"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8343073746194345744,
+    "type": "Transform",
+    "name": "object_471"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8365220004252160693,
+    "type": "Transform",
+    "name": "object_472"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8473423981797955916,
+    "type": "Transform",
+    "name": "object_473"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8504816259806161657,
+    "type": "GameObject",
+    "name": "jinzhangongji"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8560822035844713286,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8656848158251088843,
+    "type": "Texture2D",
+    "name": "activeBg",
+    "export": "weapon__twins_infinity__0476__activeBg.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8680077118961238744,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_477"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8683060965644207024,
+    "type": "Transform",
+    "name": "object_478"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8695330757029172019,
+    "type": "GameObject",
+    "name": "Bip01_Footsteps"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8849448345042850964,
+    "type": "Texture2D",
+    "name": "death_spokes_skill_12_7",
+    "export": "weapon__twins_infinity__0480__death_spokes_skill_12_7.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8852681358934130272,
+    "type": "Texture2D",
+    "name": "death_spokes_skill_dian_1",
+    "export": "weapon__twins_infinity__0481__death_spokes_skill_dian_1.png"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8934565479461938735,
+    "type": "MonoBehaviour",
+    "name": "object_482"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8990058938043591387,
+    "type": "Transform",
+    "name": "object_483"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 8994416533803681581,
+    "type": "MonoBehaviour",
+    "name": "object_484"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 9033769121466431220,
+    "type": "MonoBehaviour",
+    "name": "object_485"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 9103235066137381653,
+    "type": "Transform",
+    "name": "object_486"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 9126302872713161449,
+    "type": "GameObject",
+    "name": "Bip01_Neck"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 9170648223698186229,
+    "type": "GameObject",
+    "name": "weapon_left_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 9174989760436668730,
+    "type": "GameObject",
+    "name": "twins_infinity_qianhuan"
+  },
+  {
+    "bundle": "weapon/twins_infinity",
+    "hash": "e63a8d764cdc4a1455fdd3f3e04b5697",
+    "path_id": 9206605093387911395,
+    "type": "MonoBehaviour",
+    "name": "object_490"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -9208443079862367826,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -9176998667140408669,
+    "type": "Transform",
+    "name": "object_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -9067473494437090873,
+    "type": "Transform",
+    "name": "object_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -9066453901087038025,
+    "type": "Mesh",
+    "name": "Particle_1",
+    "export": "weapon__twins_infinity_2__0003__Particle_1.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -9065646255684686048,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8951092642795008624,
+    "type": "GameObject",
+    "name": "weapon_left_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8939381680955262541,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8909507626630052626,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8806941848654431336,
+    "type": "GameObject",
+    "name": "Particle_View_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8619432352403806038,
+    "type": "GameObject",
+    "name": "Bip01_L_Calf"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8550306362220473330,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8546315026346151767,
+    "type": "Avatar",
+    "name": "hand_manAvatar"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8512957911806251586,
+    "type": "GameObject",
+    "name": "Plane004"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8511400996443144016,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger22"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8488813385450855073,
+    "type": "Transform",
+    "name": "object_14"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8476083786166464068,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8353275798676619446,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8342794505269738999,
+    "type": "Material",
+    "name": "Particle_duplicate_4_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8338225762750702644,
+    "type": "Transform",
+    "name": "object_18"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8201794369583186687,
+    "type": "Material",
+    "name": "Particle_duplicate_8_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8138685993036096338,
+    "type": "Material",
+    "name": "Particle_duplicate_8_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8112697652853558538,
+    "type": "Material",
+    "name": "Particle_duplicate_12_12"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8107045153583634349,
+    "type": "Transform",
+    "name": "object_22"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8101104375100914444,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -8056508276049886475,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7953414909663729996,
+    "type": "Transform",
+    "name": "object_25"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7939456034466675843,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger22"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7849170221127542733,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7803304520358498948,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7786563202873700368,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger0Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7770264312850132060,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7679900917376880935,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7637310215571520783,
+    "type": "Transform",
+    "name": "object_32"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7593501994630829191,
+    "type": "Transform",
+    "name": "object_33"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7592211136325362586,
+    "type": "Transform",
+    "name": "object_34"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7573601623432057893,
+    "type": "Transform",
+    "name": "object_35"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7478130808985622821,
+    "type": "GameObject",
+    "name": "Bip01_L_Hand"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7308927896270979457,
+    "type": "Transform",
+    "name": "object_37"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7306407776441607176,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7298443112156117642,
+    "type": "GameObject",
+    "name": "Plane004"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7239006095505081498,
+    "type": "GameObject",
+    "name": "PlayerMesh"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7234786570574549852,
+    "type": "Mesh",
+    "name": "object_41",
+    "export": "weapon__twins_infinity_2__0041__object_41.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7232180997320418904,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_42"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -7143261563329504091,
+    "type": "GameObject",
+    "name": "WeaponAnchor2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6972813962097554413,
+    "type": "Transform",
+    "name": "object_44"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6969635300701616172,
+    "type": "GameObject",
+    "name": "Bip01_Footsteps"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6933942260300913559,
+    "type": "Transform",
+    "name": "object_46"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6791183571536597755,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6789392403999025551,
+    "type": "GameObject",
+    "name": "PlayerSkin"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6774128833848971955,
+    "type": "GameObject",
+    "name": "Bip01_R_Hand"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6719732798538045403,
+    "type": "Material",
+    "name": "kuosan02_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6718296078471494509,
+    "type": "Mesh",
+    "name": "Particle_1",
+    "export": "weapon__twins_infinity_2__0051__Particle_1.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6689976421044369167,
+    "type": "Material",
+    "name": "Particle_duplicate_6_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6649418260866086670,
+    "type": "Transform",
+    "name": "object_53"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6524942984800428616,
+    "type": "Transform",
+    "name": "object_54"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6445115275324894803,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6361089076233321582,
+    "type": "GameObject",
+    "name": "Bip01_Pelvis"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6260361103270666759,
+    "type": "GameObject",
+    "name": "Plane003"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6233875301477987901,
+    "type": "GameObject",
+    "name": "weapon_left_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6220266053847206256,
+    "type": "GameObject",
+    "name": "Bip01_R_Forearm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6179449957068033889,
+    "type": "Transform",
+    "name": "object_60"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6179018296945216603,
+    "type": "Transform",
+    "name": "object_61"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6166034262848901433,
+    "type": "GameObject",
+    "name": "gm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6108701542342679828,
+    "type": "Shader",
+    "name": "object_63"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6069807671362972054,
+    "type": "Mesh",
+    "name": "Plane003",
+    "export": "weapon__twins_infinity_2__0064__Plane003.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6067976803676661242,
+    "type": "Transform",
+    "name": "object_65"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -6012198074245403965,
+    "type": "Transform",
+    "name": "object_66"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5969816698577484913,
+    "type": "Transform",
+    "name": "object_67"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5881814475415719802,
+    "type": "GameObject",
+    "name": " 1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5847333092244073048,
+    "type": "Mesh",
+    "name": "a",
+    "export": "weapon__twins_infinity_2__0069__a.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5828467316562901538,
+    "type": "Material",
+    "name": "Particle_duplicate_15_15"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5713410174568997954,
+    "type": "Transform",
+    "name": "object_71"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5702699210978717434,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_72"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5643005774002110806,
+    "type": "Transform",
+    "name": "object_73"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5613265047495526449,
+    "type": "GameObject",
+    "name": "Dummy02"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5551971578887769117,
+    "type": "Transform",
+    "name": "object_75"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5544218816369707175,
+    "type": "Mesh",
+    "name": "Particle_duplicate_4_4",
+    "export": "weapon__twins_infinity_2__0076__Particle_duplicate_4_4.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5526103443750531188,
+    "type": "Transform",
+    "name": "object_77"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5467088202228002205,
+    "type": "GameObject",
+    "name": "Camera02"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5447004782659593837,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger1Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5403673642582694305,
+    "type": "Transform",
+    "name": "object_80"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5384602284333459697,
+    "type": "GameObject",
+    "name": "Bip01_L_UpperArm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5383938443487090808,
+    "type": "Transform",
+    "name": "object_82"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5358557092526751503,
+    "type": "GameObject",
+    "name": "Bip01_R_Clavicle"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5329177873807863542,
+    "type": "Transform",
+    "name": "object_84"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5288423446290919787,
+    "type": "Transform",
+    "name": "object_85"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5285995281396386494,
+    "type": "Transform",
+    "name": "object_86"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5250064846440694598,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger32"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5228619394960971045,
+    "type": "GameObject",
+    "name": "Bip01_Neck"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5207593026573403627,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_89"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5149811844266324158,
+    "type": "Transform",
+    "name": "object_90"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5088336879715749694,
+    "type": "Mesh",
+    "name": "Plane001",
+    "export": "weapon__twins_infinity_2__0091__Plane001.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -5023127818096790485,
+    "type": "Transform",
+    "name": "object_92"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4976456421764198967,
+    "type": "Mesh",
+    "name": "Particle_duplicate_3_3",
+    "export": "weapon__twins_infinity_2__0093__Particle_duplicate_3_3.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4945087748875850784,
+    "type": "Transform",
+    "name": "object_94"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4872419961168397623,
+    "type": "Material",
+    "name": "Particle_duplicate_7_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4810985332921724288,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_96"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4738155013826113771,
+    "type": "Transform",
+    "name": "object_97"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4706263509504780368,
+    "type": "Transform",
+    "name": "object_98"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4622039296774631031,
+    "type": "Transform",
+    "name": "object_99"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4601800088287769719,
+    "type": "Material",
+    "name": "Particle_duplicate_5_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4573733259449091115,
+    "type": "Mesh",
+    "name": "Particle_duplicate_2_2",
+    "export": "weapon__twins_infinity_2__0101__Particle_duplicate_2_2.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4539975051935032674,
+    "type": "GameObject",
+    "name": " 2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4538491026911652960,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger0Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4428229042217235796,
+    "type": "Animator",
+    "name": "object_104"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4363801063328487980,
+    "type": "Transform",
+    "name": "object_105"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4339529522371158064,
+    "type": "Transform",
+    "name": "object_106"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4279823905566597937,
+    "type": "GameObject",
+    "name": "Bip01_L_Clavicle"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4213187764528945726,
+    "type": "Transform",
+    "name": "object_108"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4197487801390129362,
+    "type": "Material",
+    "name": "Particle_duplicate_4_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4188698899896326042,
+    "type": "Material",
+    "name": "Particle_duplicate_5_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4154973697876605568,
+    "type": "Transform",
+    "name": "object_111"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4135313719249170354,
+    "type": "GameObject",
+    "name": "Particle_View_01 1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4108259668766589365,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger2Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4060409603261042825,
+    "type": "Transform",
+    "name": "object_114"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4026559600102481022,
+    "type": "Transform",
+    "name": "object_115"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -4012309173205708215,
+    "type": "GameObject",
+    "name": "Bip01_L_Forearm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3987621116246974107,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger4Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3947771517657208307,
+    "type": "Transform",
+    "name": "object_118"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3943221496781778938,
+    "type": "Transform",
+    "name": "object_119"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3894744869345196593,
+    "type": "Transform",
+    "name": "object_120"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3885176701469640716,
+    "type": "Mesh",
+    "name": "Particle_duplicate_13_13",
+    "export": "weapon__twins_infinity_2__0121__Particle_duplicate_13_13.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3875195783533430824,
+    "type": "Mesh",
+    "name": "a",
+    "export": "weapon__twins_infinity_2__0122__a.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3870929752516866013,
+    "type": "Transform",
+    "name": "object_123"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3832998576259076653,
+    "type": "Material",
+    "name": "Particle_duplicate_11_11"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3803867467103145686,
+    "type": "Transform",
+    "name": "object_125"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3677418567571740913,
+    "type": "Transform",
+    "name": "object_126"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3639317876276572204,
+    "type": "Avatar",
+    "name": "modelAvatar"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3607757153774434622,
+    "type": "Transform",
+    "name": "object_128"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3563235436136097504,
+    "type": "Shader",
+    "name": "object_129"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3555366378462888017,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_130"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3540153259199044849,
+    "type": "Transform",
+    "name": "object_131"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3527478256511778707,
+    "type": "Transform",
+    "name": "object_132"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3440831302063961671,
+    "type": "GameObject",
+    "name": "Bip01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3397197783780276746,
+    "type": "GameObject",
+    "name": "WeaponAnchor2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3237007208869860745,
+    "type": "Transform",
+    "name": "object_135"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3226245800010778504,
+    "type": "Transform",
+    "name": "object_136"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3184103267565842389,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3163144971134803154,
+    "type": "Mesh",
+    "name": "Particle_duplicate_8_8",
+    "export": "weapon__twins_infinity_2__0138__Particle_duplicate_8_8.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3092646563138825814,
+    "type": "Transform",
+    "name": "object_139"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -3059573874300202754,
+    "type": "GameObject",
+    "name": "Particle_View_01 1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2921457190167366041,
+    "type": "Mesh",
+    "name": "Particle_duplicate_5_5",
+    "export": "weapon__twins_infinity_2__0141__Particle_duplicate_5_5.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2886926999421855828,
+    "type": "Transform",
+    "name": "object_142"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2856226323897567019,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2777794039424296169,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_144"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2764558678020047754,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2741676479965688131,
+    "type": "GameObject",
+    "name": "Bip01_R_Clavicle"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2685225505693248769,
+    "type": "GameObject",
+    "name": "Dummy04"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2684082309478011105,
+    "type": "GameObject",
+    "name": "weapon_left_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2655918215475498766,
+    "type": "Transform",
+    "name": "object_149"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2638457313273526278,
+    "type": "GameObject",
+    "name": "Plane002"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2628253111170875384,
+    "type": "GameObject",
+    "name": "PlayerMesh"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2581937900127799911,
+    "type": "Material",
+    "name": "Particle_duplicate_10_10"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2529607775984628469,
+    "type": "GameObject",
+    "name": "Dummy011"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2511139703572525574,
+    "type": "Material",
+    "name": "Particle_duplicate_7_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2460803666404669622,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger12"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2435743904093656604,
+    "type": "GameObject",
+    "name": "Bip01_L_Hand"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2401128180627504963,
+    "type": "GameObject",
+    "name": "Camera01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2383717287860693291,
+    "type": "Mesh",
+    "name": "Particle_duplicate_11_11",
+    "export": "weapon__twins_infinity_2__0158__Particle_duplicate_11_11.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2375061689337395140,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2351239078918810654,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_160"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2325533631248089250,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2322127429141387653,
+    "type": "Transform",
+    "name": "object_162"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2311855743953955973,
+    "type": "GameObject",
+    "name": "Camera02"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2310124341458498140,
+    "type": "Transform",
+    "name": "object_164"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2289890535987207623,
+    "type": "Transform",
+    "name": "object_165"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2251559244018344572,
+    "type": "Mesh",
+    "name": "Plane002",
+    "export": "weapon__twins_infinity_2__0166__Plane002.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2230514113794320075,
+    "type": "GameObject",
+    "name": "Plane002"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2069113674544265103,
+    "type": "Material",
+    "name": "Particle_duplicate_7_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -2036291122886223210,
+    "type": "Transform",
+    "name": "object_169"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1866934489961025494,
+    "type": "Transform",
+    "name": "object_170"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1731619619322741851,
+    "type": "Animator",
+    "name": "object_171"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1695756107638192942,
+    "type": "GameObject",
+    "name": "Plane001"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1645432568350721517,
+    "type": "Transform",
+    "name": "object_173"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1560932656423886143,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1547027538144279831,
+    "type": "Transform",
+    "name": "object_175"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1521204140330757477,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1501551868834795313,
+    "type": "Transform",
+    "name": "object_177"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1476719270618763627,
+    "type": "GameObject",
+    "name": "Bip01_R_Hand"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1436569455656642159,
+    "type": "Material",
+    "name": "Particle_duplicate_7_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1436072698101658603,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger41"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1427673492692591423,
+    "type": "GameObject",
+    "name": "WeaponAnchor2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1294423008088824385,
+    "type": "Material",
+    "name": "twins_infinity2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1243800844263978166,
+    "type": "Mesh",
+    "name": "Particle_duplicate_2_2",
+    "export": "weapon__twins_infinity_2__0183__Particle_duplicate_2_2.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1243276963009850170,
+    "type": "Transform",
+    "name": "object_184"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1215045035862703801,
+    "type": "Transform",
+    "name": "object_185"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1147568756790044773,
+    "type": "GameObject",
+    "name": "Bip01_L_Clavicle"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1142851834092458607,
+    "type": "Transform",
+    "name": "object_187"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1031435320192238472,
+    "type": "Transform",
+    "name": "object_188"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -1026514222786602298,
+    "type": "Transform",
+    "name": "object_189"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -902808085318940968,
+    "type": "Material",
+    "name": "Particle_duplicate_10_10"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -791352013311254084,
+    "type": "Material",
+    "name": "Particle_duplicate_5_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -759653553371669135,
+    "type": "Transform",
+    "name": "object_192"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -709587810284704395,
+    "type": "Mesh",
+    "name": "Plane002",
+    "export": "weapon__twins_infinity_2__0193__Plane002.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -548040334143989634,
+    "type": "Transform",
+    "name": "object_194"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -458507088863903508,
+    "type": "GameObject",
+    "name": "Bip01_L_Thigh"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -417988185759970305,
+    "type": "Transform",
+    "name": "object_196"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -374343250836170218,
+    "type": "Transform",
+    "name": "object_197"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -349877385108704497,
+    "type": "Transform",
+    "name": "object_198"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -329219663776471303,
+    "type": "Material",
+    "name": "Particle_duplicate_4_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -327679418774837045,
+    "type": "Mesh",
+    "name": "Plane002",
+    "export": "weapon__twins_infinity_2__0200__Plane002.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -291921475525017966,
+    "type": "Transform",
+    "name": "object_201"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -270431031525001005,
+    "type": "Transform",
+    "name": "object_202"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -242470132380183252,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger1Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -200588185029841649,
+    "type": "GameObject",
+    "name": "Bip01_HeadNub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -112703839119905602,
+    "type": "GameObject",
+    "name": "Bip01_L_Toe0"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -101973741125449579,
+    "type": "Transform",
+    "name": "object_206"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -88873979867068922,
+    "type": "Transform",
+    "name": "object_207"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -44947362910425749,
+    "type": "Transform",
+    "name": "object_208"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": -22036653670783133,
+    "type": "Transform",
+    "name": "object_209"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "weapon/twins_infinity$2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 12609488273944913,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 64102045749326293,
+    "type": "GameObject",
+    "name": "Camera01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 69125412840277283,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger2Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 79495158107705467,
+    "type": "Transform",
+    "name": "object_214"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 173450326435405128,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 396673108265914339,
+    "type": "GameObject",
+    "name": "Bip01_R_Foot"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 417418195014737133,
+    "type": "GameObject",
+    "name": "Plane003"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 460918554089780042,
+    "type": "Material",
+    "name": "Particle_duplicate_9_9"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 485214197960479147,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger3Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 590588193807059172,
+    "type": "Transform",
+    "name": "object_220"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 729776591946130364,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger02"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 758973167083882386,
+    "type": "GameObject",
+    "name": "weapon_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 791961095584496560,
+    "type": "GameObject",
+    "name": "Bip01_Spine"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 867719383111125818,
+    "type": "Material",
+    "name": "twins_infinity2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 884392928652792716,
+    "type": "Mesh",
+    "name": "Plane004",
+    "export": "weapon__twins_infinity_2__0225__Plane004.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 887686681724980012,
+    "type": "GameObject",
+    "name": "g"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 931129716624917783,
+    "type": "Transform",
+    "name": "object_227"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 948864323621341231,
+    "type": "GameObject",
+    "name": "Bip01_L_UpperArm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1056365695526474994,
+    "type": "Mesh",
+    "name": "Particle_duplicate_5_5",
+    "export": "weapon__twins_infinity_2__0229__Particle_duplicate_5_5.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1145389565817577665,
+    "type": "Mesh",
+    "name": "PlayerSkin",
+    "export": "weapon__twins_infinity_2__0230__PlayerSkin.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1245887002057884129,
+    "type": "Avatar",
+    "name": "modelAvatar"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1267962926669044255,
+    "type": "Material",
+    "name": "Particle_duplicate_8_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1308542665081443901,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1329553441971210236,
+    "type": "Transform",
+    "name": "object_234"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1403703760188093078,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1407045693467959064,
+    "type": "Animator",
+    "name": "object_236"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1491474317364612137,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_237"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1509348097688560843,
+    "type": "Material",
+    "name": "qiangkou_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1612435685123707207,
+    "type": "GameObject",
+    "name": "EnvironmentAmbientLight"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1623500048940261167,
+    "type": "Transform",
+    "name": "object_240"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1761487322590734219,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_241"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1784866589930732291,
+    "type": "Transform",
+    "name": "object_242"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1952061104827964755,
+    "type": "Transform",
+    "name": "object_243"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 1961968154216247822,
+    "type": "GameObject",
+    "name": "Bip01_Head"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2040941924764470247,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2052500408436711201,
+    "type": "Transform",
+    "name": "object_246"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2053726950777528071,
+    "type": "Shader",
+    "name": "object_247"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2056122948856150500,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2065630519504102258,
+    "type": "Transform",
+    "name": "object_249"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2070054662762060069,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2114110975812784043,
+    "type": "Transform",
+    "name": "object_251"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2161326627128058325,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2218896286377208718,
+    "type": "Transform",
+    "name": "object_253"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2219826231820019564,
+    "type": "GameObject",
+    "name": "Bip01_R_Forearm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2312491399499760974,
+    "type": "Transform",
+    "name": "object_255"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2370966145246353752,
+    "type": "Transform",
+    "name": "object_256"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2472328181904430386,
+    "type": "GameObject",
+    "name": "Particle_View_01 1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2535644298134296120,
+    "type": "Transform",
+    "name": "object_258"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2664050405212488330,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2706436962987650339,
+    "type": "Transform",
+    "name": "object_260"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2744379200155988051,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_261"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2817970822936250198,
+    "type": "Material",
+    "name": "Particle_duplicate_14_14"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2838321184468379403,
+    "type": "Transform",
+    "name": "object_263"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2888702201448803976,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger12"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2927881372256319872,
+    "type": "Material",
+    "name": "Particle_duplicate_4_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2960234710017763574,
+    "type": "Transform",
+    "name": "object_266"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2978402784356482716,
+    "type": "GameObject",
+    "name": "a"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 2982017604543711572,
+    "type": "Transform",
+    "name": "object_268"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3036560040236718635,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger4Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3064520846865048121,
+    "type": "Material",
+    "name": "Particle_duplicate_7_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3129668865281861939,
+    "type": "Mesh",
+    "name": "Particle_duplicate_4_4",
+    "export": "weapon__twins_infinity_2__0271__Particle_duplicate_4_4.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3202091102220987554,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3291596593224508801,
+    "type": "Transform",
+    "name": "object_273"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3326161540717002566,
+    "type": "Mesh",
+    "name": "Plane004",
+    "export": "weapon__twins_infinity_2__0274__Plane004.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3339234343503455156,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_275"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3396708361977830325,
+    "type": "GameObject",
+    "name": "Particle_View_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3405998197842702880,
+    "type": "Material",
+    "name": "kuosan02_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3416909918759862545,
+    "type": "GameObject",
+    "name": "hand_man"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3423746244956600640,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_279"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3512361911962115276,
+    "type": "Mesh",
+    "name": "Particle_duplicate_4_4",
+    "export": "weapon__twins_infinity_2__0280__Particle_duplicate_4_4.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3593423419815134834,
+    "type": "GameObject",
+    "name": "Plane002"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3594237758309607239,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger32"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3605962774605053547,
+    "type": "Material",
+    "name": "twins_infinity"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3669073288981731087,
+    "type": "Transform",
+    "name": "object_284"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3693044480116644811,
+    "type": "Transform",
+    "name": "object_285"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3751104513486304366,
+    "type": "Transform",
+    "name": "object_286"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3776677142603391983,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger42"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3776869568689345855,
+    "type": "Mesh",
+    "name": "Particle_duplicate_3_3",
+    "export": "weapon__twins_infinity_2__0288__Particle_duplicate_3_3.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3866563352631266940,
+    "type": "GameObject",
+    "name": "Bip01_R_Calf"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3901139132224273180,
+    "type": "Transform",
+    "name": "object_290"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3919101012099121637,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger0"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 3921379745334697295,
+    "type": "Mesh",
+    "name": "Plane001",
+    "export": "weapon__twins_infinity_2__0292__Plane001.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4004873106695643053,
+    "type": "Material",
+    "name": "twins_infinity"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4015210149596876472,
+    "type": "GameObject",
+    "name": "Bip01_Spine"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4015548178046866481,
+    "type": "Material",
+    "name": "qiangkou_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4046950195214209441,
+    "type": "Transform",
+    "name": "object_296"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4052524463210742702,
+    "type": "Mesh",
+    "name": "g",
+    "export": "weapon__twins_infinity_2__0297__g.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4064023072858247997,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_298"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4066658226601837298,
+    "type": "Material",
+    "name": "Particle_duplicate_5_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4077358752282654477,
+    "type": "Transform",
+    "name": "object_300"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4125520995461561224,
+    "type": "Material",
+    "name": "Particle_duplicate_9_9"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4149448241093311214,
+    "type": "Mesh",
+    "name": "gm",
+    "export": "weapon__twins_infinity_2__0302__gm.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4219137435113066640,
+    "type": "Transform",
+    "name": "object_303"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4392543606079404675,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger02"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4429092489905648088,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4453096166608629976,
+    "type": "Transform",
+    "name": "object_306"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4458425173025293473,
+    "type": "Mesh",
+    "name": "an",
+    "export": "weapon__twins_infinity_2__0307__an.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4458831832921636625,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_308"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4534700305044260333,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger41"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4545188289986258169,
+    "type": "Material",
+    "name": "twins_infinity"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4573911832299811757,
+    "type": "GameObject",
+    "name": "Bip01_Footsteps"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4595063372505538920,
+    "type": "Material",
+    "name": "Particle_duplicate_6_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4633206869613889577,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4688793476998081127,
+    "type": "GameObject",
+    "name": "WeaponAnchor"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4706586492968548132,
+    "type": "GameObject",
+    "name": "Bip01_R_Toe0Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4714294406755194906,
+    "type": "GameObject",
+    "name": "weapon_left_particle_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4736747784806760606,
+    "type": "Transform",
+    "name": "object_317"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4824349964895612926,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4883482695534963166,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 4941732410758007188,
+    "type": "Transform",
+    "name": "object_320"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5000655257458603803,
+    "type": "Transform",
+    "name": "object_321"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5090695535176825156,
+    "type": "Transform",
+    "name": "object_322"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5123521385226837774,
+    "type": "Transform",
+    "name": "object_323"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5152745524888079769,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5314786155763362365,
+    "type": "Mesh",
+    "name": "Particle_duplicate_3_3",
+    "export": "weapon__twins_infinity_2__0325__Particle_duplicate_3_3.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5341521603016023481,
+    "type": "Transform",
+    "name": "object_326"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5361358454215404839,
+    "type": "GameObject",
+    "name": "Bip01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5389070905749173848,
+    "type": "GameObject",
+    "name": "gun"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5411956222655423020,
+    "type": "Material",
+    "name": "Particle_1"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5651656232524296468,
+    "type": "Transform",
+    "name": "object_330"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5678259625190472720,
+    "type": "Material",
+    "name": "Particle_duplicate_2_2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5682570946502135467,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5716655047374686975,
+    "type": "GameObject",
+    "name": "a"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5730620411761577384,
+    "type": "Transform",
+    "name": "object_334"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5770371203309996600,
+    "type": "Transform",
+    "name": "object_335"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5810801059496597542,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5813008161238341193,
+    "type": "Transform",
+    "name": "object_337"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5827271010159384784,
+    "type": "Animator",
+    "name": "object_338"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 5937430712750646784,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger42"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6000810637283206450,
+    "type": "Material",
+    "name": "Particle_duplicate_5_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6002063863486484303,
+    "type": "Material",
+    "name": "Particle_duplicate_4_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6185517105008949224,
+    "type": "Transform",
+    "name": "object_342"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6201618323662857633,
+    "type": "GameObject",
+    "name": "Bip01_L_Foot"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6237969527389833837,
+    "type": "Transform",
+    "name": "object_344"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6377142687137309402,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger21"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6377491159204236512,
+    "type": "Transform",
+    "name": "object_346"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6399624450348813841,
+    "type": "Transform",
+    "name": "object_347"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6515266468323187777,
+    "type": "Mesh",
+    "name": "Particle_duplicate_7_7",
+    "export": "weapon__twins_infinity_2__0348__Particle_duplicate_7_7.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6565046992486982920,
+    "type": "GameObject",
+    "name": "Bip01_Pelvis"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6566874690517668471,
+    "type": "Transform",
+    "name": "object_350"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6613446113426029857,
+    "type": "SkinnedMeshRenderer",
+    "name": "object_351"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6743010176522655380,
+    "type": "Material",
+    "name": "Particle_duplicate_5_5"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6783846857400429880,
+    "type": "Material",
+    "name": "Particle_duplicate_6_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6800187126572711994,
+    "type": "Transform",
+    "name": "object_354"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 6820318549114130640,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger11"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7026070272102588259,
+    "type": "Transform",
+    "name": "object_356"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7026708219078414141,
+    "type": "Transform",
+    "name": "object_357"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7055720032433231653,
+    "type": "Transform",
+    "name": "object_358"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7066977422596231437,
+    "type": "GameObject",
+    "name": "Bip01_R_UpperArm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7095169908354892275,
+    "type": "Transform",
+    "name": "object_360"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7124844149215113485,
+    "type": "Transform",
+    "name": "object_361"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7196947604653737021,
+    "type": "Mesh",
+    "name": "Particle_duplicate_2_2",
+    "export": "weapon__twins_infinity_2__0362__Particle_duplicate_2_2.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7263145472884803234,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7394143693339843640,
+    "type": "GameObject",
+    "name": "Bip01_R_Thigh"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7405291727471620681,
+    "type": "GameObject",
+    "name": "model"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7415431121617341608,
+    "type": "Avatar",
+    "name": "gunAvatar"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7435000038626029385,
+    "type": "Transform",
+    "name": "object_367"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7439616758663093215,
+    "type": "GameObject",
+    "name": "an"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7443511336760710566,
+    "type": "Material",
+    "name": "Particle_duplicate_6_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7479066397316017522,
+    "type": "Transform",
+    "name": "object_370"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7485143487893963095,
+    "type": "GameObject",
+    "name": "Bip01_L_Toe0Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7504880677983527850,
+    "type": "Material",
+    "name": "Particle_duplicate_6_6"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7506671348300039085,
+    "type": "Material",
+    "name": "Particle_duplicate_13_13"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7573738845616590480,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger11"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7619716188468480603,
+    "type": "GameObject",
+    "name": "Plane001"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7664709734192538379,
+    "type": "GameObject",
+    "name": "Bip01_R_Toe0"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7744216025767045596,
+    "type": "Transform",
+    "name": "object_377"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7781520426521246126,
+    "type": "GameObject",
+    "name": "Plane001"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7877151283770610495,
+    "type": "Material",
+    "name": "Particle_duplicate_4_4"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 7979530066234241097,
+    "type": "GameObject",
+    "name": "Bip01_R_UpperArm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8001659815642297684,
+    "type": "Transform",
+    "name": "object_381"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8128536601786233648,
+    "type": "Transform",
+    "name": "object_382"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8210645591589494040,
+    "type": "Material",
+    "name": "Particle_duplicate_3_3"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8222417170417442282,
+    "type": "Transform",
+    "name": "object_384"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8224887368380190970,
+    "type": "GameObject",
+    "name": "Particle_View_01"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8248999644642755088,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger3Nub"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8290098990169510951,
+    "type": "Transform",
+    "name": "object_387"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8340293878431098488,
+    "type": "Mesh",
+    "name": "object_388",
+    "export": "weapon__twins_infinity_2__0388__object_388.obj"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8340952562136825986,
+    "type": "Transform",
+    "name": "object_389"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8384707929551375636,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger21"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8423796689545513159,
+    "type": "GameObject",
+    "name": "Bip01_L_Forearm"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8520642032331385785,
+    "type": "Transform",
+    "name": "object_392"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8522235214650122541,
+    "type": "GameObject",
+    "name": "weapon_particle_fire_effect"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8662321425276926058,
+    "type": "GameObject",
+    "name": "Bip01_R_Finger31"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8674514542711880507,
+    "type": "Material",
+    "name": "twins_infinity2"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8805547350424195031,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger0"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8808453046899676252,
+    "type": "Material",
+    "name": "Particle_duplicate_7_7"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8821864911535329065,
+    "type": "Transform",
+    "name": "object_398"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8831739249372875374,
+    "type": "GameObject",
+    "name": "Bip01_L_Finger31"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 8892732030044316147,
+    "type": "GameObject",
+    "name": "Bip01_Neck"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 9088222433343636188,
+    "type": "Transform",
+    "name": "object_401"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 9125039643004137057,
+    "type": "Transform",
+    "name": "object_402"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 9129743337879060283,
+    "type": "Transform",
+    "name": "object_403"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 9145399777299884592,
+    "type": "Material",
+    "name": "Particle_duplicate_8_8"
+  },
+  {
+    "bundle": "weapon/twins_infinity$2",
+    "hash": "b31a9d32f8ccd3603b3c98e28992f8e0",
+    "path_id": 9212495539419044040,
+    "type": "Material",
+    "name": "Particle_duplicate_6_6"
+  }
+]

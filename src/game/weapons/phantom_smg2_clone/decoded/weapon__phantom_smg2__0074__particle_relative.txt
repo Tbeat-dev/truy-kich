@@ -1,0 +1,27 @@
+<weaponEffectConfig>
+  <weapon_particle_fire_effect>
+    <particleeffect name="w_meiying_qiangkou_R.uf3d" />
+  </weapon_particle_fire_effect>
+  <weapon_particle_fire_effect1>
+    <particleeffect name="w_meiying_qiangkou_R.uf3d" />
+  </weapon_particle_fire_effect1>
+  <weapon_left_particle_fire_effect>
+    <particleeffect name="w_meiying_qiangkou_L.uf3d" />
+  </weapon_left_particle_fire_effect>
+  <weapon_particle_effect>
+    <particleeffect name="w_meiying_qiangshen_lv2_R.uf3d" />
+  </weapon_particle_effect>
+  <weapon_particle_effect1>
+    <particleeffect name="w_meiying_qiangshen_lv2_R.uf3d" />
+  </weapon_particle_effect1>
+  <weapon_left_particle_effect>
+    <particleeffect name="w_meiying_qiangshen_lv2_L.uf3d" />
+  </weapon_left_particle_effect>
+  <weapon_particle_effect1>
+    <particleeffect name="w_meiying_qiangshen_lv2_L.uf3d" />
+  </weapon_particle_effect1>
+  <skintexture>
+    <effectTexture name="w_my_lv2_a_512.atf" index="0"/>
+    <effectTexture name="w_my_lv2_b_512.atf" index="1"/>
+  </skintexture>
+</weaponEffectConfig>

@@ -1,0 +1,5 @@
+<effectConfig>
+	<EffectParticle name="twins_infinity_daoguang" url="/jinzhangongji.uf3d"/>
+	<EffectParticle name="twins_infinity_qianhuan" url="/qiedaotexiao.uf3d"/>
+	<EffectParticle name="twins_infinity_baozha" url="/shouweibaozha.uf3d"/>
+</effectConfig>

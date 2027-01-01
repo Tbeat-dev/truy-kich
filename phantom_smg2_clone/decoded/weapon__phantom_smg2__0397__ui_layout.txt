@@ -1,0 +1,13 @@
+<uilayout>
+  <SkillEUI cls="view.weapon.phantom_smg2.SkillEUIGUI" type="view" properties="{'anthor':8,'bottom':1080,'right':1920}" ShowCurso="False" layerOrder="0" id="1">
+    <Container name="Container6" properties="{'x':1452,'y':975}" id="2">
+      <SUIImage name="imgAct" properties="{'textureName':'/weapon/phantom_smg2/ui/activeBg','width':210,'height':90,'x':0,'y':0}" id="3" />
+      <SUIImage name="imgUnAct" properties="{'textureName':'/weapon/phantom_smg2/ui/unactiveBg','width':210,'height':90,'x':0,'y':0}" id="4" />
+      <SUIProgressBar name="progress" properties="{'textureName':'/weapon/phantom_smg2/ui/normalProgress','width':125,'height':7,'x':79,'y':62,'direction':'direction_right'}" id="5" />
+    </Container>
+  </SkillEUI>
+  <RightCDUI cls="view.weapon.phantom_smg2.RightCDUIGUI" type="view" properties="{'anthor':4,'verticalCenter':80,'horizontalCenter':-142}" ShowCurso="False" layerOrder="0" id="6">
+    <SUIImage name="Image0" properties="{'textureName':'/weapon/phantom_smg2/ui/normalProgressBg','width':285,'height':50,'x':0,'y':0}" id="7" />
+    <SUIProgressBar name="bar" properties="{'textureName':'/weapon/phantom_smg2/ui/progress','width':227,'height':8,'x':52,'y':24,'direction':'direction_right'}" id="8" />
+  </RightCDUI>
+</uilayout>

@@ -1,0 +1,8 @@
+<weaponEffectConfig>
+   <weapon_particle_effect visiblestate="0">
+      <particleeffect name="qiangshen.uf3d" lobbyhide="false" />
+   </weapon_particle_effect>
+   <weapon_particle_fire_effect visiblestate="0">
+      <particleeffect name="ak47qiangxi_qiangkou_putong.uf3d" lobbyhide="false" />
+   </weapon_particle_fire_effect>
+</weaponEffectConfig>

@@ -1,0 +1,3 @@
+<effectConfig>
+	<EffectParticle name="ak47_legend_11470_liuxue" url="/11470_liuxue.uf3d"/>
+</effectConfig>
